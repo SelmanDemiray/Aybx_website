@@ -4,6 +4,8 @@
  * and updated 2026 fallback questions when opened directly via file://.
  */
 
+const DATA_VERSION = '2026.2';
+
 function shuffleArray(arr) {
     const copy = [...arr];
     for (let i = copy.length - 1; i > 0; i--) {
@@ -25,7 +27,7 @@ class QuestionLoader {
 
     async loadQuestions() {
         try {
-            const response = await fetch('questions/index.json', { cache: 'no-cache' });
+            const response = await fetch(`questions/index.json?v=${DATA_VERSION}`, { cache: 'no-cache' });
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status} loading questions/index.json`);
             }
@@ -63,7 +65,7 @@ class QuestionLoader {
     }
 
     async loadQuestionFile(path) {
-        const response = await fetch(path, { cache: 'no-cache' });
+        const response = await fetch(`${path}?v=${DATA_VERSION}`, { cache: 'no-cache' });
         if (!response.ok) {
             throw new Error(`Failed to load ${path}: HTTP ${response.status}`);
         }
