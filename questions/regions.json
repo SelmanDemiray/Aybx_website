@@ -1,0 +1,874 @@
+{
+  "category": "regions",
+  "title": "Regions & Geography",
+  "questions": [
+    {
+      "id": "rg-01",
+      "question": "How does Canada rank among the countries of the world by total land area?",
+      "options": [
+        "Second largest (about 10 million square kilometres)",
+        "Largest in the world",
+        "Third largest",
+        "Fifth largest"
+      ],
+      "correctAnswer": "Second largest (about 10 million square kilometres)",
+      "explanation": "At ~9.98 million km², Canada is second only to Russia in total area and spans six time zones.",
+      "reference": "Discover Canada, p. 43, 'Canada's Regions'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-02",
+      "question": "Which three oceans border Canada?",
+      "options": [
+        "Atlantic, Arctic, and Pacific",
+        "Atlantic, Indian, and Pacific",
+        "Pacific, Arctic, and Southern",
+        "Indian, Arctic, and Atlantic"
+      ],
+      "correctAnswer": "Atlantic, Arctic, and Pacific",
+      "explanation": "Canada has the longest coastline in the world, bordered by the Pacific (west), Arctic (north), and Atlantic (east) oceans.",
+      "reference": "Discover Canada, p. 43, 'Canada's Regions'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-03",
+      "question": "What are the five distinct regions of Canada described in Discover Canada?",
+      "options": [
+        "Atlantic Provinces, Central Canada, Prairie Provinces, West Coast, and Northern Territories",
+        "East, West, North, South, and Maritime",
+        "Upper Canada, Lower Canada, Acadia, Prairies, and Arctic",
+        "Newfoundland, Quebec, Ontario, Alberta, and Yukon"
+      ],
+      "correctAnswer": "Atlantic Provinces, Central Canada, Prairie Provinces, West Coast, and Northern Territories",
+      "explanation": "Together, these five regions encompass Canada's 10 provinces and 3 territories.",
+      "reference": "Discover Canada, p. 44, 'The Regions of Canada'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-04",
+      "question": "How many provinces and territories make up Canada?",
+      "options": [
+        "10 provinces and 3 territories",
+        "13 provinces and no territories",
+        "8 provinces and 5 territories",
+        "12 provinces and 2 territories"
+      ],
+      "correctAnswer": "10 provinces and 3 territories",
+      "explanation": "Provinces derive authority directly from the Constitution; territories have delegated powers from the federal Parliament.",
+      "reference": "Discover Canada, p. 44, 'Provinces and Territories'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-05",
+      "question": "What is the capital city of Canada, and when was it chosen by Queen Victoria?",
+      "options": [
+        "Ottawa, chosen in 1857",
+        "Toronto, chosen in 1867",
+        "Montreal, chosen in 1848",
+        "Kingston, chosen in 1841"
+      ],
+      "correctAnswer": "Ottawa, chosen in 1857",
+      "explanation": "Situated on the Ottawa River on the Ontario–Quebec border, Ottawa is Canada's fourth-largest metropolitan area and the National Capital.",
+      "reference": "Discover Canada, p. 44, 'The National Capital'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-06",
+      "question": "Which Canadian province is the largest by land area?",
+      "options": [
+        "Quebec",
+        "Ontario",
+        "British Columbia",
+        "Alberta"
+      ],
+      "correctAnswer": "Quebec",
+      "explanation": "Quebec is the largest province by area (~1.54 million km²). Among all jurisdictions including territories, Nunavut is larger.",
+      "reference": "Discover Canada, p. 46, 'Quebec'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-07",
+      "question": "Which Canadian province is the smallest by both land area and population?",
+      "options": [
+        "Prince Edward Island",
+        "Nova Scotia",
+        "New Brunswick",
+        "Newfoundland and Labrador"
+      ],
+      "correctAnswer": "Prince Edward Island",
+      "explanation": "PEI is Canada's smallest province (~175,000 residents), known as the 'Birthplace of Confederation' for the 1864 Charlottetown Conference.",
+      "reference": "Discover Canada, p. 45, 'Prince Edward Island'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-08",
+      "question": "Which province or territory has the smallest population in Canada (about 43,000 in 2026)?",
+      "options": [
+        "Nunavut",
+        "Yukon",
+        "Northwest Territories",
+        "Prince Edward Island"
+      ],
+      "correctAnswer": "Nunavut",
+      "explanation": "As of 2026 Statistics Canada estimates, Nunavut has the smallest population (~43,200), followed closely by the Northwest Territories (~46,000) and Yukon (~50,600).",
+      "reference": "Discover Canada, p. 50, 'Nunavut'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-09",
+      "question": "Approximately how many people live in Canada as of 2026?",
+      "options": [
+        "About 41.8 million",
+        "About 25 million",
+        "About 34 million",
+        "About 55 million"
+      ],
+      "correctAnswer": "About 41.8 million",
+      "explanation": "Discover Canada's 2012 text printed ~34 million. Statistics Canada estimates Canada's population reached roughly 41.8 million by 2026.",
+      "reference": "Discover Canada, p. 44, 'Population'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-10",
+      "question": "What is the capital city of Ontario?",
+      "options": [
+        "Toronto",
+        "Ottawa",
+        "Hamilton",
+        "Kingston"
+      ],
+      "correctAnswer": "Toronto",
+      "explanation": "Toronto is Ontario's capital and Canada's largest city, while Ottawa (also in Ontario) is the national capital.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-11",
+      "question": "What is the capital city of Quebec?",
+      "options": [
+        "Quebec City",
+        "Montreal",
+        "Gatineau",
+        "Sherbrooke"
+      ],
+      "correctAnswer": "Quebec City",
+      "explanation": "Quebec City is the capital, while Montreal is Quebec's largest city and the second-largest primarily French-speaking city in the world after Paris.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-12",
+      "question": "What is the capital city of British Columbia?",
+      "options": [
+        "Victoria",
+        "Vancouver",
+        "Kelowna",
+        "Surrey"
+      ],
+      "correctAnswer": "Victoria",
+      "explanation": "Located on Vancouver Island, Victoria is BC's capital, a major tourist destination, and headquarters of the Pacific naval fleet.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-13",
+      "question": "What is the capital city of Alberta?",
+      "options": [
+        "Edmonton",
+        "Calgary",
+        "Banff",
+        "Red Deer"
+      ],
+      "correctAnswer": "Edmonton",
+      "explanation": "Edmonton is Alberta's capital and northern hub; Calgary is its largest city and a major energy and corporate centre.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-14",
+      "question": "What is the capital city of Manitoba?",
+      "options": [
+        "Winnipeg",
+        "Brandon",
+        "Churchill",
+        "Thompson"
+      ],
+      "correctAnswer": "Winnipeg",
+      "explanation": "Winnipeg is home to the historic French-speaking community of St. Boniface and the intersection of Portage and Main.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-15",
+      "question": "What is the capital city of Saskatchewan?",
+      "options": [
+        "Regina",
+        "Saskatoon",
+        "Prince Albert",
+        "Moose Jaw"
+      ],
+      "correctAnswer": "Regina",
+      "explanation": "Regina is the capital and home to the RCMP training academy; Saskatoon is the province's largest city.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-16",
+      "question": "What is the capital city of Nova Scotia?",
+      "options": [
+        "Halifax",
+        "Sydney",
+        "Dartmouth",
+        "Truro"
+      ],
+      "correctAnswer": "Halifax",
+      "explanation": "Halifax is Atlantic Canada's largest city and home to the East Coast base of the Royal Canadian Navy.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-17",
+      "question": "What is the capital city of New Brunswick?",
+      "options": [
+        "Fredericton",
+        "Moncton",
+        "Saint John",
+        "Bathurst"
+      ],
+      "correctAnswer": "Fredericton",
+      "explanation": "Fredericton is the historic capital, while Saint John is the largest port city and Moncton is the largest French-English hub.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-18",
+      "question": "What is the capital city of Prince Edward Island?",
+      "options": [
+        "Charlottetown",
+        "Summerside",
+        "Halifax",
+        "Moncton"
+      ],
+      "correctAnswer": "Charlottetown",
+      "explanation": "Charlottetown hosted the 1864 Charlottetown Conference, earning PEI the nickname 'Birthplace of Confederation.'",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-19",
+      "question": "What is the capital city of Newfoundland and Labrador?",
+      "options": [
+        "St. John's",
+        "Saint John",
+        "Corner Brook",
+        "Gander"
+      ],
+      "correctAnswer": "St. John's",
+      "explanation": "Be careful not to confuse St. John's (NL capital) with Saint John (a city in New Brunswick)!",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-20",
+      "question": "What is the capital city of Yukon?",
+      "options": [
+        "Whitehorse",
+        "Yellowknife",
+        "Iqaluit",
+        "Dawson City"
+      ],
+      "correctAnswer": "Whitehorse",
+      "explanation": "Whitehorse is Yukon's capital and holds the majority of the territory's population.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-21",
+      "question": "What is the capital city of the Northwest Territories?",
+      "options": [
+        "Yellowknife",
+        "Whitehorse",
+        "Iqaluit",
+        "Inuvik"
+      ],
+      "correctAnswer": "Yellowknife",
+      "explanation": "Founded in 1935 after gold was discovered, Yellowknife sits on the north shore of Great Slave Lake.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-22",
+      "question": "What is the capital city of Nunavut?",
+      "options": [
+        "Iqaluit",
+        "Yellowknife",
+        "Whitehorse",
+        "Rankin Inlet"
+      ],
+      "correctAnswer": "Iqaluit",
+      "explanation": "Formerly called Frobisher Bay, Iqaluit lies on Baffin Island and means 'many fish' in Inuktitut.",
+      "reference": "Discover Canada, p. 44, 'Capital City Table'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-23",
+      "question": "Which four provinces make up the Atlantic Provinces?",
+      "options": [
+        "Newfoundland and Labrador, Prince Edward Island, Nova Scotia, and New Brunswick",
+        "Quebec, Nova Scotia, New Brunswick, and PEI",
+        "Nova Scotia, New Brunswick, PEI, and Ontario",
+        "Newfoundland and Labrador, Quebec, Nova Scotia, and New Brunswick"
+      ],
+      "correctAnswer": "Newfoundland and Labrador, Prince Edward Island, Nova Scotia, and New Brunswick",
+      "explanation": "Note that 'the Maritimes' refers to PEI, Nova Scotia, and New Brunswick—while 'Atlantic Provinces' adds Newfoundland and Labrador.",
+      "reference": "Discover Canada, p. 45, 'The Atlantic Provinces'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-24",
+      "question": "Which province is the oldest colony of the British Empire and has its own unique time zone (30 minutes ahead of Atlantic Time)?",
+      "options": [
+        "Newfoundland and Labrador",
+        "Nova Scotia",
+        "Prince Edward Island",
+        "New Brunswick"
+      ],
+      "correctAnswer": "Newfoundland and Labrador",
+      "explanation": "Newfoundland and Labrador is the easternmost point in North America and joined Confederation in 1949.",
+      "reference": "Discover Canada, p. 45, 'Newfoundland and Labrador'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-25",
+      "question": "What connects Prince Edward Island to mainland New Brunswick?",
+      "options": [
+        "The Confederation Bridge (one of the longest continuous multi-span bridges in the world)",
+        "The Peace Arch",
+        "The Thousand Islands Bridge",
+        "The Lions Gate Bridge"
+      ],
+      "correctAnswer": "The Confederation Bridge (one of the longest continuous multi-span bridges in the world)",
+      "explanation": "Opened in 1997, the 12.9-km Confederation Bridge spans the Northumberland Strait.",
+      "reference": "Discover Canada, p. 45, 'Prince Edward Island'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-26",
+      "question": "What is the Bay of Fundy (between Nova Scotia and New Brunswick) world-famous for?",
+      "options": [
+        "Having the highest tides in the world",
+        "Having the warmest tropical coral reefs",
+        "Being the deepest freshwater lake in Canada",
+        "Containing the world's largest oil sands"
+      ],
+      "correctAnswer": "Having the highest tides in the world",
+      "explanation": "Tides in the Bay of Fundy can rise and fall more than 16 metres (over 50 feet).",
+      "reference": "Discover Canada, p. 45, 'Nova Scotia'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-27",
+      "question": "Which two provinces make up 'Central Canada' and contain more than half of Canada's population?",
+      "options": [
+        "Ontario and Quebec",
+        "Manitoba and Saskatchewan",
+        "Alberta and British Columbia",
+        "Ontario and Manitoba"
+      ],
+      "correctAnswer": "Ontario and Quebec",
+      "explanation": "Together, Ontario (~16.3M) and Quebec (~9.1M) account for over 60% of Canada's population and about three-quarters of its manufactured goods.",
+      "reference": "Discover Canada, p. 46, 'Central Canada'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-28",
+      "question": "Which Great Lake is located ENTIRELY within the United States and does NOT border Ontario?",
+      "options": [
+        "Lake Michigan",
+        "Lake Superior",
+        "Lake Huron",
+        "Lake Ontario"
+      ],
+      "correctAnswer": "Lake Michigan",
+      "explanation": "Four of the five Great Lakes (Superior, Huron, Erie, and Ontario) are shared between Canada and the United States; Lake Michigan lies completely within the U.S.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-29",
+      "question": "How many of the five Great Lakes are entirely within Canada's borders?",
+      "options": [
+        "None of them",
+        "One (Lake Superior)",
+        "Two (Ontario and Erie)",
+        "All five"
+      ],
+      "correctAnswer": "None of them",
+      "explanation": "Ontario borders four Great Lakes (Superior, Huron, Erie, and Ontario), all shared with the U.S., while Lake Michigan is entirely inside the U.S.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-30",
+      "question": "Which province contains over one-third of Canada's entire population (~16.3 million in 2026)?",
+      "options": [
+        "Ontario",
+        "Quebec",
+        "British Columbia",
+        "Alberta"
+      ],
+      "correctAnswer": "Ontario",
+      "explanation": "Ontario is Canada's most populous province and a major hub for finance, manufacturing, technology, and immigration.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-31",
+      "question": "Which three provinces make up the Prairie Provinces?",
+      "options": [
+        "Manitoba, Saskatchewan, and Alberta",
+        "Alberta, British Columbia, and Yukon",
+        "Ontario, Manitoba, and Saskatchewan",
+        "Manitoba, Quebec, and Nunavut"
+      ],
+      "correctAnswer": "Manitoba, Saskatchewan, and Alberta",
+      "explanation": "Rich in energy resources and some of the world's most fertile farmland, the Prairies are mostly flat plains stretching toward the Rocky Mountains.",
+      "reference": "Discover Canada, p. 47, 'The Prairie Provinces'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-32",
+      "question": "Which Prairie province has the largest Indigenous (Aboriginal) population among Canada's provinces as a percentage of its population?",
+      "options": [
+        "Manitoba",
+        "Alberta",
+        "Saskatchewan",
+        "Ontario"
+      ],
+      "correctAnswer": "Manitoba",
+      "explanation": "Discover Canada notes Manitoba has the largest share of Aboriginal people of any province (over 15%), alongside a vibrant Ukrainian and French-speaking (St. Boniface) heritage.",
+      "reference": "Discover Canada, p. 47, 'Manitoba'",
+      "category": "regions",
+      "difficulty": "hard"
+    },
+    {
+      "id": "rg-33",
+      "question": "Which province is known as the 'breadbasket of Canada' and holds about 40% of Canada's arable farmland?",
+      "options": [
+        "Saskatchewan",
+        "Manitoba",
+        "Alberta",
+        "Ontario"
+      ],
+      "correctAnswer": "Saskatchewan",
+      "explanation": "Saskatchewan is the country's largest producer of grains and oilseeds and holds the world's richest deposits of potash and uranium.",
+      "reference": "Discover Canada, p. 47–48, 'Saskatchewan'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-34",
+      "question": "Which national park in Alberta, established in 1885, is Canada's oldest national park?",
+      "options": [
+        "Banff National Park",
+        "Jasper National Park",
+        "Gros Morne National Park",
+        "Algonquin Park"
+      ],
+      "correctAnswer": "Banff National Park",
+      "explanation": "Located in the Rocky Mountains, Banff is one of five national parks in Alberta (along with Jasper, Waterton Lakes, Elk Island, and Wood Buffalo).",
+      "reference": "Discover Canada, p. 48, 'Alberta'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-35",
+      "question": "Which area in Alberta is famous for having some of the world's richest prehistoric dinosaur fossils?",
+      "options": [
+        "The Alberta Badlands (Royal Tyrrell Museum in Drumheller)",
+        "The Okanagan Valley",
+        "The Bay of Fundy",
+        "The Canadian Shield"
+      ],
+      "correctAnswer": "The Alberta Badlands (Royal Tyrrell Museum in Drumheller)",
+      "explanation": "Alberta is also famous for Lake Louise, beef cattle ranches, and the oil sands.",
+      "reference": "Discover Canada, p. 48, 'Alberta'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-36",
+      "question": "What are the Okanagan Valley's best-known agricultural industries in southern British Columbia?",
+      "options": [
+        "Fruit orchards and world-renowned wineries",
+        "Wheat farming and bison ranching",
+        "Maple syrup tapping and lobster fishing",
+        "Potato farming and dairy exclusively"
+      ],
+      "correctAnswer": "Fruit orchards and world-renowned wineries",
+      "explanation": "Its warm, dry valley climate makes the Okanagan famous for apples, peaches, cherries, grapes, and wine—one of Canada's standout agricultural regions.",
+      "reference": "Discover Canada, p. 49, 'British Columbia'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-37",
+      "question": "Approximately how many provincial parks are in British Columbia?",
+      "options": [
+        "About 600 provincial parks",
+        "About 50 provincial parks",
+        "About 120 provincial parks",
+        "About 2,000 provincial parks"
+      ],
+      "correctAnswer": "About 600 provincial parks",
+      "explanation": "Discover Canada highlights BC's unmatched natural beauty, including around 600 provincial parks and Pacific Rim coastlines.",
+      "reference": "Discover Canada, p. 49, 'British Columbia'",
+      "category": "regions",
+      "difficulty": "hard"
+    },
+    {
+      "id": "rg-38",
+      "question": "Which mountain range forms much of the boundary between British Columbia and Alberta?",
+      "options": [
+        "The Rocky Mountains",
+        "The Appalachian Mountains",
+        "The Laurentian Mountains",
+        "The Coast Mountains"
+      ],
+      "correctAnswer": "The Rocky Mountains",
+      "explanation": "The Rockies tower over western Alberta and eastern BC, while the Coast Mountains run along BC's Pacific coastline.",
+      "reference": "Discover Canada, p. 48–49, 'Alberta / British Columbia'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-39",
+      "question": "What is the highest mountain in Canada (located in Yukon)?",
+      "options": [
+        "Mount Logan (5,959 m)",
+        "Mount Robson",
+        "Mont Tremblant",
+        "Gros Morne"
+      ],
+      "correctAnswer": "Mount Logan (5,959 m)",
+      "explanation": "Located in Yukon's Kluane National Park, Mount Logan is named in honour of geologist Sir William Logan.",
+      "reference": "Discover Canada, p. 50, 'Yukon'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-40",
+      "question": "What is the longest river in Canada?",
+      "options": [
+        "The Mackenzie River (4,200 km)",
+        "The St. Lawrence River",
+        "The Fraser River",
+        "The Yukon River"
+      ],
+      "correctAnswer": "The Mackenzie River (4,200 km)",
+      "explanation": "Flowing through the Northwest Territories to the Arctic Ocean, the Mackenzie is North America's second-longest river system after the Mississippi.",
+      "reference": "Discover Canada, p. 49, 'Northwest Territories'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-41",
+      "question": "Approximately what fraction of Canada's entire land mass is made up of the three Northern Territories (Yukon, NWT, Nunavut)?",
+      "options": [
+        "One-third (1/3)",
+        "One-tenth (1/10)",
+        "One-half (1/2)",
+        "Two-thirds (2/3)"
+      ],
+      "correctAnswer": "One-third (1/3)",
+      "explanation": "Despite covering a third of Canada's land area, the three territories are home to only ~140,000 people combined.",
+      "reference": "Discover Canada, p. 49, 'The Northern Territories'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-42",
+      "question": "Why are the Northern Territories often called 'The Land of the Midnight Sun'?",
+      "options": [
+        "At the height of summer, daylight can last up to 24 hours; in winter, darkness lasts for months",
+        "Because they lie near the Equator",
+        "Because they never experience winter snow",
+        "Because Canada has only one time zone"
+      ],
+      "correctAnswer": "At the height of summer, daylight can last up to 24 hours; in winter, darkness lasts for months",
+      "explanation": "Because of Earth's axial tilt, regions north of the Arctic Circle experience prolonged polar day in summer and polar night in winter.",
+      "reference": "Discover Canada, p. 49, 'The Northern Territories'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-43",
+      "question": "What major historic event attracted thousands of prospectors to Yukon in the 1890s?",
+      "options": [
+        "The Klondike Gold Rush",
+        "The Diamond Boom",
+        "The Silver Strike",
+        "The Oil Sands Discovery"
+      ],
+      "correctAnswer": "The Klondike Gold Rush",
+      "explanation": "The Yukon Gold Rush of the 1890s sparked the territory's creation in 1898 and inspired writers like Robert Service and Jack London.",
+      "reference": "Discover Canada, p. 50, 'Yukon'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-44",
+      "question": "Which territory holds the record for the coldest temperature ever recorded in Canada (-63°C)?",
+      "options": [
+        "Yukon (Snag, 1947)",
+        "Nunavut",
+        "Northwest Territories",
+        "Saskatchewan"
+      ],
+      "correctAnswer": "Yukon (Snag, 1947)",
+      "explanation": "Snag, Yukon recorded -63°C (-81.4°F) in February 1947.",
+      "reference": "Discover Canada, p. 50, 'Yukon'",
+      "category": "regions",
+      "difficulty": "hard"
+    },
+    {
+      "id": "rg-45",
+      "question": "In Nunavut, approximately what percentage of the population is Inuit, and what is the first language in schools?",
+      "options": [
+        "About 85% Inuit; Inuktitut is an official language and the first language in schools",
+        "About 20% Inuit; French only",
+        "About 50% Inuit; German only",
+        "About 10% Inuit; Spanish only"
+      ],
+      "correctAnswer": "About 85% Inuit; Inuktitut is an official language and the first language in schools",
+      "explanation": "'Nunavut' means 'our land' in Inuktitut. The territory has a 19-member Legislative Assembly that governs by consensus.",
+      "reference": "Discover Canada, p. 50–51, 'Nunavut'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-46",
+      "question": "What is the role of the Canadian Rangers in Canada's Arctic?",
+      "options": [
+        "Part of the Canadian Armed Forces Reserve, providing Canada's eyes and ears in remote northern, coastal, and isolated areas",
+        "Border inspectors at Pearson International Airport",
+        "Provincial park lifeguards in Ontario",
+        "Commercial airline pilots in Yukon"
+      ],
+      "correctAnswer": "Part of the Canadian Armed Forces Reserve, providing Canada's eyes and ears in remote northern, coastal, and isolated areas",
+      "explanation": "Drawing heavily on Indigenous knowledge of the land, the Canadian Rangers conduct sovereignty patrols and search-and-rescue operations across the North.",
+      "reference": "Discover Canada, p. 51, 'The Canadian Rangers'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-47",
+      "question": "What is Canada's largest island (located in Nunavut)?",
+      "options": [
+        "Baffin Island",
+        "Vancouver Island",
+        "Prince Edward Island",
+        "Cape Breton Island"
+      ],
+      "correctAnswer": "Baffin Island",
+      "explanation": "Baffin Island is the fifth-largest island in the world and home to Iqaluit, Nunavut's capital.",
+      "reference": "Discover Canada, p. 50, 'Nunavut'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-48",
+      "question": "What percentage of the world's fresh water is estimated to be in Canada?",
+      "options": [
+        "About 20% (with Ontario containing roughly one-third of Canada's fresh water)",
+        "About 2%",
+        "About 50%",
+        "About 75%"
+      ],
+      "correctAnswer": "About 20% (with Ontario containing roughly one-third of Canada's fresh water)",
+      "explanation": "Canada contains more lakes than all other countries combined, holding roughly one-fifth of the world's fresh water supply.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-49",
+      "question": "What is the famous Arctic sea route connecting the Atlantic and Pacific Oceans through Canada's Arctic Archipelago?",
+      "options": [
+        "The Northwest Passage",
+        "The St. Lawrence Seaway",
+        "The Rideau Canal",
+        "The Belle Isle Strait"
+      ],
+      "correctAnswer": "The Northwest Passage",
+      "explanation": "For centuries European explorers searched for this route to Asia; today it represents a vital corridor of Canadian Arctic sovereignty.",
+      "reference": "Discover Canada, p. 49, 'The Northern Territories'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-50",
+      "question": "Which city is Canada's most populous city (about 3+ million city proper, 6+ million metro)?",
+      "options": [
+        "Toronto",
+        "Montreal",
+        "Vancouver",
+        "Calgary"
+      ],
+      "correctAnswer": "Toronto",
+      "explanation": "Toronto is followed by Montreal and Vancouver as Canada's largest metropolitan areas.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-51",
+      "question": "Which Canadian city is the second-largest primarily French-speaking city in the world after Paris?",
+      "options": [
+        "Montreal",
+        "Quebec City",
+        "Ottawa",
+        "Moncton"
+      ],
+      "correctAnswer": "Montreal",
+      "explanation": "Montreal is Quebec's largest city and a global centre of commerce, culture, technology, and bilingualism.",
+      "reference": "Discover Canada, p. 46, 'Quebec'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-52",
+      "question": "Which province is known for its famous red soil, lobster fisheries, potatoes, and the classic novel 'Anne of Green Gables'?",
+      "options": [
+        "Prince Edward Island",
+        "Nova Scotia",
+        "New Brunswick",
+        "Newfoundland and Labrador"
+      ],
+      "correctAnswer": "Prince Edward Island",
+      "explanation": "PEI's rolling green hills, sandy beaches, and iron-rich red soil make it a top Canadian tourism destination.",
+      "reference": "Discover Canada, p. 45, 'Prince Edward Island'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-53",
+      "question": "Which major river links the Great Lakes to the Atlantic Ocean and runs through Quebec?",
+      "options": [
+        "The St. Lawrence River",
+        "The Mackenzie River",
+        "The Red River",
+        "The Athabasca River"
+      ],
+      "correctAnswer": "The St. Lawrence River",
+      "explanation": "The St. Lawrence River and Seaway form a vital shipping artery into the industrial heart of North America.",
+      "reference": "Discover Canada, p. 46, 'Quebec'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-54",
+      "question": "Which region in Ontario is world-famous for its hydroelectric power and massive waterfalls bordering New York State?",
+      "options": [
+        "Niagara Falls",
+        "Bay of Fundy",
+        "Athabasca Falls",
+        "Montmorency Falls"
+      ],
+      "correctAnswer": "Niagara Falls",
+      "explanation": "Niagara Falls is both a major clean-energy source and one of North America's most visited natural wonders.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-55",
+      "question": "Which province's nickname is 'Canada's Ocean Playground'?",
+      "options": [
+        "Nova Scotia",
+        "Prince Edward Island",
+        "British Columbia",
+        "Newfoundland and Labrador"
+      ],
+      "correctAnswer": "Nova Scotia",
+      "explanation": "Home to the famous Royal Nova Scotia International Tattoo and Peggy's Cove, Nova Scotia celebrates a rich maritime and Celtic heritage.",
+      "reference": "Discover Canada, p. 45, 'Nova Scotia'",
+      "category": "regions",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rg-56",
+      "question": "True or False: All three northern territories share the same single provincial Premier.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Each territory has its own elected Legislative Assembly, Premier, and federally appointed Commissioner.",
+      "reference": "Discover Canada, p. 35, 'Territorial Government'",
+      "category": "regions",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rg-57",
+      "question": "What is the northernmost permanently inhabited settlement in Canada (and the world), located in Nunavut?",
+      "options": [
+        "Alert",
+        "Iqaluit",
+        "Inuvik",
+        "Churchill"
+      ],
+      "correctAnswer": "Alert",
+      "explanation": "Alert sits on Ellesmere Island roughly 817 km from the North Pole and houses military and weather personnel.",
+      "reference": "Discover Canada, p. 50, 'Nunavut'",
+      "category": "regions",
+      "difficulty": "hard"
+    },
+    {
+      "id": "rg-58",
+      "question": "Which Canadian city has the mildest winter climate of any major city in Canada?",
+      "options": [
+        "Victoria, British Columbia",
+        "Toronto, Ontario",
+        "Halifax, Nova Scotia",
+        "Calgary, Alberta"
+      ],
+      "correctAnswer": "Victoria, British Columbia",
+      "explanation": "Warm Pacific ocean currents give Victoria and coastal BC mild winters compared to the rest of Canada.",
+      "reference": "Discover Canada, p. 49, 'British Columbia'",
+      "category": "regions",
+      "difficulty": "medium"
+    }
+  ]
+}

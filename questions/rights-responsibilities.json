@@ -1,604 +1,630 @@
 {
+  "category": "rights-responsibilities",
+  "title": "Rights & Responsibilities",
   "questions": [
     {
-      "id": "r1",
-      "question": "What document guarantees rights and freedoms for all Canadians?",
+      "id": "rr-01",
+      "question": "Which historic charter signed in 1215 is part of Canada's heritage of rights and freedoms?",
       "options": [
-        "The British North America Act",
-        "The Canadian Charter of Rights and Freedoms",
-        "The Declaration of Independence",
-        "The Treaty of Paris"
+        "Magna Carta (The Great Charter of Freedoms)",
+        "The Treaty of Paris",
+        "The Quebec Act",
+        "The Statute of Westminster"
       ],
-      "correctAnswer": "The Canadian Charter of Rights and Freedoms",
-      "explanation": "The Canadian Charter of Rights and Freedoms is part of the Constitution Act, 1982 and guarantees the rights and freedoms of all Canadians.",
-      "reference": "Discover Canada, p. 46",
+      "correctAnswer": "Magna Carta (The Great Charter of Freedoms)",
+      "explanation": "Signed in 1215 in England, Magna Carta established principles including freedom of conscience, fair trials, and the rule of law that underpin Canadian liberties today.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-02",
+      "question": "What does 'habeas corpus' mean in Canadian law?",
+      "options": [
+        "The right to challenge unlawful detention by the state",
+        "The right to own property without government interference",
+        "The duty to serve on a jury when called",
+        "The right to vote in federal and provincial elections"
+      ],
+      "correctAnswer": "The right to challenge unlawful detention by the state",
+      "explanation": "Habeas corpus, inherited from English common law, protects individuals from arbitrary imprisonment by allowing them to challenge their detention before a court.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-03",
+      "question": "What two key documents contain the core rights and freedoms of Canadians?",
+      "options": [
+        "The Constitution of Canada (including the Charter) and Magna Carta heritage",
+        "The Criminal Code and the Official Languages Act",
+        "The British North America Act and the Immigration Act",
+        "The Indian Act and the Electoral Act"
+      ],
+      "correctAnswer": "The Constitution of Canada (including the Charter) and Magna Carta heritage",
+      "explanation": "Canadian rights derive from British law heritage (including Magna Carta) and are entrenched in the Constitution of Canada, amended in 1982 to include the Charter of Rights and Freedoms.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-04",
+      "question": "In what year was the Canadian Charter of Rights and Freedoms entrenched in the Constitution?",
+      "options": [
+        "1982",
+        "1867",
+        "1965",
+        "1949"
+      ],
+      "correctAnswer": "1982",
+      "explanation": "Queen Elizabeth II proclaimed the amended Constitution of Canada in Ottawa on April 17, 1982, formally entrenching the Canadian Charter of Rights and Freedoms.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "easy"
     },
     {
-      "id": "r2",
-      "question": "Which of the following is NOT a right guaranteed by the Canadian Charter of Rights and Freedoms?",
+      "id": "rr-05",
+      "question": "What phrase opens the Canadian Charter of Rights and Freedoms?",
       "options": [
-        "Freedom of expression",
-        "Freedom of religion",
-        "The right to own property",
-        "The right to equality"
+        "Whereas Canada is founded upon principles that recognize the supremacy of God and the rule of law",
+        "We the people of Canada declare our independence",
+        "Peace, order, and good government for all provinces",
+        "Every citizen shall be guaranteed employment and housing"
       ],
-      "correctAnswer": "The right to own property",
-      "explanation": "While property rights are protected by law, they are not specifically guaranteed in the Charter of Rights and Freedoms.",
-      "reference": "Discover Canada, p. 46",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r3",
-      "question": "What is an example of a responsibility of Canadian citizenship?",
-      "options": [
-        "To vote in elections",
-        "To join a political party",
-        "To own a business",
-        "To attend church"
-      ],
-      "correctAnswer": "To vote in elections",
-      "explanation": "Voting in elections is an important responsibility of Canadian citizenship, along with obeying the law, serving on a jury, and respecting the rights and freedoms of others.",
-      "reference": "Discover Canada, p. 9",
-      "category": "rights-responsibilities",
-      "difficulty": "easy"
-    },
-    {
-      "id": "r4",
-      "question": "At what age can Canadians vote in federal elections?",
-      "options": [
-        "16 years",
-        "18 years",
-        "19 years",
-        "21 years"
-      ],
-      "correctAnswer": "18 years",
-      "explanation": "Canadian citizens who are 18 years or older have the right to vote in federal, provincial/territorial, and municipal elections.",
-      "reference": "Discover Canada, p. 36",
-      "category": "rights-responsibilities",
-      "difficulty": "easy"
-    },
-    {
-      "id": "r5",
-      "question": "What does it mean to serve on a jury?",
-      "options": [
-        "To work for the government",
-        "To help decide the outcome of a court case",
-        "To run for political office",
-        "To serve in the military"
-      ],
-      "correctAnswer": "To help decide the outcome of a court case",
-      "explanation": "Serving on a jury is a responsibility of Canadian citizenship. Jurors help decide the outcome of court cases based on evidence presented in court.",
-      "reference": "Discover Canada, p. 9",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r6",
-      "question": "What does freedom of conscience and religion mean in Canada?",
-      "options": [
-        "The government chooses which religions are acceptable",
-        "Everyone must follow the most common religion",
-        "People can follow the religion of their choice or no religion",
-        "Religious laws take precedence over civil laws"
-      ],
-      "correctAnswer": "People can follow the religion of their choice or no religion",
-      "explanation": "In Canada, freedom of conscience and religion means that people are free to follow the religion of their choice or to not follow any religion at all.",
-      "reference": "Discover Canada, p. 46",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r7",
-      "question": "What does it mean to take responsibility for oneself and one's family in Canada?",
-      "options": [
-        "The government provides everything for citizens",
-        "Citizens should be self-reliant and contribute to society",
-        "Each community must be self-sufficient",
-        "Only the wealthy need to support themselves"
-      ],
-      "correctAnswer": "Citizens should be self-reliant and contribute to society",
-      "explanation": "Taking responsibility for yourself and your family means working hard, getting an education, taking care of your family, and not expecting others to support you if you can support yourself.",
-      "reference": "Discover Canada, p. 8",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r8",
-      "question": "What is the 'notwithstanding clause' in the Canadian Charter of Rights and Freedoms?",
-      "options": [
-        "A law that cannot be changed",
-        "A provision that allows Parliament or provincial legislatures to override certain rights temporarily",
-        "A statement that gives additional rights to minorities",
-        "The section that defines who is a Canadian citizen"
-      ],
-      "correctAnswer": "A provision that allows Parliament or provincial legislatures to override certain rights temporarily",
-      "explanation": "The notwithstanding clause (Section 33) allows Parliament or provincial legislatures to override certain rights in the Charter for a period of up to five years.",
-      "reference": "Discover Canada, p. 48",
+      "correctAnswer": "Whereas Canada is founded upon principles that recognize the supremacy of God and the rule of law",
+      "explanation": "The preamble highlights both the spiritual heritage and the importance of the rule of law in Canada's constitutional democracy.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "hard"
     },
     {
-      "id": "r9",
-      "question": "What is one responsibility of Canadian citizenship mentioned in the citizenship oath?",
+      "id": "rr-06",
+      "question": "Which of the following lists the four Fundamental Freedoms in the Canadian Charter?",
       "options": [
-        "To learn both official languages",
-        "To maintain Canadian traditions",
-        "To uphold Canada's democratic values",
-        "To join the Canadian Armed Forces"
+        "Conscience and religion; thought, belief, opinion and expression; peaceful assembly; association",
+        "Mobility; education; healthcare; employment",
+        "Voting; running for office; free press; jury service",
+        "Property ownership; tax exemption; religious schools; bilingual work"
       ],
-      "correctAnswer": "To uphold Canada's democratic values",
-      "explanation": "In the citizenship oath, new citizens swear to faithfully observe the laws of Canada and fulfill their duties as Canadian citizens, which includes upholding Canada's democratic values.",
-      "reference": "Discover Canada, p. 9",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r10",
-      "question": "What is the significance of the rule of law in Canada?",
-      "options": [
-        "Only certain groups must obey the law",
-        "The law applies differently to different people",
-        "No person or group is above the law",
-        "Laws are created by the courts"
-      ],
-      "correctAnswer": "No person or group is above the law",
-      "explanation": "The rule of law is a fundamental principle in Canada meaning that no person or group is above the law. Everyone, including government officials, police, and military, must obey the law.",
-      "reference": "Discover Canada, p. 8",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r11",
-      "question": "What is meant by the term 'equality rights' in the Canadian Charter of Rights and Freedoms?",
-      "options": [
-        "Everyone has the right to vote",
-        "Everyone has the right to the same income",
-        "Everyone has the right to equal protection under the law without discrimination",
-        "Everyone has the right to free education"
-      ],
-      "correctAnswer": "Everyone has the right to equal protection under the law without discrimination",
-      "explanation": "Equality rights in the Charter mean that every individual is equal before and under the law without discrimination based on race, national or ethnic origin, colour, religion, sex, age, or mental or physical disability.",
-      "reference": "Discover Canada, p. 47",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r12",
-      "question": "What is the significance of the Canadian Multiculturalism Act?",
-      "options": [
-        "It provides funding for cultural festivals",
-        "It establishes English and French as official languages",
-        "It recognizes and promotes the understanding that multiculturalism reflects Canada's diversity",
-        "It restricts immigration to preserve Canadian culture"
-      ],
-      "correctAnswer": "It recognizes and promotes the understanding that multiculturalism reflects Canada's diversity",
-      "explanation": "The Canadian Multiculturalism Act recognizes multiculturalism as a fundamental characteristic of Canadian society, acknowledging the freedom of all Canadians to preserve and share their cultural heritage.",
-      "reference": "Discover Canada, p. 13",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r13",
-      "question": "What responsibilities do Canadian citizens have regarding jury duty?",
-      "options": [
-        "Only lawyers need to serve on juries",
-        "Citizens can choose whether to participate or not",
-        "If called to do so, citizens must serve on a jury",
-        "Only those with legal training can serve on juries"
-      ],
-      "correctAnswer": "If called to do so, citizens must serve on a jury",
-      "explanation": "Serving on a jury is a responsibility of citizenship. If called to do so, citizens must participate, unless they have a valid reason for exemption.",
-      "reference": "Discover Canada, p. 9",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r14",
-      "question": "What is the 'reasonable limits' clause in the Charter?",
-      "options": [
-        "A clause that limits rights to reasonable people",
-        "A provision that allows limits on rights if justified in a free and democratic society",
-        "A clause that sets reasonable time limits for court cases",
-        "A provision that establishes reasonable prices for government services"
-      ],
-      "correctAnswer": "A provision that allows limits on rights if justified in a free and democratic society",
-      "explanation": "Section 1 of the Charter allows for 'reasonable limits' on rights and freedoms if they can be justified in a free and democratic society, such as laws against hate speech.",
-      "reference": "Discover Canada, p. 48",
-      "category": "rights-responsibilities",
-      "difficulty": "hard"
-    },
-    {
-      "id": "r15",
-      "question": "What does it mean to 'take responsibility for oneself and one's family' in Canada?",
-      "options": [
-        "The government will always provide for citizens' needs",
-        "Family members must live together",
-        "Working hard, getting an education, and caring for your family",
-        "Having a large number of children"
-      ],
-      "correctAnswer": "Working hard, getting an education, and caring for your family",
-      "explanation": "Taking responsibility for oneself and one's family means getting an education, working hard, caring for family members, and avoiding becoming dependent on others for support if possible.",
-      "reference": "Discover Canada, p. 9",
+      "correctAnswer": "Conscience and religion; thought, belief, opinion and expression; peaceful assembly; association",
+      "explanation": "Section 2 of the Charter protects these four fundamental freedoms, including freedom of the press and other media of communication.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "easy"
     },
     {
-      "id": "r16",
-      "question": "What rights does the Official Languages Act protect?",
+      "id": "rr-07",
+      "question": "What do 'Mobility Rights' guarantee to Canadian citizens?",
       "options": [
-        "The right to speak any language in public",
-        "The right to receive federal government services in English or French",
-        "The right to be educated in any language",
-        "The right to create new official languages"
+        "The right to live and work anywhere in Canada, enter and leave Canada freely, and apply for a passport",
+        "The right to free public transit across provincial borders",
+        "The right to move to any Commonwealth country without a visa",
+        "The right to drive without a provincial licence anywhere in Canada"
       ],
-      "correctAnswer": "The right to receive federal government services in English or French",
-      "explanation": "The Official Languages Act ensures that federal government services are provided in both English and French, and supports the development of English and French linguistic minority communities.",
-      "reference": "Discover Canada, p. 39",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r17",
-      "question": "What is the responsibility of Canadian citizens regarding income tax?",
-      "options": [
-        "Only wealthy citizens pay income tax",
-        "Citizens can choose whether to pay taxes",
-        "All citizens must honestly declare their income and pay any taxes due",
-        "Income tax is only collected in certain provinces"
-      ],
-      "correctAnswer": "All citizens must honestly declare their income and pay any taxes due",
-      "explanation": "It is the responsibility of Canadian citizens to honestly declare their income and pay their fair share of taxes, which fund public services and facilities like schools, hospitals, and roads.",
-      "reference": "Discover Canada, p. 9",
+      "correctAnswer": "The right to live and work anywhere in Canada, enter and leave Canada freely, and apply for a passport",
+      "explanation": "Section 6 of the Charter ensures citizens can reside and seek employment in any province or territory and enter, remain in, and leave Canada.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "easy"
     },
     {
-      "id": "r18",
-      "question": "What are 'mobility rights' in the Canadian Charter of Rights and Freedoms?",
+      "id": "rr-08",
+      "question": "Which of the following rights in the Charter applies specifically to First Nations, Inuit, and Métis peoples?",
       "options": [
-        "The right to free public transportation",
-        "The right to live and work anywhere in Canada",
-        "The right to travel internationally",
-        "The right to drive a vehicle"
+        "Aboriginal Peoples' Rights (treaty and other rights not negatively affected by the Charter)",
+        "Mobility Rights only",
+        "Official Language Rights only",
+        "The right to bear arms"
       ],
-      "correctAnswer": "The right to live and work anywhere in Canada",
-      "explanation": "Mobility rights allow Canadian citizens and permanent residents to move to and take up residence in any province or territory, and to pursue a livelihood anywhere in Canada.",
-      "reference": "Discover Canada, p. 47",
+      "correctAnswer": "Aboriginal Peoples' Rights (treaty and other rights not negatively affected by the Charter)",
+      "explanation": "Both the Charter (Section 25) and Section 35 of the Constitution Act, 1982 affirm that Indigenous peoples' Aboriginal and treaty rights are protected.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "medium"
     },
     {
-      "id": "r19",
-      "question": "What is the responsibility of Canadian citizens regarding the environment?",
+      "id": "rr-09",
+      "question": "What do 'Official Language Rights' and 'Minority Language Educational Rights' guarantee?",
       "options": [
-        "There are no environmental responsibilities for citizens",
-        "Only government is responsible for environmental protection",
-        "Citizens should help protect Canada's natural, cultural, and architectural heritage",
-        "Citizens must join environmental organizations"
+        "English and French have equal status in Parliament and federal government, and minority-language communities have education rights",
+        "Every province must offer all schools in five different languages",
+        "All private businesses in Canada must operate solely in French",
+        "Citizens must speak both English and French fluently to vote"
       ],
-      "correctAnswer": "Citizens should help protect Canada's natural, cultural, and architectural heritage",
-      "explanation": "Canadian citizens have a responsibility to protect and care for the environment and Canada's natural, cultural, and architectural heritage for future generations.",
-      "reference": "Discover Canada, p. 9",
+      "correctAnswer": "English and French have equal status in Parliament and federal government, and minority-language communities have education rights",
+      "explanation": "Sections 16–23 of the Charter protect equality of English and French in federal institutions and ensure French and English minority education rights where numbers warrant.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "medium"
     },
     {
-      "id": "r20",
-      "question": "What legal protections exist regarding the treatment of people accused of crimes in Canada?",
+      "id": "rr-10",
+      "question": "What is a fundamental characteristic of Canadian heritage and identity mentioned in the Charter?",
       "options": [
-        "The right to be presumed innocent until proven guilty",
-        "The right to avoid trial through payment of fines",
-        "The right to choose your own judge",
-        "The right to refuse to participate in the legal process"
+        "Multiculturalism",
+        "A single national religion",
+        "Unitary central government",
+        "Mandatory military service"
       ],
-      "correctAnswer": "The right to be presumed innocent until proven guilty",
-      "explanation": "The Charter guarantees that anyone charged with an offense is presumed innocent until proven guilty according to law in a fair and public hearing by an independent and impartial tribunal.",
-      "reference": "Discover Canada, p. 47",
+      "correctAnswer": "Multiculturalism",
+      "explanation": "Canadians respect diversity and strive to avoid stereotypes. Section 27 of the Charter directs courts to interpret rights consistently with preserving Canada's multicultural heritage.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "r21",
-      "question": "What are the fundamental freedoms guaranteed in the Canadian Charter of Rights and Freedoms?",
+      "id": "rr-11",
+      "question": "Under Canadian law, are men and women equal?",
       "options": [
-        "Freedom from taxation and military service",
-        "Freedom of conscience, religion, expression, assembly, and association",
-        "Freedom to own guns and property",
-        "Freedom to live anywhere in the world"
+        "Yes, women and men are equal under the law",
+        "Only in federal employment, not in family law",
+        "Only after age 21",
+        "Equality applies only to Canadian-born citizens"
       ],
-      "correctAnswer": "Freedom of conscience, religion, expression, assembly, and association",
-      "explanation": "Section 2 of the Charter guarantees fundamental freedoms including freedom of conscience, religion, thought, belief, expression, peaceful assembly, and association.",
-      "reference": "Discover Canada, p. 46",
+      "correctAnswer": "Yes, women and men are equal under the law",
+      "explanation": "Canada's openness and generosity do not extend to barbaric cultural practices that tolerate spousal abuse, 'honour killings', female genital mutilation, or other gender-based violence.",
+      "reference": "Discover Canada, p. 9, 'The Equality of Women and Men'",
       "category": "rights-responsibilities",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "r22",
-      "question": "What rights are guaranteed under 'legal rights' in the Charter?",
+      "id": "rr-12",
+      "question": "Which of the following is NOT one of the six official citizenship responsibilities listed in Discover Canada?",
       "options": [
-        "The right to free healthcare and education",
-        "The right to fair wages and employment",
-        "The right to life, liberty, and security of the person",
-        "The right to social welfare and public housing"
-      ],
-      "correctAnswer": "The right to life, liberty, and security of the person",
-      "explanation": "Legal rights in the Charter include the right to life, liberty and security of the person, protection against unreasonable search and seizure, and rights upon detention or arrest.",
-      "reference": "Discover Canada, p. 47",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r23",
-      "question": "Which of the following is NOT considered a responsibility of citizenship?",
-      "options": [
-        "Obeying the law",
-        "Serving on a jury when called",
         "Joining a political party",
+        "Obeying the law",
+        "Serving on a jury",
         "Helping others in the community"
       ],
       "correctAnswer": "Joining a political party",
-      "explanation": "While citizens are free to join political parties, it is not considered a responsibility of citizenship. Responsibilities include obeying the law, serving on juries, voting, and helping others in the community.",
-      "reference": "Discover Canada, p. 9",
+      "explanation": "The six responsibilities are obeying the law, taking responsibility for oneself and one's family, serving on a jury, voting in elections, helping others in the community, and protecting Canada's heritage and environment.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
       "category": "rights-responsibilities",
       "difficulty": "easy"
     },
     {
-      "id": "r24",
-      "question": "What is meant by 'habeas corpus'?",
+      "id": "rr-13",
+      "question": "True or False: In Canada, everyone—including individuals and governments—must obey the law.",
       "options": [
-        "The right to vote in elections",
-        "The right to a fair trial",
-        "The right to challenge unlawful detention before a court",
-        "The right to legal representation"
+        "True",
+        "False"
       ],
-      "correctAnswer": "The right to challenge unlawful detention before a court",
-      "explanation": "Habeas corpus, Latin for 'you shall have the body', is a legal principle that allows a person who has been detained to be brought before a court to determine if their detention is lawful.",
-      "reference": "Discover Canada, p. 8",
-      "category": "rights-responsibilities",
-      "difficulty": "hard"
-    },
-    {
-      "id": "r25",
-      "question": "According to Canadian citizenship responsibilities, how should Canadians protect Canada's heritage and environment?",
-      "options": [
-        "By joining environmental organizations",
-        "By donating money to conservation efforts",
-        "By helping to preserve our natural, cultural, and architectural heritage for future generations",
-        "By reporting environmental crimes"
-      ],
-      "correctAnswer": "By helping to preserve our natural, cultural, and architectural heritage for future generations",
-      "explanation": "Canadian citizens have a responsibility to protect and care for Canada's natural, cultural, and architectural heritage so that it can be enjoyed by future generations.",
-      "reference": "Discover Canada, p. 9",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r26",
-      "question": "What does Section 23 of the Charter guarantee?",
-      "options": [
-        "The right to vote",
-        "The right to a fair trial",
-        "Minority language educational rights",
-        "Aboriginal rights"
-      ],
-      "correctAnswer": "Minority language educational rights",
-      "explanation": "Section 23 of the Charter guarantees the right of French and English linguistic minorities to be educated in their language where numbers warrant.",
-      "reference": "Discover Canada, p. 47",
-      "category": "rights-responsibilities",
-      "difficulty": "hard"
-    },
-    {
-      "id": "r27",
-      "question": "What is meant by the 'presumption of innocence' in Canadian law?",
-      "options": [
-        "All people are innocent if they say they are",
-        "A person is considered innocent until proven guilty in court",
-        "Only citizens are presumed innocent",
-        "The court must prove innocence"
-      ],
-      "correctAnswer": "A person is considered innocent until proven guilty in court",
-      "explanation": "In Canadian law, anyone charged with an offense is presumed innocent until proven guilty according to law in a fair and public hearing by an independent and impartial tribunal.",
-      "reference": "Discover Canada, p. 47",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r28",
-      "question": "What is a Canadian citizen's responsibility regarding the law?",
-      "options": [
-        "To know every law",
-        "To obey the law",
-        "To practice law",
-        "To create laws"
-      ],
-      "correctAnswer": "To obey the law",
-      "explanation": "Canadian citizens have a responsibility to obey the law, as stated in the citizenship oath and in the citizenship study guide.",
-      "reference": "Discover Canada, p. 8",
+      "correctAnswer": "True",
+      "explanation": "One of Canada's founding principles is the rule of law: no person or group, including politicians and police, is above the law.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
       "category": "rights-responsibilities",
       "difficulty": "easy"
     },
     {
-      "id": "r29",
-      "question": "What right does the Charter of Rights and Freedoms NOT explicitly guarantee?",
+      "id": "rr-14",
+      "question": "What does 'taking responsibility for oneself and one's family' mean in Canada?",
       "options": [
-        "Freedom of expression",
+        "Getting a job, taking care of one's family, and working hard according to one's abilities",
+        "Refusing to use any public healthcare or schools",
+        "Moving to a different province every five years",
+        "Paying double the standard income tax rate"
+      ],
+      "correctAnswer": "Getting a job, taking care of one's family, and working hard according to one's abilities",
+      "explanation": "Working hard and supporting one's family contributes to personal dignity, self-respect, and Canada's overall prosperity.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-15",
+      "question": "What is required of a Canadian citizen who is legally called to serve on a jury?",
+      "options": [
+        "They are legally required to serve",
+        "They may decline simply if they prefer not to miss work",
+        "Only citizens over age 65 must serve",
+        "Only lawyers and judges are eligible to serve"
+      ],
+      "correctAnswer": "They are legally required to serve",
+      "explanation": "Serving on a jury is a legal duty and privilege that ensures an impartial justice system staffed by ordinary citizens.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-16",
+      "question": "Which statement best describes voting in Canadian elections?",
+      "options": [
+        "It is both a right and a responsibility of Canadian citizens",
+        "It is mandatory and punishable by a fine if missed",
+        "Permanent residents can vote in federal elections",
+        "Only homeowners may vote in municipal and federal elections"
+      ],
+      "correctAnswer": "It is both a right and a responsibility of Canadian citizens",
+      "explanation": "Unlike some countries, voting is not legally compulsory in Canada, but Discover Canada emphasizes that citizens have a responsibility to vote in federal, provincial, territorial, and local elections.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-17",
+      "question": "What are examples of 'helping others in the community' as a citizenship responsibility?",
+      "options": [
+        "Volunteering to help newcomers, assisting neighbours, or supporting local charities",
+        "Only paying federal sales tax",
+        "Attending every House of Commons session in Ottawa",
+        "Working exclusively for a government department"
+      ],
+      "correctAnswer": "Volunteering to help newcomers, assisting neighbours, or supporting local charities",
+      "explanation": "Millions of Canadians volunteer to help others, strengthen communities, and welcome newcomers without expecting pay.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-18",
+      "question": "What does protecting and enjoying Canada's heritage and environment involve?",
+      "options": [
+        "Avoiding waste and pollution while preserving natural, cultural, and architectural heritage",
+        "Banning tourism in all national parks",
+        "Replacing historic buildings with modern structures",
+        "Stopping all natural resource industries immediately"
+      ],
+      "correctAnswer": "Avoiding waste and pollution while preserving natural, cultural, and architectural heritage",
+      "explanation": "Every citizen plays a part in conserving Canada's natural environment and cultural heritage for future generations.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-19",
+      "question": "True or False: Canada has compulsory military service (conscription) for all citizens turning 18.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "There is no compulsory military service in Canada. Serving in the Canadian Armed Forces is a noble voluntary way to contribute to defending the country.",
+      "reference": "Discover Canada, p. 9, 'Defending Canada'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-20",
+      "question": "What are the three branches of the Canadian Armed Forces?",
+      "options": [
+        "Royal Canadian Navy, Canadian Army, and Royal Canadian Air Force",
+        "RCMP, Border Services, and Coast Guard",
+        "Senate Guard, Rangers, and Reserves",
+        "Federal Police, Civil Defence, and Peacekeepers"
+      ],
+      "correctAnswer": "Royal Canadian Navy, Canadian Army, and Royal Canadian Air Force",
+      "explanation": "Young people and citizens can also serve part-time in the Reserve Force, join the Cadet movement, or support maritime safety through the Canadian Coast Guard.",
+      "reference": "Discover Canada, p. 9, 'Defending Canada'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-21",
+      "question": "In Canada's Oath of Citizenship, to whom do new citizens swear or affirm faithfulness and true allegiance?",
+      "options": [
+        "His Majesty King Charles the Third, King of Canada, His Heirs and Successors",
+        "The Prime Minister and the Cabinet",
+        "The Parliament of Canada alone",
+        "The Governor General personally"
+      ],
+      "correctAnswer": "His Majesty King Charles the Third, King of Canada, His Heirs and Successors",
+      "explanation": "In Canada, we profess loyalty to a person who represents all Canadians—our Sovereign, King Charles III—not to a political party or government document alone.",
+      "reference": "Discover Canada, p. 3, 'The Oath of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-22",
+      "question": "Which historic recognition was added to the Oath of Citizenship in 2021?",
+      "options": [
+        "Explicitly recognizing and affirming the Aboriginal and treaty rights of First Nations, Inuit, and Métis peoples",
+        "Swearing allegiance to the United Nations Charter",
+        "Promising to learn both official languages within five years",
+        "Acknowledging Canada's membership in NATO"
+      ],
+      "correctAnswer": "Explicitly recognizing and affirming the Aboriginal and treaty rights of First Nations, Inuit, and Métis peoples",
+      "explanation": "In June 2021, Parliament updated the Oath to explicitly affirm the Constitution's recognition of First Nations, Inuit, and Métis Aboriginal and treaty rights.",
+      "reference": "Discover Canada, p. 3, 'The Oath of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-23",
+      "question": "Which age group of citizenship applicants must take the Canadian citizenship knowledge test?",
+      "options": [
+        "Ages 18 to 54",
+        "Ages 14 to 69",
+        "Ages 18 to 64",
+        "All applicants regardless of age"
+      ],
+      "correctAnswer": "Ages 18 to 54",
+      "explanation": "Under the Citizenship Act, applicants aged 18 to 54 when they sign their application must pass the knowledge test. Applicants 55 and older are exempt from the test.",
+      "reference": "Discover Canada, p. 6, 'Applying for Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-24",
+      "question": "How many questions are on the official Canadian citizenship test, and how many must you answer correctly to pass?",
+      "options": [
+        "20 questions; 15 correct (75%) to pass",
+        "25 questions; 18 correct (72%) to pass",
+        "30 questions; 20 correct (67%) to pass",
+        "15 questions; 12 correct (80%) to pass"
+      ],
+      "correctAnswer": "20 questions; 15 correct (75%) to pass",
+      "explanation": "The official IRCC citizenship test consists of 20 multiple-choice and true/false questions. You need at least 15 correct answers (75%) to pass.",
+      "reference": "Discover Canada, p. 52, 'Study Questions'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-25",
+      "question": "What is the official time limit for completing the IRCC online Canadian citizenship test?",
+      "options": [
+        "45 minutes",
+        "30 minutes",
+        "60 minutes",
+        "90 minutes"
+      ],
+      "correctAnswer": "45 minutes",
+      "explanation": "IRCC gives online test-takers 45 minutes to answer the 20 questions. Once started, the timer cannot be paused, and you have a 30-day window with up to 3 attempts.",
+      "reference": "Discover Canada, p. 52, 'Study Questions'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-26",
+      "question": "Which Canadian court ruling confirmed that incarcerated citizens serving sentences of two years or more STILL have the right to vote in federal elections?",
+      "options": [
+        "Sauvé v. Canada (2002)",
+        "R. v. Morgentaler (1988)",
+        "Edwards v. Canada (1929)",
+        "Reference re Secession of Quebec (1998)"
+      ],
+      "correctAnswer": "Sauvé v. Canada (2002)",
+      "explanation": "In Sauvé v. Canada (2002), the Supreme Court struck down the federal ban on voting for inmates serving sentences of two years or more, affirming that all adult Canadian citizens have the democratic right to vote.",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
+      "category": "rights-responsibilities",
+      "difficulty": "hard"
+    },
+    {
+      "id": "rr-27",
+      "question": "Who is eligible to vote in a Canadian federal election?",
+      "options": [
+        "Canadian citizens who are at least 18 years old on election day and on the voters' list",
+        "All Canadian citizens and permanent residents aged 18 or older",
+        "Canadian citizens aged 21 or older who own property",
+        "Anyone living in Canada for more than three years"
+      ],
+      "correctAnswer": "Canadian citizens who are at least 18 years old on election day and on the voters' list",
+      "explanation": "Only Canadian citizens aged 18 or older on election day may vote in federal elections. Citizens can register at the polling station on election day with proper identification.",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-28",
+      "question": "Which of the following is NOT explicitly guaranteed by the Canadian Charter of Rights and Freedoms?",
+      "options": [
         "The right to bear arms",
-        "The right to vote",
-        "The right to equal treatment under the law"
+        "Freedom of peaceful assembly",
+        "The right to be presumed innocent until proven guilty",
+        "Mobility rights"
       ],
       "correctAnswer": "The right to bear arms",
-      "explanation": "Unlike the U.S. Constitution, the Canadian Charter of Rights and Freedoms does not explicitly guarantee the right to bear arms. Gun ownership in Canada is considered a privilege, not a right.",
-      "reference": "Discover Canada, p. 46-47",
+      "explanation": "Unlike the U.S. Constitution, Canada's Charter does not guarantee a right to bear arms. Gun ownership in Canada is regulated by federal law.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "medium"
     },
     {
-      "id": "r30",
-      "question": "When can a Canadian citizen be denied the right to vote?",
+      "id": "rr-29",
+      "question": "What does Section 1 of the Canadian Charter (the 'reasonable limits' clause) allow?",
       "options": [
-        "If they haven't paid their taxes",
-        "If they are in prison serving a sentence of two years or more",
-        "If they haven't voted in previous elections",
-        "If they live outside of Canada"
+        "Reasonable limits on rights that can be demonstrably justified in a free and democratic society",
+        "The Prime Minister to cancel any election indefinitely",
+        "Provinces to eliminate all minority language schools permanently",
+        "Courts to ignore constitutional rights without explanation"
       ],
-      "correctAnswer": "If they are in prison serving a sentence of two years or more",
-      "explanation": "The Supreme Court of Canada has ruled that citizens serving prison sentences of two years or more can be denied the right to vote in federal elections.",
-      "reference": "Discover Canada, p. 36",
+      "correctAnswer": "Reasonable limits on rights that can be demonstrably justified in a free and democratic society",
+      "explanation": "Charter rights are not absolute; laws such as hate-speech restrictions can impose reasonable, proportionate limits justified in a free and democratic society.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "hard"
     },
     {
-      "id": "r31",
-      "question": "What is the purpose of the Canadian Human Rights Act?",
+      "id": "rr-30",
+      "question": "What is the 'notwithstanding clause' (Section 33) of the Canadian Charter of Rights and Freedoms?",
       "options": [
-        "To enforce the Charter of Rights and Freedoms",
-        "To protect people from discrimination in areas under federal jurisdiction",
-        "To ensure provincial compliance with federal laws",
-        "To regulate international human rights standards"
+        "A provision allowing Parliament or a provincial legislature to temporarily override certain Charter rights for up to five years",
+        "A rule forcing every bill to be approved by all ten provinces",
+        "A guarantee that taxes cannot be raised during an election year",
+        "A clause requiring unanimous Senate approval for Supreme Court judges"
       ],
-      "correctAnswer": "To protect people from discrimination in areas under federal jurisdiction",
-      "explanation": "The Canadian Human Rights Act prohibits discrimination based on race, national or ethnic origin, colour, religion, age, sex, sexual orientation, gender identity or expression, marital status, family status, genetic characteristics, disability or conviction for an offence for which a pardon has been granted in areas under federal jurisdiction.",
-      "reference": "Discover Canada, p. 48",
+      "correctAnswer": "A provision allowing Parliament or a provincial legislature to temporarily override certain Charter rights for up to five years",
+      "explanation": "Section 33 applies to fundamental freedoms, legal rights, and equality rights (not democratic or mobility rights) and must be renewed every five years.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
-      "difficulty": "medium"
+      "difficulty": "hard"
     },
     {
-      "id": "r32",
-      "question": "What is the primary purpose of paying taxes in Canada?",
+      "id": "rr-31",
+      "question": "What does 'freedom of conscience and religion' protect in Canada?",
       "options": [
-        "To fund the military",
-        "To pay government officials",
-        "To fund public services like education, healthcare, and roads",
-        "To reduce economic inequality"
+        "The right to follow the religion of your choice, change beliefs, or hold no religion at all",
+        "The right to ignore laws that conflict with personal preferences",
+        "Funding for a single official state religion",
+        "Mandatory religious instruction in every workplace"
       ],
-      "correctAnswer": "To fund public services like education, healthcare, and roads",
-      "explanation": "Paying taxes is a responsibility of citizenship and these taxes fund essential public services such as education, healthcare, roads, and social programs.",
-      "reference": "Discover Canada, p. 9",
+      "correctAnswer": "The right to follow the religion of your choice, change beliefs, or hold no religion at all",
+      "explanation": "Canadians are free to practice their faith openly or hold no religious beliefs without government discrimination or coercion.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "easy"
     },
     {
-      "id": "r33",
-      "question": "What does the 'right to life, liberty and security of the person' mean in the Charter?",
+      "id": "rr-32",
+      "question": "What does 'freedom of peaceful assembly' protect?",
       "options": [
-        "The right to free healthcare",
-        "The right to own property",
-        "The right to be free from government actions that threaten physical or psychological well-being",
-        "The right to travel freely"
+        "The right to gather peacefully with others to protest, celebrate, or express views",
+        "The right to block emergency vehicles during any dispute",
+        "The right to assemble inside private homes without permission",
+        "The right to use violence during political demonstrations"
       ],
-      "correctAnswer": "The right to be free from government actions that threaten physical or psychological well-being",
-      "explanation": "Section 7 of the Charter protects individuals from government actions that threaten their physical or psychological integrity and well-being.",
-      "reference": "Discover Canada, p. 47",
+      "correctAnswer": "The right to gather peacefully with others to protest, celebrate, or express views",
+      "explanation": "Canadians may gather peacefully for demonstrations, rallies, or community events, provided they obey the law and remain non-violent.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
-      "difficulty": "hard"
+      "difficulty": "easy"
     },
     {
-      "id": "r34",
-      "question": "What is the significance of the Multiculturalism Policy in Canadian rights?",
-      "options": [
-        "It guarantees employment for all cultural groups",
-        "It recognizes and promotes cultural diversity as a fundamental value",
-        "It requires all citizens to learn multiple languages",
-        "It establishes quotas for cultural representation"
-      ],
-      "correctAnswer": "It recognizes and promotes cultural diversity as a fundamental value",
-      "explanation": "Canada's multiculturalism policy recognizes and promotes the understanding that multiculturalism reflects the cultural and racial diversity of Canadian society and acknowledges the freedom of all members of Canadian society to preserve and share their cultural heritage.",
-      "reference": "Discover Canada, p. 13",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r35",
-      "question": "What is the significance of Treaty Rights in Canada?",
-      "options": [
-        "They only apply to Canadian-born citizens",
-        "They guarantee certain rights for non-Indigenous Canadians",
-        "They recognize and affirm the rights of Indigenous peoples based on historic agreements",
-        "They outline international trade relationships"
-      ],
-      "correctAnswer": "They recognize and affirm the rights of Indigenous peoples based on historic agreements",
-      "explanation": "Treaty Rights refer to the specific rights of Indigenous peoples outlined in agreements between Indigenous groups and the Crown. These rights are protected by Section 35 of the Constitution Act, 1982.",
-      "reference": "Discover Canada, p. 14",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r36",
-      "question": "Which statement about Aboriginal rights in Canada is correct?",
-      "options": [
-        "They only apply on reserves",
-        "They are established by provincial legislation",
-        "They are recognized and affirmed in the Constitution Act, 1982",
-        "They were granted by the British North America Act of 1867"
-      ],
-      "correctAnswer": "They are recognized and affirmed in the Constitution Act, 1982",
-      "explanation": "Aboriginal rights and treaty rights are recognized and affirmed in Section 35 of the Constitution Act, 1982. These rights protect the traditions, customs, and practices that are integral to the distinctive cultures of Indigenous peoples.",
-      "reference": "Discover Canada, p. 14",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r37",
-      "question": "What are language rights in Canada primarily concerned with?",
-      "options": [
-        "The right to speak any language in public",
-        "The right to use English and French in Parliament, federal courts, and federal institutions",
-        "The requirement that all Canadians must learn both English and French",
-        "The right to create new official languages"
-      ],
-      "correctAnswer": "The right to use English and French in Parliament, federal courts, and federal institutions",
-      "explanation": "Language rights in Canada are primarily concerned with the status of English and French as official languages, giving citizens the right to communicate with and receive services from the federal government in either language.",
-      "reference": "Discover Canada, p. 39",
-      "category": "rights-responsibilities",
-      "difficulty": "medium"
-    },
-    {
-      "id": "r38",
-      "question": "What is an example of a democratic right in the Canadian Charter?",
+      "id": "rr-33",
+      "question": "What do 'Legal Rights' under Section 7 of the Charter guarantee?",
       "options": [
         "The right to life, liberty, and security of the person",
-        "The right to vote and stand for election",
-        "The right to freedom of expression",
-        "The right to equality under the law"
+        "The right to free legal advice for all business disputes",
+        "The right to avoid appearing as a witness in court",
+        "The right to serve only on civil juries"
       ],
-      "correctAnswer": "The right to vote and stand for election",
-      "explanation": "Democratic rights in the Charter include the right to vote in elections, the right to run for public office, the requirement that governments hold elections at least every five years, and the requirement that Parliament and legislatures sit at least once per year.",
-      "reference": "Discover Canada, p. 46",
+      "correctAnswer": "The right to life, liberty, and security of the person",
+      "explanation": "Legal rights protect individuals from arbitrary arrest, unreasonable search and seizure, and cruel or unusual punishment, and guarantee fair trial rights.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "medium"
     },
     {
-      "id": "r39",
-      "question": "What does the 'freedom of peaceful assembly' protect?",
+      "id": "rr-34",
+      "question": "What does 'equality rights' under Section 15 of the Charter guarantee?",
       "options": [
-        "The right to join any organization",
-        "The right to gather with others to express views",
-        "The right to form a political party",
-        "The right to protest without a permit"
+        "Equal benefit and protection of the law without discrimination based on race, origin, religion, sex, age, or disability",
+        "Identical salaries for every occupation in Canada",
+        "Identical tax rates regardless of income",
+        "Automatic citizenship for all temporary workers"
       ],
-      "correctAnswer": "The right to gather with others to express views",
-      "explanation": "Freedom of peaceful assembly, guaranteed in the Charter, protects the right of people to gather to express their views, such as in protests, rallies, parades, demonstrations, or other public gatherings, so long as they are peaceful.",
-      "reference": "Discover Canada, p. 46",
+      "correctAnswer": "Equal benefit and protection of the law without discrimination based on race, origin, religion, sex, age, or disability",
+      "explanation": "Every individual is equal before and under the law and has the right to equal protection and benefit of the law without unfair discrimination.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
       "category": "rights-responsibilities",
       "difficulty": "medium"
     },
     {
-      "id": "r40",
-      "question": "What is the 'Official Languages Act'?",
+      "id": "rr-35",
+      "question": "What is the purpose of the Canadian Multiculturalism Act (1988)?",
       "options": [
-        "A law that requires all Canadians to learn both English and French",
-        "A law that establishes English and French as the official languages of Canada",
-        "A law that prohibits the use of languages other than English and French",
-        "A law that requires schools to teach in both English and French"
+        "To preserve and enhance Canada's multicultural heritage and recognize diversity as a fundamental characteristic",
+        "To replace English and French as Canada's official languages",
+        "To eliminate provincial education systems",
+        "To limit immigration to a single region of the world"
       ],
-      "correctAnswer": "A law that establishes English and French as the official languages of Canada",
-      "explanation": "The Official Languages Act is a federal law that establishes English and French as the official languages of Canada and requires federal institutions to provide services in both languages where there is significant demand.",
-      "reference": "Discover Canada, p. 39",
+      "correctAnswer": "To preserve and enhance Canada's multicultural heritage and recognize diversity as a fundamental characteristic",
+      "explanation": "Building on the 1971 multiculturalism policy, the 1988 Act affirms that all citizens can keep their cultural heritage while participating fully in Canadian society.",
+      "reference": "Discover Canada, p. 12, 'Diversity in Canada'",
       "category": "rights-responsibilities",
       "difficulty": "medium"
+    },
+    {
+      "id": "rr-36",
+      "question": "What is the purpose of the Canadian Human Rights Act?",
+      "options": [
+        "To protect people from discrimination in areas under federal jurisdiction",
+        "To regulate municipal zoning and property taxes",
+        "To oversee provincial school curricula",
+        "To set interest rates for Canadian banks"
+      ],
+      "correctAnswer": "To protect people from discrimination in areas under federal jurisdiction",
+      "explanation": "Enacted in 1977, it prohibits discrimination in federally regulated workplaces and services such as banks, airlines, and federal departments.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-37",
+      "question": "What are the three responsibilities of citizenship highlighted in the official Discover Canada sample question?",
+      "options": [
+        "Obeying the law, taking responsibility for oneself and one's family, and serving on a jury",
+        "Being loyal to Canada, recycling newspapers, and serving in the navy",
+        "Learning both official languages, swimming, and singing O Canada",
+        "Owning a home, voting, and running for Parliament"
+      ],
+      "correctAnswer": "Obeying the law, taking responsibility for oneself and one's family, and serving on a jury",
+      "explanation": "This is one of the official sample multiple-choice questions printed on page 52 of Discover Canada.",
+      "reference": "Discover Canada, p. 52, 'Study Questions'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-38",
+      "question": "True or False: Only Canadian citizens can apply for a Canadian passport.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Applying for a Canadian passport and voting in federal elections are privileges reserved exclusively for Canadian citizens.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-39",
+      "question": "Which historic legal tradition forms the basis of criminal law and most civil law in Canada (outside Quebec)?",
+      "options": [
+        "English common law",
+        "Roman canon law",
+        "Napoleonic maritime law",
+        "Nordic customary law"
+      ],
+      "correctAnswer": "English common law",
+      "explanation": "Canada's legal heritage combines English common law, the civil code of France (used for private civil matters in Quebec), and the unwritten constitution inherited from Great Britain.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-40",
+      "question": "What does the Canadian government encourage citizens to do if they want to run as a candidate in a federal election?",
+      "options": [
+        "Any Canadian citizen who is at least 18 years old may run in a federal election",
+        "Only citizens who have lived in Canada for 25 years may run",
+        "Only provincial legislators may run for Parliament",
+        "Candidates must pass a military officer exam first"
+      ],
+      "correctAnswer": "Any Canadian citizen who is at least 18 years old may run in a federal election",
+      "explanation": "Democratic rights under the Charter allow adult Canadian citizens aged 18 or older to both vote and stand as candidates in federal elections.",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
+      "category": "rights-responsibilities",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rr-41",
+      "question": "What is the role of the Canadian Coast Guard in relation to defending Canada?",
+      "options": [
+        "A non-military service offering maritime search-and-rescue, icebreaking, and environmental response",
+        "Canada's primary overseas combat army",
+        "The federal police force in rural Alberta and Saskatchewan",
+        "The court that hears maritime trade disputes"
+      ],
+      "correctAnswer": "A non-military service offering maritime search-and-rescue, icebreaking, and environmental response",
+      "explanation": "Discover Canada lists the Canadian Coast Guard and emergency services as non-military ways citizens can help protect Canada and respond to emergencies.",
+      "reference": "Discover Canada, p. 9, 'Defending Canada'",
+      "category": "rights-responsibilities",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rr-42",
+      "question": "Which statement accurately describes the Canadian Citizenship Act's Bill C-3 update that took effect on December 15, 2025?",
+      "options": [
+        "It removed the strict first-generation limit for citizenship by descent, using a 'substantial connection' test for future births abroad",
+        "It raised the citizenship test passing score from 75% to 90%",
+        "It replaced Discover Canada with an oral-only interview",
+        "It abolished dual citizenship in Canada"
+      ],
+      "correctAnswer": "It removed the strict first-generation limit for citizenship by descent, using a 'substantial connection' test for future births abroad",
+      "explanation": "Bill C-3 resolved 'Lost Canadians' gaps and lifted the first-generation limit on citizenship by descent, while permanent residents applying for naturalization still take the standard Discover Canada test.",
+      "reference": "Discover Canada, p. 6, 'Applying for Citizenship'",
+      "category": "rights-responsibilities",
+      "difficulty": "hard"
     }
   ]
 }

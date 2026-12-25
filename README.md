@@ -1,101 +1,52 @@
-# Canadian Citizenship Test Study Website
+# Canadian Citizenship Test Prep — 2026 Edition
 
-A static website for studying the Canadian citizenship test, "Discover Canada: The Rights and Responsibilities of Citizenship."
+A modern, free, mobile-friendly static website to help prepare for the official Canadian Citizenship Test based on IRCC's ***Discover Canada: The Rights and Responsibilities of Citizenship***, updated with verified **December 2026** leadership, parliamentary, and test-rule updates.
 
-## Features
+## What's New in the 2026 Edition
 
-- **Study Mode**: Learn with interactive flashcards organized by category
-- **Test Mode**: Take practice tests with random questions and timed sessions
-- **Progress Tracking**: Monitor your learning progress
-- **Mobile Responsive**: Study on any device
+- **350 Verified Practice Questions** across all **8 official *Discover Canada* chapters**:
+  1. Rights & Responsibilities (`rights-responsibilities.json` — 42)
+  2. Who We Are (`who-we-are.json` — 36)
+  3. Canada's History (`history.json` — 65)
+  4. Government & Elections (`government.json` — 55)
+  5. Justice System (`justice-system.json` — 26)
+  6. Symbols & Holidays (`symbols.json` — 44)
+  7. Canada's Economy (`economy.json` — 24)
+  8. Regions & Geography (`regions.json` — 58)
+- **Updated 2026 Civic Facts**:
+  - King Charles III (Head of State) & updated Oath of Citizenship (EN/FR, including First Nations, Inuit & Métis rights)
+  - Governor General **Louise Arbour** (sworn in June 2026)
+  - Prime Minister **Mark Carney** & Opposition Leader **Pierre Poilievre**
+  - Chief Justice **Richard Wagner** & Speaker **Francis Scarpaleggia**
+  - **343 House of Commons seats** (172 majority) & **~41.8M** population
+  - All **13 provincial & territorial Premiers** (Dec 2026)
+  - **45-minute** official IRCC online test format (20 questions, 15/20 = 75% to pass, ages 18–54)
+  - **CUSMA/USMCA** (replacing NAFTA), **G7** (replacing G8), **National Day for Truth and Reconciliation** (Sept 30), and the **2018 *O Canada*** lyric update
+- **Major UX Upgrades**:
+  - **Readiness Dashboard** with circular mastery gauge, streak counter, chapter progress cards, and "My Province" quick widget
+  - **Study Mode**: 3D Flashcards (with self-rating, bookmarks, read-aloud TTS, keyboard shortcuts) + Instant-Feedback **Quick Quiz Mode** + Search & Filters
+  - **Practice Test Simulator**: Balanced 20Q/45m Official Simulation, 10Q Quick Sprint, Missed Questions Drill, Custom Test Builder, Flag for Review, Question Navigator Grid, and inline Results with chapter breakdown & review filters
+  - **2026 Study Guide**: Tabbed quick reference for Leaders, all 13 Provinces/Capitals, Oath & Anthems, Powers & Bills, Historical Timeline, and Test Day Rules
+  - **Mobile Bottom Tab Bar**, Light/Dark Theme, and **Export/Import/Reset** Progress Backup (100% private in `localStorage`)
 
-## Getting Started
+## Running Locally
 
-### Prerequisites
+Because modern browsers restrict `fetch()` on `file://` URLs, serve the folder locally:
 
-None! This is a static website that can be hosted on GitHub Pages or any web server.
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/canada-citizenship-test.git
-   ```
-
-2. Open `index.html` in your browser to run locally, or upload all files to a web server.
-
-### Local Development
-
-When testing locally by opening the HTML file directly in a browser, you may encounter CORS (Cross-Origin Resource Sharing) issues when trying to load the JSON question files. This is a security feature of modern browsers.
-
-To avoid this issue, you can:
-
-1. **Use a local server** - Install a simple server like [http-server](https://www.npmjs.com/package/http-server):
-   ```bash
-   npm install -g http-server
-   http-server
-   ```
-   Then access the site at `http://localhost:8080`
-
-2. **Use the built-in fallback** - The app includes fallback questions that will load if JSON files can't be accessed.
-
-3. **Deploy to GitHub Pages** - For full functionality without setting up a server.
-
-### Hosting on GitHub Pages
-
-1. Create a GitHub repository
-2. Upload all files to the repository
-3. Go to Settings > Pages
-4. Select the `main` branch as the source
-5. Your site will be published at `https://yourusername.github.io/repository-name/`
-
-## Question Format
-
-Questions are stored as JSON files in the `questions` directory. You can add new question files by following this format:
-
-```json
-{
-  "questions": [
-    {
-      "id": "unique-id",
-      "question": "The question text goes here?",
-      "options": [
-        "Option 1",
-        "Option 2",
-        "Option 3",
-        "Option 4"
-      ],
-      "correctAnswer": "Option 2",
-      "explanation": "Optional explanation of the answer",
-      "reference": "Discover Canada, p. 30",
-      "category": "category-name",
-      "difficulty": "easy|medium|hard"
-    }
-  ]
-}
+```bash
+python -m http.server 8000
 ```
 
-After adding a new question file, update `questions/index.json` to include the filename.
+Then open `http://localhost:8000`.
 
-## Categories
+## Deploying on GitHub Pages (Free)
 
-The current categories are:
-- History
-- Geography
-- Government
-- Rights and Responsibilities
-- Symbols
+1. Push the branch (`upgrade-2026`) to GitHub.
+2. Go to **Settings → Pages** in your repository.
+3. Under **Build and deployment → Source**, choose **Deploy from a branch**.
+4. Select branch **`upgrade-2026`** and folder **`/ (root)`**, then click **Save**.
+5. Your site will be live at: `https://selmandemiray.github.io/Aybx_website/`
 
-## Contributing
+## Disclaimer
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- Content based on the official "Discover Canada" guide
-- This project is not affiliated with the Government of Canada
-- Created for educational purposes only
+This is an unofficial educational study tool and is not affiliated with the Government of Canada or IRCC. Always confirm the latest requirements directly on [Canada.ca](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/citizenship-test.html).

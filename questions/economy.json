@@ -1,0 +1,364 @@
+{
+  "category": "economy",
+  "title": "Canada's Economy",
+  "questions": [
+    {
+      "id": "ec-01",
+      "question": "What are the three main types of industries that make up Canada's economy?",
+      "options": [
+        "Service industries, manufacturing industries, and natural resource industries",
+        "Agriculture, tourism, and space exploration only",
+        "Banking, defence, and telecommunications only",
+        "Mining, fishing, and textiles only"
+      ],
+      "correctAnswer": "Service industries, manufacturing industries, and natural resource industries",
+      "explanation": "Discover Canada divides Canada's modern economy into three broad sectors: service industries, manufacturing, and natural resources.",
+      "reference": "Discover Canada, p. 42, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-02",
+      "question": "Which industry sector employs more than 75% of working Canadians?",
+      "options": [
+        "Service industries",
+        "Natural resource industries",
+        "Manufacturing industries",
+        "Commercial agriculture"
+      ],
+      "correctAnswer": "Service industries",
+      "explanation": "Service industries—including transportation, education, healthcare, construction, banking, retail, tourism, and government—provide jobs for over three-quarters of Canadian workers.",
+      "reference": "Discover Canada, p. 42, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-03",
+      "question": "Which country is Canada's largest trading partner?",
+      "options": [
+        "The United States",
+        "The United Kingdom",
+        "China",
+        "France"
+      ],
+      "correctAnswer": "The United States",
+      "explanation": "Canada and the United States share the world's largest bilateral trading relationship, with roughly three-quarters of Canadian exports going south of the border.",
+      "reference": "Discover Canada, p. 43, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-04",
+      "question": "What trade agreement replaced NAFTA in 2020 between Canada, the United States, and Mexico?",
+      "options": [
+        "CUSMA / USMCA (Canada–United States–Mexico Agreement)",
+        "The Treaty of Ghent",
+        "The Kyoto Protocol",
+        "The European Common Market"
+      ],
+      "correctAnswer": "CUSMA / USMCA (Canada–United States–Mexico Agreement)",
+      "explanation": "Discover Canada's 2012 edition refers to NAFTA (1994). In July 2020, NAFTA was modernized and replaced by CUSMA (called USMCA in the United States and T-MEC in Mexico).",
+      "reference": "Discover Canada, p. 42, 'A Trading Nation'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-05",
+      "question": "In 1988, Canada signed a historic free trade agreement with which country before NAFTA?",
+      "options": [
+        "The United States",
+        "Japan",
+        "Germany",
+        "Australia"
+      ],
+      "correctAnswer": "The United States",
+      "explanation": "Canada and the United States enacted the Free Trade Agreement in 1988, which expanded in 1994 to include Mexico under NAFTA (now CUSMA/USMCA).",
+      "reference": "Discover Canada, p. 42, 'A Trading Nation'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-06",
+      "question": "Canada is a member of which group of leading industrialized democracies (listed as 'G8' in the 2012 Discover Canada guide)?",
+      "options": [
+        "The G7 (Group of Seven)",
+        "The G2",
+        "OPEC",
+        "The Warsaw Pact"
+      ],
+      "correctAnswer": "The G7 (Group of Seven)",
+      "explanation": "While Discover Canada's 2012 text mentions the G8, Russia was suspended in 2014, so the group today is the G7 (Canada, France, Germany, Italy, Japan, UK, and US).",
+      "reference": "Discover Canada, p. 42, 'A Trading Nation'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-07",
+      "question": "What percentage of Canadian exports are typically destined for the United States?",
+      "options": [
+        "Over three-quarters (about 75%)",
+        "About 15%",
+        "About 35%",
+        "About 99%"
+      ],
+      "correctAnswer": "Over three-quarters (about 75%)",
+      "explanation": "Over three-quarters of Canadian exports go to the U.S., including energy products, motor vehicles, machinery, minerals, forestry, and agricultural goods.",
+      "reference": "Discover Canada, p. 43, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-08",
+      "question": "What landmark at Blaine, Washington / Surrey, British Columbia symbolizes the peaceful friendship between Canada and the United States?",
+      "options": [
+        "The Peace Arch",
+        "The Peace Tower",
+        "The Confederation Bridge",
+        "The CN Tower"
+      ],
+      "correctAnswer": "The Peace Arch",
+      "explanation": "The Peace Arch carries the inscriptions 'Children of a Common Mother' and 'Brethren Dwelling Together in Unity.'",
+      "reference": "Discover Canada, p. 43, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-09",
+      "question": "Which motto is inscribed on the Peace Arch at the Canada–U.S. border?",
+      "options": [
+        "Children of a Common Mother / Brethren Dwelling Together in Unity",
+        "From Sea to Sea",
+        "Je me souviens",
+        "Strong and Free"
+      ],
+      "correctAnswer": "Children of a Common Mother / Brethren Dwelling Together in Unity",
+      "explanation": "Completed in 1921, the Peace Arch celebrates over a century of peace and close economic ties between Canada and the United States.",
+      "reference": "Discover Canada, p. 43, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ec-10",
+      "question": "What are examples of Canada's natural resource industries?",
+      "options": [
+        "Forestry, fishing, agriculture, mining, and energy",
+        "Software design, banking, and education",
+        "Aerospace assembly, pharmaceuticals, and automobiles",
+        "Tourism, retail, and healthcare"
+      ],
+      "correctAnswer": "Forestry, fishing, agriculture, mining, and energy",
+      "explanation": "Natural resources have shaped Canada's development for centuries and remain major sources of exports and jobs across all regions.",
+      "reference": "Discover Canada, p. 42, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-11",
+      "question": "What are examples of Canada's manufacturing industries?",
+      "options": [
+        "Paper, high-technology equipment, aerospace technology, automobiles, machinery, food, and clothing",
+        "Healthcare, teaching, and retail",
+        "Logging, commercial fishing, and oil sands extraction",
+        "Tourism and banking"
+      ],
+      "correctAnswer": "Paper, high-technology equipment, aerospace technology, automobiles, machinery, food, and clothing",
+      "explanation": "Canada's largest manufacturing exports include motor vehicles, aerospace equipment, machinery, and processed industrial goods.",
+      "reference": "Discover Canada, p. 42, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-12",
+      "question": "What is the main role of the Bank of Canada?",
+      "options": [
+        "To manage monetary policy, promote economic stability, and issue Canadian bank notes",
+        "To offer personal chequing accounts and home mortgages",
+        "To collect provincial sales taxes",
+        "To approve commercial building permits"
+      ],
+      "correctAnswer": "To manage monetary policy, promote economic stability, and issue Canadian bank notes",
+      "explanation": "Founded in 1934 during the Great Depression, the Bank of Canada is the nation's central bank responsible for keeping inflation low and stable.",
+      "reference": "Discover Canada, p. 22, 'Between the Wars'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-13",
+      "question": "In what year was the Bank of Canada created?",
+      "options": [
+        "1934",
+        "1867",
+        "1965",
+        "1982"
+      ],
+      "correctAnswer": "1934",
+      "explanation": "The Bank of Canada was established in 1934 during the Great Depression to manage the money supply and stabilize the financial system.",
+      "reference": "Discover Canada, p. 22, 'Between the Wars'",
+      "category": "economy",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ec-14",
+      "question": "Which province is Canada's main producer of oil and natural gas?",
+      "options": [
+        "Alberta",
+        "Prince Edward Island",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "correctAnswer": "Alberta",
+      "explanation": "Alberta leads Canada in oil and gas production, including the world's largest deposits of oil sands, alongside significant production in Saskatchewan and offshore Newfoundland.",
+      "reference": "Discover Canada, p. 48, 'Alberta'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-15",
+      "question": "Which province is the world's largest producer of potash (used in fertilizer) and a major producer of uranium?",
+      "options": [
+        "Saskatchewan",
+        "Ontario",
+        "Quebec",
+        "British Columbia"
+      ],
+      "correctAnswer": "Saskatchewan",
+      "explanation": "Known as the 'breadbasket of Canada' for its grains and oilseeds, Saskatchewan also leads the world in potash deposits and produces large quantities of uranium.",
+      "reference": "Discover Canada, p. 47, 'Saskatchewan'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-16",
+      "question": "Which province is Canada's main producer of pulp and paper and hydroelectricity?",
+      "options": [
+        "Quebec",
+        "Manitoba",
+        "Alberta",
+        "Prince Edward Island"
+      ],
+      "correctAnswer": "Quebec",
+      "explanation": "Quebec's vast rivers and forests make it Canada's top producer of hydroelectricity and pulp and paper, plus a major hub for aerospace and pharmaceuticals.",
+      "reference": "Discover Canada, p. 46, 'Quebec'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-17",
+      "question": "Which city is Canada's main financial centre and home to the largest manufacturing region in the country?",
+      "options": [
+        "Toronto, Ontario",
+        "Halifax, Nova Scotia",
+        "Regina, Saskatchewan",
+        "Whitehorse, Yukon"
+      ],
+      "correctAnswer": "Toronto, Ontario",
+      "explanation": "Toronto is the financial centre of Canada, and Ontario's manufacturing base produces a large share of Canada's automobiles, machinery, and technology.",
+      "reference": "Discover Canada, p. 47, 'Ontario'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-18",
+      "question": "Which Canadian port is the largest and busiest, acting as Canada's gateway to the Asia-Pacific region?",
+      "options": [
+        "Port of Vancouver",
+        "Port of Halifax",
+        "Port of St. John's",
+        "Port of Churchill"
+      ],
+      "correctAnswer": "Port of Vancouver",
+      "explanation": "Vancouver handles billions of dollars in goods traded worldwide and is British Columbia's key gateway to Asia-Pacific economies.",
+      "reference": "Discover Canada, p. 49, 'British Columbia'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-19",
+      "question": "Why is Canada called a 'trading nation'?",
+      "options": [
+        "Commerce and international trade generate a massive share of Canadian wealth, jobs, and exports",
+        "Canada has no domestic manufacturing",
+        "Canada imports 100% of its food and electricity",
+        "Canada does not trade with neighbouring countries"
+      ],
+      "correctAnswer": "Commerce and international trade generate a massive share of Canadian wealth, jobs, and exports",
+      "explanation": "Canada's prosperity relies on exporting natural resources, manufactured products, and services across North America and around the globe.",
+      "reference": "Discover Canada, p. 42, 'A Trading Nation'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-20",
+      "question": "True or False: Manufacturing employs more Canadians than service industries.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Service industries employ more than 75% of working Canadians—far more than manufacturing or natural resource extraction.",
+      "reference": "Discover Canada, p. 42, 'Canada's Economy'",
+      "category": "economy",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ec-21",
+      "question": "Which territory is nicknamed the 'Diamond Capital of North America'?",
+      "options": [
+        "Yellowknife, Northwest Territories",
+        "Iqaluit, Nunavut",
+        "Whitehorse, Yukon",
+        "Dawson City, Yukon"
+      ],
+      "correctAnswer": "Yellowknife, Northwest Territories",
+      "explanation": "Gold, lead, copper, silver, and world-class diamond mines have powered the economy around Yellowknife in the Northwest Territories.",
+      "reference": "Discover Canada, p. 49, 'Northwest Territories'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-22",
+      "question": "What major postwar social programs were expanded during Canada's mid-20th-century economic boom?",
+      "options": [
+        "Old Age Security, Canada and Quebec Pension Plans, and publicly funded health care (Medicare)",
+        "Only private toll highways",
+        "Mandatory state-owned grocery stores",
+        "Free international airfare for citizens"
+      ],
+      "correctAnswer": "Old Age Security, Canada and Quebec Pension Plans, and publicly funded health care (Medicare)",
+      "explanation": "Strong postwar growth enabled Canada's social safety net, including Employment Insurance, Old Age Security, CPP/QPP (1965), and publicly funded health care.",
+      "reference": "Discover Canada, p. 24, 'Trade and Economic Growth'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-23",
+      "question": "Which region produces the most valuable forestry products in Canada, including lumber, newsprint, and pulp and paper?",
+      "options": [
+        "British Columbia",
+        "Prince Edward Island",
+        "Nunavut",
+        "Saskatchewan"
+      ],
+      "correctAnswer": "British Columbia",
+      "explanation": "BC's forestry sector produces Canada's most valuable forestry products, alongside major mining, fishing, fruit-growing, and wine industries.",
+      "reference": "Discover Canada, p. 49, 'British Columbia'",
+      "category": "economy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ec-24",
+      "question": "What are the major industries of Canada's Atlantic provinces?",
+      "options": [
+        "Fishing, farming, forestry, mining, offshore oil and gas, and tourism",
+        "Automobile assembly and diamond mining only",
+        "Aerospace manufacturing and wheat farming only",
+        "Silicon Valley software headquarters"
+      ],
+      "correctAnswer": "Fishing, farming, forestry, mining, offshore oil and gas, and tourism",
+      "explanation": "The Atlantic region's economy combines traditional coastal industries like fishing and agriculture with modern offshore energy, technology, and tourism.",
+      "reference": "Discover Canada, p. 45, 'The Atlantic Provinces'",
+      "category": "economy",
+      "difficulty": "easy"
+    }
+  ]
+}

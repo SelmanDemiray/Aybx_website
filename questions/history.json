@@ -1,602 +1,977 @@
 {
+  "category": "history",
+  "title": "Canada's History",
   "questions": [
     {
-      "id": "h1",
-      "question": "Who were the first people to live in Canada?",
+      "id": "hi-01",
+      "question": "Who were the first European explorers known to reach Canada's Atlantic coast around 1000 CE?",
       "options": [
-        "Europeans",
-        "Indigenous peoples",
-        "Chinese immigrants",
-        "Vikings"
+        "The Vikings (from Iceland and Greenland)",
+        "The French under Jacques Cartier",
+        "The English under John Cabot",
+        "The Spanish under Christopher Columbus"
       ],
-      "correctAnswer": "Indigenous peoples",
-      "explanation": "Indigenous peoples (First Nations, Inuit, and Métis) were the first people to live in Canada, arriving thousands of years before European explorers.",
-      "reference": "Discover Canada, p. 10",
+      "correctAnswer": "The Vikings (from Iceland and Greenland)",
+      "explanation": "Vikings colonized Greenland and reached Labrador and Newfoundland around 1000 CE; the remains of their settlement at L'Anse aux Meadows are a UNESCO World Heritage Site.",
+      "reference": "Discover Canada, p. 14, 'The First Europeans'",
       "category": "history",
       "difficulty": "easy"
     },
     {
-      "id": "h2",
-      "question": "When did the first European explorers reach Canada?",
-      "options": [
-        "Around 1000 CE",
-        "In the late 1400s",
-        "In the 1700s",
-        "In the 1800s"
-      ],
-      "correctAnswer": "Around 1000 CE",
-      "explanation": "The Vikings were the first Europeans to reach Canada, establishing a settlement in L'Anse aux Meadows in Newfoundland around 1000 CE.",
-      "reference": "Discover Canada, p. 14",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h3",
-      "question": "Who was the first European to map Canada's Atlantic coast?",
-      "options": [
-        "John Cabot",
-        "Jacques Cartier",
-        "Samuel de Champlain",
-        "Christopher Columbus"
-      ],
-      "correctAnswer": "Jacques Cartier",
-      "explanation": "Jacques Cartier made three voyages to Canada between 1534 and 1542, exploring and mapping the Gulf of St. Lawrence and the St. Lawrence River.",
-      "reference": "Discover Canada, p. 14",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h4",
-      "question": "When did Canada become a country with its own constitution?",
-      "options": [
-        "1867",
-        "1931",
-        "1982",
-        "1999"
-      ],
-      "correctAnswer": "1867",
-      "explanation": "The British North America Act (now known as the Constitution Act, 1867) created the Dominion of Canada on July 1, 1867.",
-      "reference": "Discover Canada, p. 19",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h5",
-      "question": "Which province was the first to grant women the right to vote in provincial elections?",
-      "options": [
-        "Ontario",
-        "Quebec",
-        "Manitoba",
-        "British Columbia"
-      ],
-      "correctAnswer": "Manitoba",
-      "explanation": "Manitoba was the first province to grant women the right to vote in provincial elections in 1916.",
-      "reference": "Discover Canada, p. 21",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h6",
-      "question": "What was the name of the 1982 document that gave Canada full independence?",
-      "options": [
-        "The British North America Act",
-        "The Canada Act",
-        "The Declaration of Independence",
-        "The Treaty of Westminster"
-      ],
-      "correctAnswer": "The Canada Act",
-      "explanation": "The Canada Act 1982 was passed by the British Parliament, giving Canada full control over its Constitution and ending Britain's remaining authority.",
-      "reference": "Discover Canada, p. 23",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h7",
-      "question": "Who was Canada's first Prime Minister?",
-      "options": [
-        "John A. Macdonald",
-        "Louis Riel",
-        "Wilfrid Laurier",
-        "Pierre Trudeau"
-      ],
-      "correctAnswer": "John A. Macdonald",
-      "explanation": "Sir John Alexander Macdonald was Canada's first Prime Minister, serving from 1867-1873 and 1878-1891.",
-      "reference": "Discover Canada, p. 19",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h8",
-      "question": "What was the Quiet Revolution?",
-      "options": [
-        "The peaceful independence of Canada from Britain",
-        "A period of rapid change in Quebec during the 1960s",
-        "The gradual transition to bilingualism throughout Canada",
-        "The non-violent resistance against conscription"
-      ],
-      "correctAnswer": "A period of rapid change in Quebec during the 1960s",
-      "explanation": "The Quiet Revolution was a period of rapid change in Quebec in the 1960s that modernized the province and emphasized Quebec nationalism.",
-      "reference": "Discover Canada, p. 25",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h9",
-      "question": "When did the Canadian Pacific Railway (CPR) become the first railway to connect Canada from coast to coast?",
-      "options": [
-        "1867",
-        "1885",
-        "1905",
-        "1927"
-      ],
-      "correctAnswer": "1885",
-      "explanation": "The Canadian Pacific Railway was completed in 1885, fulfilling a promise made to British Columbia when it joined Confederation.",
-      "reference": "Discover Canada, p. 20",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h10",
-      "question": "What significant event in Canadian history occurred at Vimy Ridge?",
-      "options": [
-        "The signing of Confederation",
-        "A major battle won by Canadians in World War I",
-        "The first meeting between Indigenous peoples and Europeans",
-        "The location where the Canadian Charter was signed"
-      ],
-      "correctAnswer": "A major battle won by Canadians in World War I",
-      "explanation": "The Battle of Vimy Ridge took place in April 1917 during World War I. It was a significant victory for Canadian forces and is considered a defining moment in Canadian national identity.",
-      "reference": "Discover Canada, p. 22",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h11",
-      "question": "When did the War of 1812 take place?",
-      "options": [
-        "1800-1810",
-        "1812-1815",
-        "1812-1820",
-        "1820-1825"
-      ],
-      "correctAnswer": "1812-1815",
-      "explanation": "The War of 1812 lasted from June 1812 to February 1815. It was fought between the United States and Great Britain, with British North America (now Canada) being a major theater of war.",
-      "reference": "Discover Canada, p. 15",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h12",
-      "question": "Who was Louis Riel?",
-      "options": [
-        "The first Prime Minister of Canada",
-        "A Métis leader who led resistance movements against the Canadian government",
-        "A French explorer who discovered the Great Lakes",
-        "An early British governor of Upper Canada"
-      ],
-      "correctAnswer": "A Métis leader who led resistance movements against the Canadian government",
-      "explanation": "Louis Riel was a Métis leader who led resistance movements against the Canadian government to preserve Métis rights and culture. He led the Red River Resistance (1869-70) and the North-West Resistance (1885).",
-      "reference": "Discover Canada, p. 20",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h13",
-      "question": "Who led the British expedition that established Halifax in 1749?",
-      "options": [
-        "James Cook",
-        "Edward Cornwallis",
-        "John Graves Simcoe",
-        "Samuel de Champlain"
-      ],
-      "correctAnswer": "Edward Cornwallis",
-      "explanation": "Edward Cornwallis led the British expedition that established Halifax in 1749, bringing approximately 2,500 settlers to Nova Scotia.",
-      "reference": "Discover Canada, p. 15",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h14",
-      "question": "What major event occurred in Canada during the Great Depression?",
-      "options": [
-        "The October Crisis",
-        "The On-to-Ottawa Trek",
-        "The Winnipeg General Strike",
-        "The FLQ Crisis"
-      ],
-      "correctAnswer": "The On-to-Ottawa Trek",
-      "explanation": "During the Great Depression of the 1930s, the On-to-Ottawa Trek was a protest movement of unemployed workers who traveled from relief camps in Western Canada to Ottawa to demand better working conditions and wages.",
-      "reference": "Discover Canada, p. 23",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h15",
-      "question": "Which event is commemorated on Remembrance Day (November 11)?",
-      "options": [
-        "The end of the War of 1812",
-        "The signing of Confederation",
-        "The end of World War I",
-        "The adoption of the Canadian flag"
-      ],
-      "correctAnswer": "The end of World War I",
-      "explanation": "Remembrance Day commemorates the armistice that ended World War I on November 11, 1918, at 11 a.m. It honors those who died in World War I and later conflicts.",
-      "reference": "Discover Canada, p. 22",
-      "category": "history",
-      "difficulty": "easy"
-    },
-    {
-      "id": "h16",
-      "question": "What was the Komagata Maru incident?",
-      "options": [
-        "A naval battle during World War II",
-        "A ship carrying immigrants that was turned away from Canada in 1914",
-        "The first flight across Canada",
-        "A treaty between Canada and Japan"
-      ],
-      "correctAnswer": "A ship carrying immigrants that was turned away from Canada in 1914",
-      "explanation": "In 1914, the Komagata Maru was a ship carrying 376 passengers, primarily Sikhs from Punjab, India. The ship was denied entry to Canada due to discriminatory immigration policies, and was forced to return to India.",
-      "reference": "Discover Canada, p. 24",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h17",
-      "question": "In which year did Newfoundland join Confederation to become Canada's 10th province?",
-      "options": [
-        "1867",
-        "1905",
-        "1949",
-        "1975"
-      ],
-      "correctAnswer": "1949",
-      "explanation": "Newfoundland was the last province to join Canada, becoming the 10th province in 1949 following a referendum.",
-      "reference": "Discover Canada, p. 24",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h18",
-      "question": "What was the name of the residential school system established for Indigenous children?",
-      "options": [
-        "Indigenous Education Program",
-        "First Nations Learning Centers",
-        "Indian Residential School System",
-        "Native Integration Schools"
-      ],
-      "correctAnswer": "Indian Residential School System",
-      "explanation": "The Indian Residential School System was established to assimilate Indigenous children into Euro-Canadian culture. These schools caused significant harm to Indigenous children, families, and communities.",
-      "reference": "Discover Canada, p. 10",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h19",
-      "question": "When did the last spike complete the Canadian Pacific Railway?",
-      "options": [
-        "1867",
-        "1885",
-        "1901",
-        "1914"
-      ],
-      "correctAnswer": "1885",
-      "explanation": "The last spike of the Canadian Pacific Railway was driven at Craigellachie, British Columbia, on November 7, 1885, completing Canada's first transcontinental railroad.",
-      "reference": "Discover Canada, p. 20",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h20",
-      "question": "Which document officially recognized the rights of First Nations, Inuit, and Métis peoples in 1982?",
-      "options": [
-        "The Indian Act",
-        "The Royal Proclamation",
-        "The Constitution Act, 1982",
-        "The Treaty of Niagara"
-      ],
-      "correctAnswer": "The Constitution Act, 1982",
-      "explanation": "The Constitution Act, 1982 officially recognized and affirmed the Aboriginal and treaty rights of First Nations, Inuit, and Métis peoples in Section 35.",
-      "reference": "Discover Canada, p. 14",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h21",
-      "question": "Which explorer is credited with naming Canada?",
+      "id": "hi-02",
+      "question": "Who was the first European to draw a map of Canada's East (Atlantic) coast in 1497?",
       "options": [
         "John Cabot",
         "Jacques Cartier",
         "Samuel de Champlain",
         "Henry Hudson"
       ],
-      "correctAnswer": "Jacques Cartier",
-      "explanation": "Jacques Cartier is credited with naming Canada, derived from the Huron-Iroquois word 'kanata' meaning village or settlement, which he used to refer to the area around what is now Quebec City.",
-      "reference": "Discover Canada, p. 14",
+      "correctAnswer": "John Cabot",
+      "explanation": "In 1497, Italian immigrant to England John Cabot reached Newfoundland or Cape Breton Island, drew the first map of Canada's Atlantic shore, and claimed the 'New Founde Land' for England.",
+      "reference": "Discover Canada, p. 14, 'The First Europeans'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h22",
-      "question": "What was the name of the company that controlled much of Canada's fur trade from 1670 to the mid-19th century?",
+      "id": "hi-03",
+      "question": "Which explorer made three voyages between 1534 and 1542 and claimed the land for King Francis I of France?",
       "options": [
-        "North West Company",
+        "Jacques Cartier",
+        "John Cabot",
+        "Samuel de Champlain",
+        "James Cook"
+      ],
+      "correctAnswer": "Jacques Cartier",
+      "explanation": "Jacques Cartier heard two Indigenous guides speak the Iroquoian word 'kanata' (meaning 'village'), which led to the name 'Canada' appearing on maps by the 1550s.",
+      "reference": "Discover Canada, p. 14, 'Exploring a River, Naming Canada'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-04",
+      "question": "What does the Iroquoian word 'kanata', from which the name 'Canada' originates, mean?",
+      "options": [
+        "Village (or settlement)",
+        "Great river",
+        "Land of snow",
+        "Northern forest"
+      ],
+      "correctAnswer": "Village (or settlement)",
+      "explanation": "By the 1550s, the name 'Canada' began appearing on European maps, inspired by the Iroquoian word 'kanata' heard by Jacques Cartier.",
+      "reference": "Discover Canada, p. 14, 'Exploring a River, Naming Canada'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-05",
+      "question": "In 1608, who built a fortress at what is now Quebec City, laying the foundation for New France?",
+      "options": [
+        "Samuel de Champlain",
+        "Jacques Cartier",
+        "Jean Talon",
+        "Pierre de Monts"
+      ],
+      "correctAnswer": "Samuel de Champlain",
+      "explanation": "Following a 1604 settlement in Acadia (with Pierre de Monts), Champlain founded Quebec City in 1608 and allied with the Huron-Wendat and Algonquin peoples.",
+      "reference": "Discover Canada, p. 15, 'Royal New France'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-06",
+      "question": "Which historic trading company received exclusive trading rights over the watershed draining into Hudson Bay in 1670?",
+      "options": [
         "Hudson's Bay Company",
-        "East India Company",
-        "Canadian Fur Trading Co."
+        "North West Company",
+        "Canadian Pacific Company",
+        "East India Company"
       ],
       "correctAnswer": "Hudson's Bay Company",
-      "explanation": "The Hudson's Bay Company, established in 1670, controlled much of the fur trade in British North America for centuries and is the oldest incorporated company in North America still in operation.",
-      "reference": "Discover Canada, p. 15",
+      "explanation": "King Charles II granted the Hudson's Bay Company a royal charter in 1670; for roughly a century it competed fiercely in the fur trade with Montreal-based voyageurs.",
+      "reference": "Discover Canada, p. 15, 'Struggle for a Continent'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-07",
+      "question": "Which decisive battle in 1759 ended France's empire in America and brought New France under British rule?",
+      "options": [
+        "The Battle of the Plains of Abraham",
+        "The Battle of Queenston Heights",
+        "The Battle of Batoche",
+        "The Battle of Vimy Ridge"
+      ],
+      "correctAnswer": "The Battle of the Plains of Abraham",
+      "explanation": "British forces under Brigadier James Wolfe defeated French forces under the Marquis de Montcalm outside Quebec City in 1759; both commanders died in the battle.",
+      "reference": "Discover Canada, p. 15, 'Struggle for a Continent'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h23",
+      "id": "hi-08",
+      "question": "Why is the Royal Proclamation of 1763 important in Canadian history?",
+      "options": [
+        "It established British administration in Quebec and first recognized Indigenous territorial rights",
+        "It created the Dominion of Canada",
+        "It abolished the Senate of Canada",
+        "It granted women the right to vote federally"
+      ],
+      "correctAnswer": "It established British administration in Quebec and first recognized Indigenous territorial rights",
+      "explanation": "Issued by King George III after the Seven Years' War, the Proclamation guaranteed Indigenous land rights and formed the legal basis for future treaties.",
+      "reference": "Discover Canada, p. 15, 'The Province of Quebec'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-09",
+      "question": "What did the Quebec Act of 1774 accomplish?",
+      "options": [
+        "It allowed religious freedom for Catholics, restored French civil law in Quebec, and maintained British criminal law",
+        "It forced all French speakers to move to Nova Scotia",
+        "It made Canada independent from Britain",
+        "It merged Quebec with the American colonies"
+      ],
+      "correctAnswer": "It allowed religious freedom for Catholics, restored French civil law in Quebec, and maintained British criminal law",
+      "explanation": "Passed to win the loyalty of French-speaking Canadiens, the Quebec Act became a foundational constitutional pillar of Canadian bilingualism and legal pluralism.",
+      "reference": "Discover Canada, p. 15, 'A Tradition of Accommodation'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-10",
+      "question": "Who were the United Empire Loyalists?",
+      "options": [
+        "More than 40,000 people loyal to the British Crown who fled the American Revolution to settle in Nova Scotia and Quebec",
+        "French soldiers who fought in World War I",
+        "Scottish miners who built the Canadian Pacific Railway",
+        "Indigenous leaders who signed the Constitution Act of 1982"
+      ],
+      "correctAnswer": "More than 40,000 people loyal to the British Crown who fled the American Revolution to settle in Nova Scotia and Quebec",
+      "explanation": "Arriving in the 1770s and 1780s, Loyalists came from diverse backgrounds including Dutch, German, British, Scandinavian, Indigenous (Joseph Brant), and Black Loyalists.",
+      "reference": "Discover Canada, p. 15–16, 'United Empire Loyalists'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-11",
+      "question": "Which 1791 Act divided the Province of Quebec into Upper Canada and Lower Canada and granted each an elected legislative assembly?",
+      "options": [
+        "The Constitutional Act, 1791",
+        "The British North America Act, 1867",
+        "The Quebec Act, 1774",
+        "The Act of Union, 1840"
+      ],
+      "correctAnswer": "The Constitutional Act, 1791",
+      "explanation": "Upper Canada (mostly Loyalist, Protestant, English-speaking — modern Ontario) and Lower Canada (mostly Catholic, French-speaking — modern Quebec) each gained elected assemblies.",
+      "reference": "Discover Canada, p. 16, 'The Beginnings of Democracy'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-12",
+      "question": "Who was the first Lieutenant Governor of Upper Canada who led the British Empire's first move to abolish slavery in 1793?",
+      "options": [
+        "John Graves Simcoe",
+        "Lord Durham",
+        "Sir Isaac Brock",
+        "Sir George-Étienne Cartier"
+      ],
+      "correctAnswer": "John Graves Simcoe",
+      "explanation": "Simcoe championed the 1793 Act Against Slavery in Upper Canada; Parliament abolished slavery throughout the British Empire in 1833.",
+      "reference": "Discover Canada, p. 17, 'Abolition of Slavery'",
+      "category": "history",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hi-13",
       "question": "What was the Underground Railroad?",
       "options": [
-        "Canada's first subway system",
-        "A secret mining operation",
-        "A network helping escaped slaves reach freedom in Canada",
-        "A black market trading system"
+        "A secret network helping thousands of enslaved people escape the United States to freedom in Canada",
+        "Canada's first subway line built in Toronto",
+        "A secret tunnel beneath the Parliament Buildings",
+        "The first transcontinental freight railway"
       ],
-      "correctAnswer": "A network helping escaped slaves reach freedom in Canada",
-      "explanation": "The Underground Railroad was a network of secret routes and safe houses established in the United States during the early to mid-19th century to help African American slaves escape into free states and Canada.",
-      "reference": "Discover Canada, p. 17",
+      "correctAnswer": "A secret network helping thousands of enslaved people escape the United States to freedom in Canada",
+      "explanation": "Following the abolition of slavery in the British Empire (1833), Canada became a beacon of freedom for tens of thousands fleeing slavery in the U.S.",
+      "reference": "Discover Canada, p. 17, 'Abolition of Slavery'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-14",
+      "question": "When did the War of 1812 take place, and what was its outcome for Canada?",
+      "options": [
+        "1812–1815; Canada repelled U.S. invasions and ensured Canada remained independent of the United States",
+        "1812–1818; Canada became part of the United States",
+        "1810–1812; France reclaimed Quebec",
+        "1812–1814; Upper and Lower Canada dissolved immediately"
+      ],
+      "correctAnswer": "1812–1815; Canada repelled U.S. invasions and ensured Canada remained independent of the United States",
+      "explanation": "The defence of Canada by British regulars, Canadian militia, and First Nations allies secured the border that still stands today.",
+      "reference": "Discover Canada, p. 16–17, 'The War of 1812: The Fight for Canada'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-15",
+      "question": "Which British general and Shawnee chief allied to capture Detroit in 1812 during the War of 1812?",
+      "options": [
+        "Major-General Sir Isaac Brock and Chief Tecumseh",
+        "Brigadier James Wolfe and Louis Riel",
+        "Sir Arthur Currie and Joseph Brant",
+        "Lord Durham and Robert Baldwin"
+      ],
+      "correctAnswer": "Major-General Sir Isaac Brock and Chief Tecumseh",
+      "explanation": "Brock and Tecumseh forged a historic alliance to defend Upper Canada; Brock was later killed defending Queenston Heights in October 1812.",
+      "reference": "Discover Canada, p. 16–17, 'The War of 1812'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h24",
-      "question": "In what year did the United States attempt to invade Canada?",
+      "id": "hi-16",
+      "question": "Who walked 30 kilometres through dangerous terrain in 1813 to warn Lieutenant James FitzGibbon of an impending American attack at Beaver Dams?",
       "options": [
-        "1776",
-        "1812",
-        "1867",
-        "1914"
-      ],
-      "correctAnswer": "1812",
-      "explanation": "In 1812, during the War of 1812, the United States attempted to invade and take over British North America (now Canada), but the invasion was repelled.",
-      "reference": "Discover Canada, p. 15",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h25",
-      "question": "Who was the first woman to be elected to Parliament in Canada?",
-      "options": [
-        "Nellie McClung",
+        "Laura Secord",
         "Agnes Macphail",
-        "Emily Murphy",
-        "Kim Campbell"
+        "Emily Stowe",
+        "Mary Ann Shadd Cary"
       ],
-      "correctAnswer": "Agnes Macphail",
-      "explanation": "Agnes Macphail was the first woman elected to the House of Commons in 1921, following the extension of voting rights to women in 1918.",
-      "reference": "Discover Canada, p. 21",
+      "correctAnswer": "Laura Secord",
+      "explanation": "Laura Secord's brave journey helped British and Mohawk forces prepare and win the Battle of Beaver Dams, making her a celebrated Canadian heroine.",
+      "reference": "Discover Canada, p. 17, 'The War of 1812'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-17",
+      "question": "Who led the French-Canadian Voltigeurs to turn back an American force of 4,000 at Châteauguay in 1813?",
+      "options": [
+        "Lieutenant-Colonel Charles de Salaberry",
+        "Louis-Hippolyte La Fontaine",
+        "Sir Wilfrid Laurier",
+        "Samuel de Champlain"
+      ],
+      "correctAnswer": "Lieutenant-Colonel Charles de Salaberry",
+      "explanation": "De Salaberry's outnumbered soldiers helped stop the American advance toward Montreal.",
+      "reference": "Discover Canada, p. 17, 'The War of 1812'",
       "category": "history",
       "difficulty": "hard"
     },
     {
-      "id": "h26",
-      "question": "What is the significance of the Royal Proclamation of 1763?",
+      "id": "hi-18",
+      "question": "What major political reform followed the Rebellions of 1837–38 and Lord Durham's report?",
       "options": [
-        "It established French as an official language",
-        "It recognized Indigenous land rights and established protocols for European settlement",
-        "It united Upper and Lower Canada",
-        "It declared Canada's independence from Britain"
+        "The Act of Union (1840) and the achievement of Responsible Government (1847–49)",
+        "The creation of Nunavut",
+        "Complete withdrawal from the British Empire",
+        "The abolition of all provincial legislatures"
       ],
-      "correctAnswer": "It recognized Indigenous land rights and established protocols for European settlement",
-      "explanation": "The Royal Proclamation of 1763 established British authority over former French territories in North America and recognized Aboriginal land rights. It established that land could only be ceded to the Crown, not to individuals.",
-      "reference": "Discover Canada, p. 15",
+      "correctAnswer": "The Act of Union (1840) and the achievement of Responsible Government (1847–49)",
+      "explanation": "Lord Durham recommended uniting Upper and Lower Canada and granting responsible government—meaning ministers of the Crown must keep the confidence of the elected assembly.",
+      "reference": "Discover Canada, p. 18, 'Responsible Government'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h27",
-      "question": "Which significant battle involving Canadian forces occurred in December 1941, around the same time as Pearl Harbor?",
+      "id": "hi-19",
+      "question": "Who was Sir Louis-Hippolyte La Fontaine?",
       "options": [
-        "The Battle of the Atlantic",
-        "The Battle of Dieppe",
-        "The Battle of Hong Kong",
-        "The Battle of Ortona"
+        "A champion of democracy and French language rights who became the first head of a responsible government in Canada (with Robert Baldwin)",
+        "The first Governor General of Canada",
+        "The founder of the Hudson's Bay Company",
+        "Canada's first Prime Minister in 1867"
       ],
-      "correctAnswer": "The Battle of Hong Kong",
-      "explanation": "The Battle of Hong Kong in December 1941 was a significant engagement that occurred shortly after Japan's entry into World War II. Nearly 2,000 Canadian soldiers were killed or captured during this battle.",
-      "reference": "Discover Canada, p. 23",
+      "correctAnswer": "A champion of democracy and French language rights who became the first head of a responsible government in Canada (with Robert Baldwin)",
+      "explanation": "Working together across language lines, La Fontaine and Baldwin achieved responsible government in the Province of Canada in 1848–49 (after Nova Scotia became the first colony in 1847–48).",
+      "reference": "Discover Canada, p. 18, 'Responsible Government'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-20",
+      "question": "What does 'Confederation' mean in Canadian history?",
+      "options": [
+        "The joining of British North American colonies to form the Dominion of Canada on July 1, 1867",
+        "Canada signing the North American Free Trade Agreement",
+        "The separation of Canada from Britain in 1982",
+        "The creation of the United Nations"
+      ],
+      "correctAnswer": "The joining of British North American colonies to form the Dominion of Canada on July 1, 1867",
+      "explanation": "Under the British North America Act of 1867, Confederation united provinces under a federal system with both federal and provincial governments.",
+      "reference": "Discover Canada, p. 18–19, 'Confederation'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-21",
+      "question": "Which four provinces originally formed the Dominion of Canada on July 1, 1867?",
+      "options": [
+        "Ontario, Quebec, New Brunswick, and Nova Scotia",
+        "Ontario, Quebec, Manitoba, and British Columbia",
+        "Ontario, Quebec, Prince Edward Island, and Nova Scotia",
+        "Alberta, Saskatchewan, Manitoba, and Ontario"
+      ],
+      "correctAnswer": "Ontario, Quebec, New Brunswick, and Nova Scotia",
+      "explanation": "The remaining provinces and territories joined gradually between 1870 and 1999.",
+      "reference": "Discover Canada, p. 18, 'Confederation'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-22",
+      "question": "Which Father of Confederation from New Brunswick suggested the term 'Dominion of Canada' in 1864?",
+      "options": [
+        "Sir Leonard Tilley",
+        "Sir John A. Macdonald",
+        "Sir George-Étienne Cartier",
+        "George Brown"
+      ],
+      "correctAnswer": "Sir Leonard Tilley",
+      "explanation": "Inspired by Psalm 72 ('dominion from sea to sea and from the river to the ends of the earth'), Tilley proposed the title 'Dominion of Canada.'",
+      "reference": "Discover Canada, p. 19, 'Dominion of Canada'",
       "category": "history",
       "difficulty": "hard"
     },
     {
-      "id": "h28",
-      "question": "When did Canada adopt the maple leaf flag?",
+      "id": "hi-23",
+      "question": "Who was Canada's first Prime Minister in 1867?",
       "options": [
-        "1867",
-        "1931",
-        "1965",
-        "1982"
+        "Sir John A. Macdonald",
+        "Sir Wilfrid Laurier",
+        "Sir George-Étienne Cartier",
+        "Alexander Mackenzie"
       ],
-      "correctAnswer": "1965",
-      "explanation": "The current maple leaf flag was adopted in 1965, replacing the Red Ensign that had been used previously.",
-      "reference": "Discover Canada, p. 38",
+      "correctAnswer": "Sir John A. Macdonald",
+      "explanation": "A Father of Confederation from Kingston, Ontario, Sir John A. Macdonald served as Canada's first Prime Minister (1867–1873 and 1878–1891). His portrait appears on the $10 bill in older series.",
+      "reference": "Discover Canada, p. 19, 'Canada's First Prime Minister'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-24",
+      "question": "Who was the key Quebec Father of Confederation who led Quebec into Confederation and helped negotiate the entry of Manitoba, BC, and the NWT?",
+      "options": [
+        "Sir George-Étienne Cartier",
+        "Louis Riel",
+        "Pierre Elliott Trudeau",
+        "Maurice Duplessis"
+      ],
+      "correctAnswer": "Sir George-Étienne Cartier",
+      "explanation": "Cartier was Sir John A. Macdonald's closest political partner and is celebrated as a key architect of Confederation.",
+      "reference": "Discover Canada, p. 19, 'Canada's First Prime Minister'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h29",
-      "question": "Which Prime Minister established universal health care in Canada?",
+      "id": "hi-25",
+      "question": "Which province joined Confederation in 1871 after being promised a railway linking it to Eastern Canada?",
       "options": [
-        "John A. Macdonald",
-        "William Lyon Mackenzie King",
-        "Lester B. Pearson",
-        "Pierre Elliott Trudeau"
-      ],
-      "correctAnswer": "Lester B. Pearson",
-      "explanation": "Prime Minister Lester B. Pearson established universal health care in the 1960s, with the Medical Care Act of 1966, though Saskatchewan had introduced a provincial plan earlier under Tommy Douglas.",
-      "reference": "Discover Canada, p. 25",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h30",
-      "question": "What was the Halifax Explosion?",
-      "options": [
-        "A military attack during World War I",
-        "A mining disaster in Nova Scotia",
-        "The collision of two ships that caused a massive explosion",
-        "A political uprising in Halifax"
-      ],
-      "correctAnswer": "The collision of two ships that caused a massive explosion",
-      "explanation": "The Halifax Explosion occurred on December 6, 1917, when two ships collided in Halifax Harbour, causing a massive explosion that killed about 2,000 people and injured 9,000 others.",
-      "reference": "Discover Canada, p. 22",
-      "category": "history",
-      "difficulty": "hard"
-    },
-    {
-      "id": "h31",
-      "question": "What was the name of the rebellion led by Louis Riel in 1885?",
-      "options": [
-        "The Red River Rebellion",
-        "The North-West Rebellion",
-        "The Manitoba Uprising",
-        "The Saskatchewan Revolt"
-      ],
-      "correctAnswer": "The North-West Rebellion",
-      "explanation": "The North-West Rebellion of 1885 was led by Louis Riel in what is now Saskatchewan. The Red River Rebellion was an earlier conflict in 1869-70 in Manitoba.",
-      "reference": "Discover Canada, p. 20",
-      "category": "history",
-      "difficulty": "medium"
-    },
-    {
-      "id": "h32",
-      "question": "Which of these provinces was the last to join Confederation?",
-      "options": [
+        "British Columbia",
+        "Prince Edward Island",
         "Alberta",
+        "Newfoundland"
+      ],
+      "correctAnswer": "British Columbia",
+      "explanation": "British Columbia joined Canada in 1871 on the promise of a transcontinental railway, fulfilled with the completion of the Canadian Pacific Railway in 1885.",
+      "reference": "Discover Canada, p. 20, 'A Railway from Sea to Sea'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-26",
+      "question": "Which province was the last to join Confederation, becoming Canada's 10th province in 1949?",
+      "options": [
         "Newfoundland and Labrador",
+        "Prince Edward Island",
         "Saskatchewan",
-        "British Columbia"
+        "Alberta"
       ],
       "correctAnswer": "Newfoundland and Labrador",
-      "explanation": "Newfoundland and Labrador was the last province to join Confederation in 1949, 82 years after the original provinces united.",
-      "reference": "Discover Canada, p. 24",
+      "explanation": "Newfoundland joined Canada on March 31, 1949. (Nunavut was created later, in 1999, as a territory—not a province.)",
+      "reference": "Discover Canada, p. 19, 'Expansion of the Dominion'",
       "category": "history",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "h33",
-      "question": "When was Nunavut officially established as a territory?",
+      "id": "hi-27",
+      "question": "In what year was the Canadian Pacific Railway (CPR) completed across Canada?",
       "options": [
+        "1885",
         "1867",
-        "1949",
-        "1982",
-        "1999"
+        "1905",
+        "1914"
       ],
-      "correctAnswer": "1999",
-      "explanation": "Nunavut was established as a separate territory on April 1, 1999, as a result of the largest land claims agreement in Canadian history.",
-      "reference": "Discover Canada, p. 25",
+      "correctAnswer": "1885",
+      "explanation": "The 'Last Spike' was driven in Craigellachie, BC on November 7, 1885. The CPR symbolized national unity from sea to sea and was built in part by thousands of Chinese labourers.",
+      "reference": "Discover Canada, p. 20, 'A Railway from Sea to Sea'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-28",
+      "question": "Who was Louis Riel?",
+      "options": [
+        "A Métis leader and founder of Manitoba who led the Red River (1869–70) and North-West (1885) resistances",
+        "Canada's first French-Canadian Prime Minister",
+        "The architect who designed the Peace Tower",
+        "The commander of the Canadian Corps at Vimy Ridge"
+      ],
+      "correctAnswer": "A Métis leader and founder of Manitoba who led the Red River (1869–70) and North-West (1885) resistances",
+      "explanation": "Riel defended Métis rights and negotiated the entry of Manitoba into Confederation in 1870. After the 1885 rebellion, he was tried and executed for high treason; today he is widely honoured as a defender of Métis rights.",
+      "reference": "Discover Canada, p. 20, 'Challenge in the West'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h34",
-      "question": "Who were the 'Famous Five' in Canadian history?",
+      "id": "hi-29",
+      "question": "Why did Prime Minister Macdonald establish the North West Mounted Police (NWMP) in 1873?",
       "options": [
-        "The first five Prime Ministers",
-        "Five women who fought for women to be recognized legally as 'persons'",
-        "Five explorers who mapped the Canadian Arctic",
-        "Five founders of the Canadian Pacific Railway"
+        "To pacify the West, assist in treaty negotiations, and maintain law and order—later evolving into the RCMP",
+        "To guard the Atlantic coastline from U-boats",
+        "To manage Canada's banking system",
+        "To supervise provincial elections"
       ],
-      "correctAnswer": "Five women who fought for women to be recognized legally as 'persons'",
-      "explanation": "The Famous Five were Emily Murphy, Nellie McClung, Louise McKinney, Henrietta Muir Edwards, and Irene Parlby, who successfully fought for women to be recognized as 'persons' under the law in the Persons Case of 1929.",
-      "reference": "Discover Canada, p. 21",
+      "correctAnswer": "To pacify the West, assist in treaty negotiations, and maintain law and order—later evolving into the RCMP",
+      "explanation": "The NWMP became the Royal Canadian Mounted Police (RCMP) in 1920, one of Canada's most recognizable national symbols.",
+      "reference": "Discover Canada, p. 20, 'Challenge in the West'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h35",
-      "question": "What historical agreement divided New France into two colonies in 1791?",
+      "id": "hi-30",
+      "question": "Who became the first French-Canadian Prime Minister of Canada since Confederation in 1896?",
       "options": [
-        "The Treaty of Paris",
-        "The Constitutional Act",
-        "The Quebec Act",
-        "The Act of Union"
+        "Sir Wilfrid Laurier",
+        "Louis St. Laurent",
+        "Pierre Elliott Trudeau",
+        "Sir George-Étienne Cartier"
       ],
-      "correctAnswer": "The Constitutional Act",
-      "explanation": "The Constitutional Act of 1791 divided the Province of Quebec into Upper Canada (Ontario) and Lower Canada (Quebec).",
-      "reference": "Discover Canada, p. 15",
+      "correctAnswer": "Sir Wilfrid Laurier",
+      "explanation": "Laurier encouraged massive immigration to the West and famously declared that 'the 20th century will belong to Canada.' His portrait appears on the $5 bill.",
+      "reference": "Discover Canada, p. 21, 'Moving Westward'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-31",
+      "question": "Which famous World War I battle on April 9, 1917 is often called 'the birth of a nation' for Canada?",
+      "options": [
+        "The Battle of Vimy Ridge",
+        "The Battle of Dieppe",
+        "The Battle of Hong Kong",
+        "The Battle of the Atlantic"
+      ],
+      "correctAnswer": "The Battle of Vimy Ridge",
+      "explanation": "For the first time, all four divisions of the Canadian Corps fought together under Canadian leadership and captured the heavily fortified ridge in France.",
+      "reference": "Discover Canada, p. 21, 'The First World War'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-32",
+      "question": "Who was Canada's greatest soldier and commander of the Canadian Corps during World War I?",
+      "options": [
+        "General Sir Arthur Currie",
+        "Major-General Sir Isaac Brock",
+        "Brigadier James Wolfe",
+        "Billy Bishop"
+      ],
+      "correctAnswer": "General Sir Arthur Currie",
+      "explanation": "Appointed commander in 1917, Sir Arthur Currie led Canadian forces to major victories at Passchendaele and during the Hundred Days Offensive.",
+      "reference": "Discover Canada, p. 21, 'The First World War'",
       "category": "history",
       "difficulty": "hard"
     },
     {
-      "id": "h36",
-      "question": "Which of these groups were NOT among the early settlers of Canada?",
+      "id": "hi-33",
+      "question": "Which Canadian medical officer wrote the famous Remembrance Day poem 'In Flanders Fields' in 1915?",
       "options": [
-        "Loyalists from the American Revolution",
-        "Scottish Highlanders",
-        "Irish fleeing the potato famine",
-        "Spanish conquistadors"
+        "Lieutenant-Colonel John McCrae",
+        "Sir Frederick Banting",
+        "Sir Sandford Fleming",
+        "Stephen Leacock"
       ],
-      "correctAnswer": "Spanish conquistadors",
-      "explanation": "Spanish conquistadors never established significant settlements in what is now Canada. Early settlers included Loyalists from the American Revolution, Scottish Highlanders, and Irish immigrants fleeing the potato famine.",
-      "reference": "Discover Canada, p. 16-17",
+      "correctAnswer": "Lieutenant-Colonel John McCrae",
+      "explanation": "McCrae wrote the poem after the Second Battle of Ypres; it inspired the red poppy as the symbol of Remembrance Day (November 11).",
+      "reference": "Discover Canada, p. 22, 'Remembrance Day'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-34",
+      "question": "Which province was the first to grant women the right to vote in 1916?",
+      "options": [
+        "Manitoba",
+        "Ontario",
+        "Quebec",
+        "British Columbia"
+      ],
+      "correctAnswer": "Manitoba",
+      "explanation": "Led by activists such as Nellie McClung, Manitoba became the first province to grant women the vote in 1916, followed by Saskatchewan and Alberta the same year.",
+      "reference": "Discover Canada, p. 21, 'Women Get the Vote'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-35",
+      "question": "Who was the first woman to be elected to the House of Commons in Canada (in 1921)?",
+      "options": [
+        "Agnes Macphail",
+        "Kim Campbell",
+        "Thérèse Casgrain",
+        "Emily Stowe"
+      ],
+      "correctAnswer": "Agnes Macphail",
+      "explanation": "Agnes Macphail, a farmer and teacher from Ontario, became the first female Member of Parliament in 1921.",
+      "reference": "Discover Canada, p. 21, 'Women Get the Vote'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h37",
-      "question": "What was the significance of the October Crisis of 1970?",
+      "id": "hi-36",
+      "question": "Who was the first Canadian woman to practise medicine in Canada and a founder of the women's suffrage movement?",
       "options": [
-        "An economic recession",
-        "A terrorist crisis in Quebec that led to the War Measures Act being invoked",
-        "A constitutional standoff between provinces",
-        "The stock market crash"
+        "Dr. Emily Stowe",
+        "Agnes Macphail",
+        "Viola Desmond",
+        "Laura Secord"
       ],
-      "correctAnswer": "A terrorist crisis in Quebec that led to the War Measures Act being invoked",
-      "explanation": "The October Crisis of 1970 involved the kidnapping of a British diplomat and a Quebec cabinet minister by the FLQ (Front de libération du Québec), leading Prime Minister Pierre Trudeau to invoke the War Measures Act.",
-      "reference": "Discover Canada, p. 25",
+      "correctAnswer": "Dr. Emily Stowe",
+      "explanation": "Emily Stowe fought for women's access to higher education, medicine, and the right to vote in the late 19th century.",
+      "reference": "Discover Canada, p. 21, 'Women Get the Vote'",
       "category": "history",
       "difficulty": "hard"
     },
     {
-      "id": "h38",
-      "question": "The United Empire Loyalists were people who:",
+      "id": "hi-37",
+      "question": "Which province was the last to grant women the right to vote in provincial elections, in 1940?",
       "options": [
-        "Supported the American Revolution",
-        "Remained loyal to the British Crown during the American Revolution",
-        "Fought against British rule in Canada",
-        "Were the original French settlers of Quebec"
+        "Quebec",
+        "Nova Scotia",
+        "Newfoundland",
+        "Saskatchewan"
       ],
-      "correctAnswer": "Remained loyal to the British Crown during the American Revolution",
-      "explanation": "The United Empire Loyalists were American colonists who remained loyal to the British Crown during and after the American Revolution, with many moving to what is now Canada.",
-      "reference": "Discover Canada, p. 16",
+      "correctAnswer": "Quebec",
+      "explanation": "Thanks to the persistent campaigning of leaders like Thérèse Casgrain, Quebec granted women the provincial vote in 1940.",
+      "reference": "Discover Canada, p. 21, 'Women Get the Vote'",
       "category": "history",
       "difficulty": "medium"
     },
     {
-      "id": "h39",
-      "question": "What was the name of the 1969 policy paper that proposed eliminating special status for Indigenous peoples?",
+      "id": "hi-38",
+      "question": "Who were the 'Famous Five' in Canadian history (Persons Case, 1929)?",
       "options": [
-        "The Indian Act",
-        "The White Paper",
-        "The Royal Proclamation",
-        "The Constitution Act"
+        "Five Alberta women who successfully petitioned for women to be legally recognized as 'persons' eligible for the Senate",
+        "The first five Prime Ministers of Canada",
+        "Five pilots who served in the Battle of Britain",
+        "Five explorers who charted the Arctic"
       ],
-      "correctAnswer": "The White Paper",
-      "explanation": "The 1969 White Paper proposed abolishing the Indian Act and eliminating the special legal status of Indigenous peoples. It was strongly opposed by Indigenous organizations and was later withdrawn.",
-      "reference": "Discover Canada, p. 25",
+      "correctAnswer": "Five Alberta women who successfully petitioned for women to be legally recognized as 'persons' eligible for the Senate",
+      "explanation": "In 1929, Emily Murphy, Nellie McClung, Irene Parlby, Louise McKinney, and Henrietta Muir Edwards won the Persons Case at the Judicial Committee of the Privy Council.",
+      "reference": "Discover Canada, p. 21, 'Women Get the Vote'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-39",
+      "question": "Which disaster occurred in Nova Scotia on December 6, 1917 when two ships collided, one carrying explosives?",
+      "options": [
+        "The Halifax Explosion",
+        "The Battle of the Atlantic",
+        "The Great Upheaval",
+        "The Komagata Maru incident"
+      ],
+      "correctAnswer": "The Halifax Explosion",
+      "explanation": "The Halifax Explosion killed roughly 2,000 people and injured 9,000, making it the largest human-made non-nuclear explosion before Hiroshima.",
+      "reference": "Discover Canada, p. 21, 'The First World War'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-40",
+      "question": "What happened in the 1914 Komagata Maru incident?",
+      "options": [
+        "A ship carrying 376 immigrants, mostly Sikhs from India, was denied entry to Vancouver under discriminatory laws",
+        "A cargo ship collided with a passenger ferry in Halifax",
+        "Canadian soldiers landed in Normandy",
+        "Chinese railway workers arrived in Victoria"
+      ],
+      "correctAnswer": "A ship carrying 376 immigrants, mostly Sikhs from India, was denied entry to Vancouver under discriminatory laws",
+      "explanation": "The discriminatory 'continuous journey' regulation forced most passengers to return to India. The Government of Canada formally apologized in 2016.",
+      "reference": "Discover Canada, p. 20, 'A Railway from Sea to Sea'",
       "category": "history",
       "difficulty": "hard"
     },
     {
-      "id": "h40",
-      "question": "Who was Canada's first female Prime Minister?",
+      "id": "hi-41",
+      "question": "On June 6, 1944 (D-Day), which Normandy beach did 15,000 Canadian soldiers storm during World War II?",
+      "options": [
+        "Juno Beach",
+        "Omaha Beach",
+        "Gold Beach",
+        "Dieppe Beach"
+      ],
+      "correctAnswer": "Juno Beach",
+      "explanation": "Canadians fought fiercely to liberate France and later liberated the Netherlands in 1944–45, forging a lasting friendship with the Dutch people.",
+      "reference": "Discover Canada, p. 22–23, 'The D-Day Invasion'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-42",
+      "question": "Which European country did Canadian soldiers famously liberate in 1944–45, earning gratitude celebrated annually with tulip gifts?",
+      "options": [
+        "The Netherlands",
+        "Poland",
+        "Norway",
+        "Greece"
+      ],
+      "correctAnswer": "The Netherlands",
+      "explanation": "The Netherlands sends thousands of tulip bulbs to Ottawa every year to honour Canada's role in liberating the country during WWII.",
+      "reference": "Discover Canada, p. 23, 'The Second World War'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-43",
+      "question": "Which two battles in 1941 and 1942 resulted in heavy Canadian casualties during World War II?",
+      "options": [
+        "The Battle of Hong Kong (December 1941) and the Dieppe Raid (August 1942)",
+        "Vimy Ridge and Passchendaele",
+        "Queenston Heights and Châteauguay",
+        "Plains of Abraham and Louisbourg"
+      ],
+      "correctAnswer": "The Battle of Hong Kong (December 1941) and the Dieppe Raid (August 1942)",
+      "explanation": "Canadian soldiers fought courageously against overwhelming odds at Hong Kong (Dec 1941) and gained costly amphibious lessons at Dieppe (Aug 1942).",
+      "reference": "Discover Canada, p. 23, 'The Second World War'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-44",
+      "question": "What injustice did the Canadian government commit against Japanese Canadians during World War II, and when did it apologize?",
+      "options": [
+        "Forcibly relocated and interned them and sold their property; apologized and compensated in 1988",
+        "Expelled them from the Commonwealth in 1945; apologized in 1965",
+        "Drafted them exclusively into front-line naval roles; apologized in 1955",
+        "Banned them from attending school in 1939; apologized in 1970"
+      ],
+      "correctAnswer": "Forcibly relocated and interned them and sold their property; apologized and compensated in 1988",
+      "explanation": "In 1988, the Government of Canada formally apologized to Japanese Canadians for wartime internment and property confiscation and provided compensation.",
+      "reference": "Discover Canada, p. 23, 'The Second World War'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-45",
+      "question": "Which international collective defence alliances did Canada join during the Cold War?",
+      "options": [
+        "NATO (North Atlantic Treaty Organization) and NORAD (with the United States)",
+        "The Warsaw Pact and OPEC",
+        "The European Union and ASEAN",
+        "The League of Nations only"
+      ],
+      "correctAnswer": "NATO (North Atlantic Treaty Organization) and NORAD (with the United States)",
+      "explanation": "Canada was a founding member of NATO (1949), the United Nations (1945), and partnered with the U.S. in NORAD (1958) for continental air defence.",
+      "reference": "Discover Canada, p. 24, 'International Engagement'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-46",
+      "question": "What was the 'Quiet Revolution' in Quebec during the 1960s?",
+      "options": [
+        "A period of rapid social, economic, and political modernization in Quebec",
+        "A violent military coup in Montreal",
+        "The signing of the Treaty of Paris",
+        "The creation of the Province of Upper Canada"
+      ],
+      "correctAnswer": "A period of rapid social, economic, and political modernization in Quebec",
+      "explanation": "Led by Jean Lesage's provincial government, the Quiet Revolution modernized Quebec's education, healthcare, and public institutions while strengthening Francophone identity.",
+      "reference": "Discover Canada, p. 24, 'Canada and Quebec'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-47",
+      "question": "What did the Official Languages Act of 1969 guarantee?",
+      "options": [
+        "French and English services across the federal government",
+        "Mandatory French classes in every Canadian workplace",
+        "Complete independence for Quebec",
+        "A new national anthem"
+      ],
+      "correctAnswer": "French and English services across the federal government",
+      "explanation": "Passed under Prime Minister Pierre Elliott Trudeau following the Bilingualism and Biculturalism Commission, the Act established equality of English and French in federal institutions.",
+      "reference": "Discover Canada, p. 24–25, 'Canada and Quebec'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-48",
+      "question": "In what years did Quebec hold provincial referendums on sovereignty?",
+      "options": [
+        "1980 and 1995",
+        "1967 and 1982",
+        "1970 and 1999",
+        "1949 and 1965"
+      ],
+      "correctAnswer": "1980 and 1995",
+      "explanation": "In both 1980 and 1995 (narrowly defeated by 50.6% No to 49.4% Yes), Quebec voters rejected sovereignty-association / independence.",
+      "reference": "Discover Canada, p. 25, 'Canada and Quebec'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-49",
+      "question": "Which Canadian Prime Minister patriated the Constitution in 1982 and added the Charter of Rights and Freedoms?",
+      "options": [
+        "Pierre Elliott Trudeau",
+        "Lester B. Pearson",
+        "Brian Mulroney",
+        "John Diefenbaker"
+      ],
+      "correctAnswer": "Pierre Elliott Trudeau",
+      "explanation": "The Constitution Act, 1982 gave Canada full authority to amend its own Constitution without British parliamentary approval.",
+      "reference": "Discover Canada, p. 25, 'Canada and Quebec'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-50",
+      "question": "Who championed Canada's universal publicly funded health care system (Medicare), first introduced in Saskatchewan before expanding nationwide under Lester B. Pearson?",
+      "options": [
+        "Tommy Douglas",
+        "Sir Wilfrid Laurier",
+        "Kim Campbell",
+        "Louis St. Laurent"
+      ],
+      "correctAnswer": "Tommy Douglas",
+      "explanation": "As Premier of Saskatchewan, Tommy Douglas introduced North America's first universal public hospital/medical insurance; Prime Minister Lester B. Pearson enacted the national Medical Care Act in 1966.",
+      "reference": "Discover Canada, p. 24, 'Trade and Economic Growth'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-51",
+      "question": "Which Canadian Prime Minister won the 1957 Nobel Peace Prize for his role in creating modern UN peacekeeping during the Suez Crisis?",
+      "options": [
+        "Lester B. Pearson",
+        "Pierre Elliott Trudeau",
+        "John Diefenbaker",
+        "Sir Robert Borden"
+      ],
+      "correctAnswer": "Lester B. Pearson",
+      "explanation": "Later serving as Prime Minister (1963–1968), Pearson also oversaw the adoption of Canada's Maple Leaf flag and national Medicare.",
+      "reference": "Discover Canada, p. 24, 'International Engagement'",
+      "category": "history",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hi-52",
+      "question": "Who was Canada's first female Prime Minister (serving in 1993)?",
       "options": [
         "Kim Campbell",
-        "Adrienne Clarkson",
-        "Flora MacDonald",
-        "Michaëlle Jean"
+        "Agnes Macphail",
+        "Jeanne Sauvé",
+        "Adrienne Clarkson"
       ],
       "correctAnswer": "Kim Campbell",
-      "explanation": "Kim Campbell became Canada's first female Prime Minister in June 1993, though her term lasted only until November of the same year.",
-      "reference": "Discover Canada, p. 25",
+      "explanation": "Kim Campbell became Canada's 19th—and first female—Prime Minister in June 1993.",
+      "reference": "Discover Canada, p. 25, 'A Changing Society'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-53",
+      "question": "Which Canadians discovered insulin in 1922, saving millions of people living with diabetes worldwide?",
+      "options": [
+        "Sir Frederick Banting and Charles Best",
+        "Alexander Graham Bell and Sandford Fleming",
+        "Joseph-Armand Bombardier and John Hopps",
+        "Mike Lazaridis and Douglas Engelbart"
+      ],
+      "correctAnswer": "Sir Frederick Banting and Charles Best",
+      "explanation": "Their University of Toronto discovery earned Banting a share of the 1923 Nobel Prize in Physiology or Medicine.",
+      "reference": "Discover Canada, p. 26, 'Great Canadian Discoveries and Inventions'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-54",
+      "question": "Which Canadian invention by Alexander Graham Bell transformed global communication?",
+      "options": [
+        "The telephone (1876)",
+        "The snowmobile",
+        "The cardiac pacemaker",
+        "The Canadarm"
+      ],
+      "correctAnswer": "The telephone (1876)",
+      "explanation": "Alexander Graham Bell conceived the telephone in Brantford, Ontario, and later conducted aviation experiments in Baddeck, Nova Scotia.",
+      "reference": "Discover Canada, p. 26, 'Great Canadian Discoveries and Inventions'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-55",
+      "question": "Who invented the worldwide system of standard time zones?",
+      "options": [
+        "Sir Sandford Fleming",
+        "Joseph-Armand Bombardier",
+        "Dr. John A. Hopps",
+        "Reginald Fessenden"
+      ],
+      "correctAnswer": "Sir Sandford Fleming",
+      "explanation": "A Scottish-born Canadian railway engineer, Fleming proposed standard time zones to coordinate rail schedules worldwide.",
+      "reference": "Discover Canada, p. 26, 'Great Canadian Discoveries and Inventions'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-56",
+      "question": "Which Quebec inventor created the snowmobile, revolutionizing winter travel across northern communities?",
+      "options": [
+        "Joseph-Armand Bombardier",
+        "Sir Sandford Fleming",
+        "Alexander Graham Bell",
+        "Gideon Sundback"
+      ],
+      "correctAnswer": "Joseph-Armand Bombardier",
+      "explanation": "Bombardier's invention grew into a major international aerospace and transportation manufacturer.",
+      "reference": "Discover Canada, p. 26, 'Great Canadian Discoveries and Inventions'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-57",
+      "question": "Which iconic Canadian robotic arm, developed by SPAR Aerospace, was used on NASA's Space Shuttles starting in 1981?",
+      "options": [
+        "The Canadarm",
+        "The Avro Arrow",
+        "The BlackBerry",
+        "The Alouette"
+      ],
+      "correctAnswer": "The Canadarm",
+      "explanation": "Discover Canada highlights the Canadarm (and Canadarm2 on the International Space Station) as a landmark Canadian technological achievement.",
+      "reference": "Discover Canada, p. 26, 'Great Canadian Discoveries and Inventions'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-58",
+      "question": "Who invented the first cardiac pacemaker?",
+      "options": [
+        "Dr. John A. Hopps",
+        "Sir Frederick Banting",
+        "Dr. Wilder Penfield",
+        "Dr. Emily Stowe"
+      ],
+      "correctAnswer": "Dr. John A. Hopps",
+      "explanation": "Dr. John A. Hopps developed the world's first artificial pacemaker in 1950 at Canada's National Research Council.",
+      "reference": "Discover Canada, p. 26, 'Great Canadian Discoveries and Inventions'",
+      "category": "history",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hi-59",
+      "question": "What was the October Crisis of 1970?",
+      "options": [
+        "A crisis in Quebec triggered by FLQ kidnappings that led the federal government to invoke the War Measures Act",
+        "The stock market crash of the Great Depression",
+        "The day Canada adopted its national flag",
+        "The opening of the St. Lawrence Seaway"
+      ],
+      "correctAnswer": "A crisis in Quebec triggered by FLQ kidnappings that led the federal government to invoke the War Measures Act",
+      "explanation": "The terrorist Front de libération du Québec (FLQ) kidnapped British diplomat James Cross and Quebec cabinet minister Pierre Laporte, who was murdered.",
+      "reference": "Discover Canada, p. 25, 'Canada and Quebec'",
+      "category": "history",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hi-60",
+      "question": "In what year were Indigenous (First Nations) people living on reserves granted the right to vote in federal elections without giving up their treaty status?",
+      "options": [
+        "1960",
+        "1940",
+        "1918",
+        "1982"
+      ],
+      "correctAnswer": "1960",
+      "explanation": "Under Prime Minister John Diefenbaker, federal voting rights were extended to all Status Indians in 1960; Japanese Canadians had gained the vote in 1948.",
+      "reference": "Discover Canada, p. 25, 'A Changing Society'",
+      "category": "history",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hi-61",
+      "question": "Which historic charter was passed by Parliament in 1960 under Prime Minister John Diefenbaker before the 1982 Charter?",
+      "options": [
+        "The Canadian Bill of Rights",
+        "The Magna Carta",
+        "The BNA Act",
+        "The Official Languages Act"
+      ],
+      "correctAnswer": "The Canadian Bill of Rights",
+      "explanation": "The Canadian Bill of Rights was Canada's first federal law protecting human rights and fundamental freedoms; it was later complemented by the constitutionally entrenched 1982 Charter.",
+      "reference": "Discover Canada, p. 25, 'A Changing Society'",
+      "category": "history",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hi-62",
+      "question": "Who founded Halifax in 1749?",
+      "options": [
+        "British Governor Edward Cornwallis",
+        "Samuel de Champlain",
+        "Jacques Cartier",
+        "John Cabot"
+      ],
+      "correctAnswer": "British Governor Edward Cornwallis",
+      "explanation": "Founded as a strategic British naval base and settlement in Nova Scotia in 1749, Halifax remains home to Canada's East Coast naval fleet.",
+      "reference": "Discover Canada, p. 15, 'Struggle for a Continent'",
+      "category": "history",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hi-63",
+      "question": "Which Black businesswoman from Nova Scotia challenged racial segregation in a New Glasgow movie theatre in 1946 and now appears on Canada's $10 bill?",
+      "options": [
+        "Viola Desmond",
+        "Mary Ann Shadd Cary",
+        "Rosemary Brown",
+        "Carrie Best"
+      ],
+      "correctAnswer": "Viola Desmond",
+      "explanation": "Viola Desmond refused to leave a 'whites-only' section in 1946. Her portrait debuted on Canada's vertical $10 polymer note in 2018.",
+      "reference": "Discover Canada, p. 25, 'A Changing Society'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-64",
+      "question": "In what year was the territory of Nunavut formally created?",
+      "options": [
+        "1999",
+        "1982",
+        "1949",
+        "1870"
+      ],
+      "correctAnswer": "1999",
+      "explanation": "On April 1, 1999, Nunavut was carved out of the eastern Northwest Territories, representing the largest Indigenous land claim agreement in Canadian history.",
+      "reference": "Discover Canada, p. 50, 'Nunavut'",
+      "category": "history",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hi-65",
+      "question": "True or False: Canada gained full independence to amend its own Constitution in 1867 without any role for the British Parliament.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Although Confederation happened in 1867, Canada did not gain full power to amend its own Constitution until the Constitution Act, 1982 (Canada Act 1982).",
+      "reference": "Discover Canada, p. 25, 'Canada and Quebec'",
       "category": "history",
       "difficulty": "medium"
     }

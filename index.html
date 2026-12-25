@@ -2,238 +2,601 @@
 <html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VG7KSPBY9E"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-VG7KSPBY9E');
     </script>
-    <title>Canadian Citizenship Test Study Guide</title>
+    <title>Canadian Citizenship Test Prep — 2026 Study Guide &amp; Practice Exam</title>
+    <meta name="description" content="Free, mobile-friendly Canadian Citizenship Test study guide with 350 updated 2026 practice questions, flashcards, quizzes, timed IRCC mock exams, and a Discover Canada quick reference.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C8102E'/%3E%3Cpath fill='%23FFFFFF' d='M32 10l3.5 9.2 7.5-3.4-3 9.4 9.2-1.8-4.2 6.8 6.5 3.6-8.3 2.7 1.3 5.2-10.4-1.2.6 11.5h-5.4l.6-11.5-10.4 1.2 1.3-5.2-8.3-2.7 6.5-3.6-4.2-6.8 9.2 1.8-3-9.4 7.5 3.4z'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- Add this script for local testing to help with CORS issues -->
-    <script>
-        // Check if we're running locally
-        if (window.location.protocol === 'file:') {
-            console.log('Running locally - adding CORS warning');
-            window.addEventListener('DOMContentLoaded', function() {
-                const warning = document.createElement('div');
-                warning.style.backgroundColor = '#fff3cd';
-                warning.style.color = '#856404';
-                warning.style.padding = '15px';
-                warning.style.margin = '15px 0';
-                warning.style.borderRadius = '5px';
-                warning.style.textAlign = 'center';
-                warning.innerHTML = `
-                    <p><strong>Local Testing Notice:</strong> For full functionality, use a local server or GitHub Pages.</p>
-                    <p>Browser security prevents loading local JSON files directly. <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS" target="_blank">Learn more about CORS</a></p>
-                    <p>Fallback questions will be used instead of loading from JSON files.</p>
-                `;
-                document.querySelector('main .container').prepend(warning);
-            });
-        }
-    </script>
-    <!-- Add iOS specific meta tags for better mobile experience -->
+    <meta name="theme-color" content="#C8102E">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="logo">
-                <img src="images/canada-flag.png" alt="Canadian Flag" class="flag-icon">
-                <h1>Canadian Citizenship Test Study Guide</h1>
-            </div>
-            <!-- New hamburger menu toggle -->
-            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" role="button">
-                <i class="fas fa-bars"></i>
-            </button>
-            <nav id="main-nav" role="navigation">
-                <ul>
-                    <li><a href="#" class="active" data-page="home" role="button">Home</a></li>
-                    <li><a href="#" data-page="study" role="button">Study</a></li>
-                    <li><a href="#" data-page="test" role="button">Practice Test</a></li>
-                    <li><a href="#" data-page="resources" role="button">Resources</a></li>
-                    <li class="theme-toggle">
-                        <span class="theme-toggle-icon">☀️</span>
-                        <label class="theme-toggle-switch">
-                            <input type="checkbox" id="theme-toggle-input" role="switch" aria-label="Toggle dark mode">
-                            <span class="theme-toggle-slider"></span>
-                        </label>
-                        <span class="theme-toggle-icon">🌙</span>
-                    </li>
-                </ul>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand" data-nav="home">
+                <img src="images/canada-flag.png" alt="Canadian Flag" class="brand-flag">
+                <div class="brand-text">
+                    <span class="brand-title">Citizenship Prep</span>
+                    <span class="brand-sub">Canada · 2026 Edition</span>
+                </div>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="#home" class="nav-link active" data-nav="home" aria-current="page">Dashboard</a>
+                <a href="#study" class="nav-link" data-nav="study">Study</a>
+                <a href="#test" class="nav-link" data-nav="test">Practice Test</a>
+                <a href="#guide" class="nav-link" data-nav="guide">Study Guide</a>
+                <a href="#resources" class="nav-link" data-nav="resources">Resources</a>
             </nav>
+
+            <div class="header-actions">
+                <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
         </div>
     </header>
 
-    <!-- Overlay for mobile menu -->
-    <div class="menu-overlay" id="menu-overlay" role="presentation" aria-hidden="true"></div>
-
-    <main>
+    <main class="site-main">
         <div class="container">
-            <section id="home" class="page active">
-                <div class="welcome">
-                    <h2>Prepare for Your Canadian Citizenship Test</h2>
-                    <p>Welcome to the study guide for "Discover Canada: The Rights and Responsibilities of Citizenship"</p>
-                    
-                    <div class="stats">
-                        <div class="stat-box">
-                            <i class="fas fa-book"></i>
-                            <span id="total-questions">0</span>
-                            <p>Questions</p>
+            <div id="global-banner" class="alert-banner hidden" role="status"></div>
+
+            <!-- ==================== DASHBOARD / HOME ==================== -->
+            <section id="page-home" class="page active" aria-label="Dashboard">
+                <div class="hero-card">
+                    <div class="hero-content">
+                        <span class="eyebrow"><i class="fa-solid fa-circle-check"></i> Updated for December 2026 · Discover Canada</span>
+                        <h1>Pass your Canadian Citizenship Test with confidence.</h1>
+                        <p class="hero-lead">
+                            Study <strong id="hero-total-questions">350</strong> verified questions across all 8 official chapters, drill weak spots, and practice with realistic 20-question / 45-minute IRCC simulations.
+                        </p>
+                        <div class="hero-cta-row">
+                            <button type="button" class="btn btn-primary btn-lg" data-nav="test">
+                                <i class="fa-solid fa-stopwatch"></i> Start Official Mock Exam
+                            </button>
+                            <button type="button" class="btn btn-secondary btn-lg" data-nav="study" data-category="all" data-filter="all">
+                                <i class="fa-solid fa-layer-group"></i> Study Flashcards &amp; Quiz
+                            </button>
                         </div>
-                        <div class="stat-box">
-                            <i class="fas fa-layer-group"></i>
-                            <span id="total-categories">0</span>
-                            <p>Categories</p>
-                        </div>
-                        <div class="stat-box">
-                            <i class="fas fa-star"></i>
-                            <span id="user-score">0%</span>
-                            <p>Your Score</p>
+                        <div class="exam-facts-strip">
+                            <span><i class="fa-solid fa-list-check"></i> 20 Questions</span>
+                            <span><i class="fa-solid fa-award"></i> 15/20 (75%) to Pass</span>
+                            <span><i class="fa-solid fa-clock"></i> 45-Minute Timer</span>
+                            <span><i class="fa-solid fa-user-check"></i> Ages 18–54</span>
                         </div>
                     </div>
 
-                    <div class="buttons">
-                        <button class="btn primary" data-page="study">Start Studying</button>
-                        <button class="btn secondary" data-page="test">Take Practice Test</button>
-                    </div>
-                </div>
-            </section>
-
-            <section id="study" class="page">
-                <h2>Study Mode</h2>
-                <div class="category-selector">
-                    <label for="category">Select Category:</label>
-                    <select id="category">
-                        <option value="all">All Categories</option>
-                    </select>
-                </div>
-                
-                <div class="flashcard-container">
-                    <div class="flashcard">
-                        <div class="flashcard-inner">
-                            <div class="flashcard-front">
-                                <p id="question-text">Loading questions...</p>
-                            </div>
-                            <div class="flashcard-back">
-                                <p id="answer-text"></p>
-                                <p id="explanation-text"></p>
-                                <p id="reference-text" class="reference"></p>
+                    <div class="hero-gauge-panel" aria-label="Study readiness">
+                        <div class="ring-wrap">
+                            <svg class="progress-ring" viewBox="0 0 124 124" aria-hidden="true">
+                                <circle class="ring-bg" cx="62" cy="62" r="52"></circle>
+                                <circle class="ring-fill" id="readiness-ring-progress" cx="62" cy="62" r="52"></circle>
+                            </svg>
+                            <div class="ring-center">
+                                <span id="readiness-percent" class="ring-value">0%</span>
+                                <span class="ring-label">Ready</span>
                             </div>
                         </div>
-                    </div>
-                    
-                    <div class="flashcard-controls">
-                        <button id="prev-btn" class="btn secondary"><i class="fas fa-arrow-left"></i> Previous</button>
-                        <button id="flip-btn" class="btn primary">Show Answer</button>
-                        <button id="next-btn" class="btn secondary">Next <i class="fas fa-arrow-right"></i></button>
+                        <p class="ring-caption">Overall mastery based on cards marked <em>Mastered</em>.</p>
                     </div>
                 </div>
 
-                <div class="progress">
-                    <div class="progress-bar">
-                        <div class="progress-fill" style="width: 0%"></div>
+                <div class="stats-row">
+                    <div class="stat-tile">
+                        <span class="stat-icon icon-red"><i class="fa-solid fa-circle-check"></i></span>
+                        <div>
+                            <div class="stat-val" id="stat-mastered">0/350</div>
+                            <div class="stat-lbl">Cards Mastered</div>
+                        </div>
                     </div>
-                    <p><span id="current-question">0</span>/<span id="total-in-category">0</span></p>
+                    <div class="stat-tile">
+                        <span class="stat-icon icon-navy"><i class="fa-solid fa-bullseye"></i></span>
+                        <div>
+                            <div class="stat-val" id="stat-accuracy">—</div>
+                            <div class="stat-lbl">Quiz Accuracy</div>
+                        </div>
+                    </div>
+                    <div class="stat-tile">
+                        <span class="stat-icon icon-green"><i class="fa-solid fa-trophy"></i></span>
+                        <div>
+                            <div class="stat-val" id="stat-passed">0</div>
+                            <div class="stat-lbl">Tests Passed</div>
+                        </div>
+                    </div>
+                    <div class="stat-tile">
+                        <span class="stat-icon icon-amber"><i class="fa-solid fa-fire"></i></span>
+                        <div>
+                            <div class="stat-val" id="stat-streak">0d</div>
+                            <div class="stat-lbl">Study Streak</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-split">
+                    <div class="spotlight-card">
+                        <div class="spotlight-body">
+                            <span class="pill-tag">Recommended Next Step</span>
+                            <h2 id="recommended-title">Focus on Rights &amp; Responsibilities</h2>
+                            <p id="recommended-desc">Start building momentum across the 8 chapters of Discover Canada.</p>
+                        </div>
+                        <button type="button" class="btn btn-primary" id="recommended-btn">
+                            Start Studying <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="province-card">
+                        <div class="province-card-head">
+                            <div>
+                                <span class="pill-tag pill-navy">My Province / Territory</span>
+                                <h3>Local Facts</h3>
+                            </div>
+                            <select class="compact-select" data-province-select aria-label="Select your province or territory"></select>
+                        </div>
+                        <div id="my-province-summary"></div>
+                    </div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Mastery by Chapter</h2>
+                        <p>Click any chapter to jump straight into filtered flashcards and quick quizzes.</p>
+                    </div>
+                    <button type="button" class="text-link" data-nav="guide" data-guide-tab="leaders">
+                        View 2026 Leaders <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div id="category-mastery-grid" class="category-grid"></div>
+            </section>
+
+            <!-- ==================== STUDY MODE ==================== -->
+            <section id="page-study" class="page" aria-label="Study Mode">
+                <div class="section-heading compact">
+                    <div>
+                        <h1>Study Mode</h1>
+                        <p>Switch between 3D flashcards and instant-feedback quick quizzes.</p>
+                    </div>
+                    <div class="mode-switch" role="tablist" aria-label="Study format">
+                        <button type="button" class="mode-btn active" data-study-mode="flashcard" role="tab">
+                            <i class="fa-solid fa-clone"></i> Flashcards
+                        </button>
+                        <button type="button" class="mode-btn" data-study-mode="quiz" role="tab">
+                            <i class="fa-solid fa-list-check"></i> Quick Quiz
+                        </button>
+                    </div>
+                </div>
+
+                <div class="filter-panel">
+                    <div class="filter-row">
+                        <div class="filter-field">
+                            <label for="study-category">Chapter</label>
+                            <select id="study-category"></select>
+                        </div>
+                        <div class="filter-field search-field">
+                            <label for="study-search">Search</label>
+                            <div class="search-input-wrap">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <input type="search" id="study-search" placeholder="Search topics, dates, names…">
+                            </div>
+                        </div>
+                        <div class="filter-field shrink">
+                            <label>&nbsp;</label>
+                            <button type="button" class="btn btn-outline" id="study-shuffle-btn">
+                                <i class="fa-solid fa-shuffle"></i> Shuffle
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pill-controls">
+                        <div class="pill-group" aria-label="Difficulty filter">
+                            <span class="pill-group-label">Difficulty:</span>
+                            <button type="button" class="filter-pill active" data-diff-pill="all">All</button>
+                            <button type="button" class="filter-pill" data-diff-pill="easy">Easy</button>
+                            <button type="button" class="filter-pill" data-diff-pill="medium">Medium</button>
+                            <button type="button" class="filter-pill" data-diff-pill="hard">Hard</button>
+                        </div>
+                        <div class="pill-group" aria-label="Progress filter">
+                            <span class="pill-group-label">Show:</span>
+                            <button type="button" class="filter-pill active" data-filter-pill="all">All</button>
+                            <button type="button" class="filter-pill" data-filter-pill="unseen">Unseen</button>
+                            <button type="button" class="filter-pill" data-filter-pill="learning">Learning</button>
+                            <button type="button" class="filter-pill" data-filter-pill="missed">Missed</button>
+                            <button type="button" class="filter-pill" data-filter-pill="bookmarked">Bookmarked</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="study-progress-bar-wrap">
+                    <div class="study-progress-meta">
+                        <span id="study-counter">0 / 0</span>
+                        <span id="study-card-status" class="status-chip chip-new">New</span>
+                    </div>
+                    <div class="mini-progress tall">
+                        <div class="mini-progress-fill" id="study-progress-fill" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div id="study-empty-state" class="empty-card hidden">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <h3>No questions match these filters</h3>
+                    <p>Try clearing your search term or selecting "All" for difficulty and progress.</p>
+                </div>
+
+                <div id="study-stage">
+                    <div class="card-meta-bar">
+                        <div class="meta-left">
+                            <span id="study-meta-category" class="meta-cat"></span>
+                            <span id="study-meta-difficulty" class="diff-chip diff-easy">Easy</span>
+                        </div>
+                        <div class="meta-actions">
+                            <button type="button" class="icon-btn" id="btn-study-speak" aria-label="Read question aloud" title="Read aloud">
+                                <i class="fa-solid fa-volume-high"></i>
+                            </button>
+                            <button type="button" class="icon-btn" id="btn-study-bookmark" aria-label="Bookmark question" title="Bookmark (B)">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Flashcard View -->
+                    <div id="flashcard-view">
+                        <div class="flashcard-scene">
+                            <div class="flashcard" id="flashcard-el" tabindex="0" role="button" aria-label="Flip flashcard">
+                                <div class="flashcard-inner">
+                                    <div class="flashcard-face flashcard-front">
+                                        <span class="face-label">Question · Click or press Space to flip</span>
+                                        <p id="fc-question" class="fc-main-text">Loading questions…</p>
+                                    </div>
+                                    <div class="flashcard-face flashcard-back">
+                                        <span class="face-label">Answer</span>
+                                        <p id="fc-answer" class="fc-answer-text"></p>
+                                        <p id="fc-explanation" class="fc-explanation"></p>
+                                        <p id="fc-reference" class="fc-ref"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rating-row">
+                            <button type="button" class="btn btn-learning" id="btn-mark-learning">
+                                <i class="fa-solid fa-rotate"></i> Still Learning
+                            </button>
+                            <button type="button" class="btn btn-primary" id="btn-flip-card">
+                                <i class="fa-solid fa-eye"></i> Show Answer
+                            </button>
+                            <button type="button" class="btn btn-mastered" id="btn-mark-mastered">
+                                <i class="fa-solid fa-check"></i> Got It (Mastered)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Quiz View -->
+                    <div id="quiz-view" class="hidden">
+                        <div class="quiz-card">
+                            <p id="qz-question" class="quiz-question-text"></p>
+                            <div id="qz-options" class="quiz-options-list"></div>
+                            <div id="qz-feedback" class="quiz-feedback hidden"></div>
+                        </div>
+                    </div>
+
+                    <div class="study-nav-row">
+                        <button type="button" class="btn btn-outline" id="btn-study-prev">
+                            <i class="fa-solid fa-arrow-left"></i> Previous
+                        </button>
+                        <span class="kbd-hints">Shortcuts: <kbd>Space</kbd> Flip · <kbd>←</kbd><kbd>→</kbd> Move · <kbd>1–4</kbd> Quiz · <kbd>B</kbd> Save</span>
+                        <button type="button" class="btn btn-secondary" id="btn-study-next">
+                            Next <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
                 </div>
             </section>
 
-            <section id="test" class="page">
-                <h2>Practice Test</h2>
-                <div class="test-options">
-                    <div class="test-option">
-                        <label for="question-count">Number of Questions:</label>
-                        <select id="question-count">
-                            <option value="20">20 Questions</option>
-                            <option value="30">30 Questions</option>
-                            <option value="50">50 Questions</option>
-                        </select>
+            <!-- ==================== PRACTICE TEST ==================== -->
+            <section id="page-test" class="page" aria-label="Practice Test">
+                <!-- Test Hub -->
+                <div id="test-hub">
+                    <div class="section-heading compact">
+                        <div>
+                            <h1>Practice Test Simulator</h1>
+                            <p>Timed mock exams mirroring the official IRCC online citizenship test format.</p>
+                        </div>
                     </div>
-                    <div class="test-option">
-                        <label for="test-category">Category:</label>
-                        <select id="test-category">
-                            <option value="all">All Categories</option>
-                            <!-- Other categories will be added dynamically -->
-                        </select>
+
+                    <div class="preset-grid">
+                        <div class="preset-card featured">
+                            <div class="preset-top">
+                                <span class="cat-icon icon-red"><i class="fa-solid fa-award"></i></span>
+                                <span class="pill-tag">Recommended</span>
+                            </div>
+                            <h3>Official IRCC Simulation</h3>
+                            <p>20 balanced questions weighted across all 8 chapters · 45-minute countdown · 15/20 (75%) pass mark.</p>
+                            <button type="button" class="btn btn-primary" id="btn-start-official">
+                                Start 20-Question Exam <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="preset-card">
+                            <div class="preset-top">
+                                <span class="cat-icon icon-navy"><i class="fa-solid fa-bolt"></i></span>
+                                <span class="pill-tag pill-navy">Fast Practice</span>
+                            </div>
+                            <h3>Quick Sprint (10Q)</h3>
+                            <p>10 random questions with a 15-minute timer — perfect for a quick coffee break review.</p>
+                            <button type="button" class="btn btn-secondary" id="btn-start-sprint">
+                                Start 10-Question Sprint
+                            </button>
+                        </div>
+
+                        <div class="preset-card">
+                            <div class="preset-top">
+                                <span class="cat-icon icon-amber"><i class="fa-solid fa-rotate-right"></i></span>
+                                <span class="pill-tag" id="missed-drill-count">No missed questions yet</span>
+                            </div>
+                            <h3>Missed Questions Drill</h3>
+                            <p>Re-test only the questions you previously missed in quizzes or practice exams.</p>
+                            <button type="button" class="btn btn-outline" id="btn-start-missed" disabled>
+                                Drill Missed Questions
+                            </button>
+                        </div>
                     </div>
-                    <div class="test-option">
-                        <label for="test-time">Time Limit:</label>
-                        <select id="test-time">
-                            <option value="30">30 Minutes</option>
-                            <option value="45">45 Minutes</option>
-                            <option value="60">60 Minutes</option>
-                        </select>
+
+                    <div class="custom-test-card">
+                        <h3><i class="fa-solid fa-sliders"></i> Custom Practice Test</h3>
+                        <div class="custom-form-grid">
+                            <div class="filter-field">
+                                <label for="custom-count">Questions</label>
+                                <select id="custom-count">
+                                    <option value="10">10 Questions</option>
+                                    <option value="20" selected>20 Questions</option>
+                                    <option value="30">30 Questions</option>
+                                    <option value="50">50 Questions</option>
+                                </select>
+                            </div>
+                            <div class="filter-field">
+                                <label for="custom-category">Chapter</label>
+                                <select id="custom-category"></select>
+                            </div>
+                            <div class="filter-field">
+                                <label for="custom-difficulty">Difficulty</label>
+                                <select id="custom-difficulty">
+                                    <option value="all">All Difficulties</option>
+                                    <option value="easy">Easy</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="hard">Hard</option>
+                                </select>
+                            </div>
+                            <div class="filter-field">
+                                <label for="custom-time">Time Limit</label>
+                                <select id="custom-time">
+                                    <option value="15">15 Minutes</option>
+                                    <option value="30">30 Minutes</option>
+                                    <option value="45" selected>45 Minutes (Official)</option>
+                                    <option value="60">60 Minutes</option>
+                                    <option value="0">Untimed</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" class="btn btn-secondary" id="btn-start-custom">
+                            <i class="fa-solid fa-play"></i> Launch Custom Test
+                        </button>
+                    </div>
+
+                    <div class="history-card">
+                        <h3><i class="fa-solid fa-clock-rotate-left"></i> Recent Test History</h3>
+                        <div id="recent-history-list"></div>
                     </div>
                 </div>
 
-                <div class="test-start">
-                    <p>The real citizenship test has 20 questions and you need to answer at least 15 correctly to pass.</p>
-                    <button id="start-test" class="btn primary">Start Practice Test</button>
+                <!-- Active Exam -->
+                <div id="test-active" class="hidden">
+                    <div class="exam-topbar">
+                        <div class="exam-topbar-left">
+                            <span id="test-mode-badge" class="pill-tag pill-navy">Official IRCC Simulation</span>
+                            <span id="test-progress-text" class="exam-progress-lbl">Question 1 of 20</span>
+                        </div>
+                        <div class="exam-topbar-right">
+                            <span id="test-answered-count" class="muted-sm">0/20 answered</span>
+                            <div id="test-timer-pill" class="timer-pill">
+                                <i class="fa-regular fa-clock"></i>
+                                <span id="test-timer-text">45:00</span>
+                            </div>
+                            <button type="button" class="btn btn-ghost btn-sm" id="btn-test-quit">Exit</button>
+                        </div>
+                    </div>
+
+                    <div class="mini-progress tall">
+                        <div class="mini-progress-fill" id="test-progress-fill" style="width:5%"></div>
+                    </div>
+
+                    <div class="quiz-card exam-card">
+                        <div class="card-meta-bar">
+                            <span id="test-q-category" class="meta-cat"></span>
+                            <button type="button" class="flag-btn" id="btn-test-flag">
+                                <i class="fa-regular fa-flag"></i> Flag
+                            </button>
+                        </div>
+                        <p id="test-q-text" class="quiz-question-text"></p>
+                        <div id="test-options" class="quiz-options-list"></div>
+                    </div>
+
+                    <div class="exam-controls">
+                        <button type="button" class="btn btn-outline" id="btn-test-prev">
+                            <i class="fa-solid fa-arrow-left"></i> Previous
+                        </button>
+                        <button type="button" class="btn btn-primary" id="btn-test-submit">
+                            <i class="fa-solid fa-paper-plane"></i> Submit Test
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="btn-test-next">
+                            Next <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="navigator-card">
+                        <div class="nav-legend">
+                            <span><strong>Question Navigator</strong></span>
+                            <div class="legend-items">
+                                <span><i class="dot dot-answered"></i> Answered</span>
+                                <span><i class="dot dot-flagged"></i> Flagged</span>
+                                <span><i class="dot dot-empty"></i> Unanswered</span>
+                            </div>
+                        </div>
+                        <div id="test-navigator" class="navigator-grid"></div>
+                    </div>
                 </div>
 
-                <div id="test-area" class="hidden">
-                    <div class="test-header">
-                        <div class="test-timer">Time Remaining: <span id="timer">30:00</span></div>
-                        <div class="test-progress">Question <span id="current-test-question">1</span>/<span id="total-test-questions">20</span></div>
-                    </div>
-                    
-                    <div class="test-question">
-                        <p id="test-question-text"></p>
-                        <div id="test-options" class="test-options-list"></div>
+                <!-- Results View -->
+                <div id="test-results" class="hidden">
+                    <div id="results-hero" class="results-hero res-pass">
+                        <div class="ring-wrap">
+                            <svg class="progress-ring" viewBox="0 0 124 124" aria-hidden="true">
+                                <circle class="ring-bg" cx="62" cy="62" r="52"></circle>
+                                <circle class="ring-fill" id="results-ring-progress" cx="62" cy="62" r="52"></circle>
+                            </svg>
+                            <div class="ring-center">
+                                <span id="results-ring-pct" class="ring-value">0%</span>
+                            </div>
+                        </div>
+                        <div class="results-hero-text">
+                            <span id="results-status-badge" class="pill-tag">PASSED</span>
+                            <h2 id="results-headline">Great job!</h2>
+                            <p id="results-subtext"></p>
+                            <div class="results-actions">
+                                <button type="button" class="btn btn-primary" id="btn-results-retake">Take Another Mock Exam</button>
+                                <button type="button" class="btn btn-warning hidden" id="btn-results-drill-missed">Drill Missed</button>
+                                <button type="button" class="btn btn-outline" id="btn-results-hub">Back to Test Hub</button>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="test-controls">
-                        <button id="prev-test-btn" class="btn secondary">Previous</button>
-                        <button id="next-test-btn" class="btn secondary">Next</button>
-                        <button id="submit-test" class="btn primary">Submit Test</button>
+                    <div class="prose-card" style="margin-bottom:1.5rem;">
+                        <h3>Performance by Chapter</h3>
+                        <div id="results-breakdown" class="breakdown-list"></div>
                     </div>
+
+                    <div class="section-heading compact">
+                        <h3>Answer Review</h3>
+                        <div class="pill-group">
+                            <button type="button" class="filter-pill active" data-review-filter="all">All</button>
+                            <button type="button" class="filter-pill" data-review-filter="incorrect">Incorrect Only</button>
+                            <button type="button" class="filter-pill" data-review-filter="flagged">Flagged Only</button>
+                        </div>
+                    </div>
+                    <div id="results-review-list" class="review-list"></div>
                 </div>
             </section>
 
-            <section id="resources" class="page">
-                <h2>Additional Resources</h2>
-                <div class="resources-list">
-                    <div class="resource-card">
-                        <h3>Official Study Guide</h3>
-                        <p>Download the official "Discover Canada" guide from the Government of Canada website.</p>
-                        <a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html" class="btn secondary" target="_blank">Download PDF</a>
+            <!-- ==================== STUDY GUIDE (2026) ==================== -->
+            <section id="page-guide" class="page" aria-label="2026 Study Guide">
+                <div class="section-heading compact">
+                    <div>
+                        <h1>2026 Quick Reference Study Guide</h1>
+                        <p>Essential <em>Discover Canada</em> facts plus verified December 2026 federal &amp; provincial leaders.</p>
                     </div>
-                    <div class="resource-card">
-                        <h3>Government of Canada</h3>
-                        <p>Visit the official citizenship test information page for the most up-to-date information.</p>
-                        <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/citizenship-test.html" class="btn secondary" target="_blank">Visit Website</a>
+                    <button type="button" class="btn btn-outline btn-sm no-print" onclick="window.print()">
+                        <i class="fa-solid fa-print"></i> Print
+                    </button>
+                </div>
+
+                <div class="tab-bar" role="tablist" aria-label="Study Guide sections">
+                    <button type="button" class="tab-btn active" data-guide-tab-btn="leaders">2026 Leaders</button>
+                    <button type="button" class="tab-btn" data-guide-tab-btn="provinces">Provinces &amp; Capitals</button>
+                    <button type="button" class="tab-btn" data-guide-tab-btn="oath">Oath &amp; Anthems</button>
+                    <button type="button" class="tab-btn" data-guide-tab-btn="government">Powers &amp; Bills</button>
+                    <button type="button" class="tab-btn" data-guide-tab-btn="timeline">Key Dates</button>
+                    <button type="button" class="tab-btn" data-guide-tab-btn="rules">Test Day Rules</button>
+                </div>
+
+                <div id="guide-tab-content" class="guide-panel"></div>
+            </section>
+
+            <!-- ==================== RESOURCES & SETTINGS ==================== -->
+            <section id="page-resources" class="page" aria-label="Resources and Settings">
+                <div class="section-heading compact">
+                    <div>
+                        <h1>Official Resources &amp; Settings</h1>
+                        <p>Always cross-check test requirements and study material directly on Canada.ca.</p>
+                    </div>
+                </div>
+
+                <div id="resources-grid" class="resources-grid"></div>
+
+                <div class="prose-card settings-card">
+                    <h3><i class="fa-solid fa-database"></i> Backup &amp; Manage Your Progress</h3>
+                    <p class="muted">All mastery progress, bookmarks, and test history are saved privately in your browser (no account required). Export a backup to transfer progress to another device.</p>
+                    <div class="settings-actions">
+                        <button type="button" class="btn btn-secondary" id="btn-export-progress">
+                            <i class="fa-solid fa-download"></i> Export Progress Backup
+                        </button>
+                        <label class="btn btn-outline file-btn">
+                            <i class="fa-solid fa-upload"></i> Import Backup JSON
+                            <input type="file" id="import-progress-file" accept=".json,application/json" hidden>
+                        </label>
+                        <button type="button" class="btn btn-danger-outline" id="btn-reset-progress">
+                            <i class="fa-solid fa-trash-can"></i> Reset Progress
+                        </button>
                     </div>
                 </div>
             </section>
         </div>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <p>© <span id="current-year"></span> Canadian Citizenship Test Study Guide | This is an unofficial study tool</p>
-            <p>Created for educational purposes only. Not affiliated with the Government of Canada.</p>
+            <p>© <span id="current-year"></span> Canadian Citizenship Test Prep (2026 Edition) · Unofficial educational study tool</p>
+            <p>Based on IRCC's <em>Discover Canada</em> with verified December 2026 leadership updates. Not affiliated with the Government of Canada.</p>
         </div>
     </footer>
 
-    <!-- Results modal -->
-    <div id="results-modal" class="modal">
-        <div class="modal-content">
-            <span class="close">&times;</span>
-            <h2>Test Results</h2>
-            <div id="results-summary"></div>
-            <div id="results-details"></div>
-            <!-- Modal footer will be added dynamically -->
+    <!-- Mobile Sticky Bottom Tab Bar -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+        <a href="#home" class="bottom-tab active" data-nav="home" aria-current="page">
+            <i class="fa-solid fa-house"></i><span>Home</span>
+        </a>
+        <a href="#study" class="bottom-tab" data-nav="study">
+            <i class="fa-solid fa-layer-group"></i><span>Study</span>
+        </a>
+        <a href="#test" class="bottom-tab" data-nav="test">
+            <i class="fa-solid fa-stopwatch"></i><span>Test</span>
+        </a>
+        <a href="#guide" class="bottom-tab" data-nav="guide">
+            <i class="fa-solid fa-book-open"></i><span>Guide</span>
+        </a>
+        <a href="#resources" class="bottom-tab" data-nav="resources">
+            <i class="fa-solid fa-ellipsis"></i><span>More</span>
+        </a>
+    </nav>
+
+    <!-- Custom Accessible Confirmation Modal -->
+    <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+        <div class="modal-dialog">
+            <h3 id="confirm-modal-title">Confirm Action</h3>
+            <p id="confirm-modal-message"></p>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-outline" id="confirm-modal-cancel">Cancel</button>
+                <button type="button" class="btn btn-primary" id="confirm-modal-ok">Confirm</button>
+            </div>
         </div>
     </div>
 
-    <script src="js/referenceMap.js"></script>
-    <script src="js/questionLoader.js"></script>
-    <script src="js/app.js"></script>
+    <!-- Toast Notifications -->
+    <div id="toast-stack" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/referenceMap.js" defer></script>
+    <script src="js/studyGuideData.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/questionLoader.js" defer></script>
+    <script src="js/app.js" defer></script>
 </body>
 </html>

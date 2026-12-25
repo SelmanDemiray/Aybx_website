@@ -1,9 +1,12 @@
 {
   "files": [
-    "history.json",
-    "geography.json",
-    "government.json",
     "rights-responsibilities.json",
-    "symbols.json"
+    "who-we-are.json",
+    "history.json",
+    "government.json",
+    "justice-system.json",
+    "symbols.json",
+    "economy.json",
+    "regions.json"
   ]
 }

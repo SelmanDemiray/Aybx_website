@@ -1,604 +1,829 @@
 {
+  "category": "government",
+  "title": "Government & Elections",
   "questions": [
     {
-      "id": "g1",
-      "question": "What is Canada's system of government?",
+      "id": "gv-01",
+      "question": "What are the three key features that describe Canada's system of government?",
       "options": [
-        "Republic",
-        "Constitutional monarchy",
-        "Direct democracy",
-        "Communist state"
+        "A federal state, a parliamentary democracy, and a constitutional monarchy",
+        "A republic, a direct democracy, and a unitary state",
+        "An absolute monarchy, a federation, and a dictatorship",
+        "A confederation of independent republics"
       ],
-      "correctAnswer": "Constitutional monarchy",
-      "explanation": "Canada is a constitutional monarchy, a parliamentary democracy, and a federal state. The Queen or King of Canada is the head of state.",
-      "reference": "Discover Canada, p. 30",
+      "correctAnswer": "A federal state, a parliamentary democracy, and a constitutional monarchy",
+      "explanation": "Canada combines federal power-sharing, elected parliamentary democracy, and a constitutional monarchy headed by the Sovereign.",
+      "reference": "Discover Canada, p. 28, 'How Canadians Govern Themselves'",
       "category": "government",
       "difficulty": "easy"
     },
     {
-      "id": "g2",
-      "question": "Who is Canada's head of state?",
+      "id": "gv-02",
+      "question": "Who is Canada's Head of State (Sovereign) in 2026?",
       "options": [
-        "The Prime Minister",
-        "The Governor General",
-        "The King",
-        "The Chief Justice"
+        "His Majesty King Charles III",
+        "Prime Minister Mark Carney",
+        "Governor General Louise Arbour",
+        "Chief Justice Richard Wagner"
       ],
-      "correctAnswer": "The King",
-      "explanation": "Canada's head of state is the King or Queen of Canada, currently King Charles III. The Governor General represents the King in Canada.",
-      "reference": "Discover Canada, p. 30",
+      "correctAnswer": "His Majesty King Charles III",
+      "explanation": "King Charles III is the King of Canada and Head of State. He reigns but does not rule, acting on the advice of elected ministers.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
       "category": "government",
       "difficulty": "easy"
     },
     {
-      "id": "g3",
-      "question": "What are the three levels of government in Canada?",
+      "id": "gv-03",
+      "question": "Who is the Prime Minister of Canada (Head of Government) as of late 2026?",
       "options": [
-        "Federal, provincial/territorial, municipal",
-        "Executive, legislative, judicial",
-        "Monarchy, parliament, judiciary",
-        "House of Commons, Senate, Supreme Court"
+        "Mark Carney",
+        "Justin Trudeau",
+        "Pierre Poilievre",
+        "Jagmeet Singh"
       ],
-      "correctAnswer": "Federal, provincial/territorial, municipal",
-      "explanation": "Canada has three levels of government: federal (national), provincial or territorial, and municipal (local).",
-      "reference": "Discover Canada, p. 31",
+      "correctAnswer": "Mark Carney",
+      "explanation": "Mark Carney (Liberal Party) became Canada's 24th Prime Minister in March 2025 and leads the government following the April 2025 federal election.",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
       "category": "government",
       "difficulty": "easy"
     },
     {
-      "id": "g4",
-      "question": "How are Members of Parliament (MPs) chosen?",
+      "id": "gv-04",
+      "question": "Who is the Governor General of Canada as of December 2026?",
       "options": [
-        "Appointed by the Prime Minister",
-        "Elected by Canadian citizens",
-        "Selected by the Governor General",
-        "Appointed by provincial governments"
+        "Louise Arbour",
+        "Mary Simon",
+        "Julie Payette",
+        "David Johnston"
       ],
-      "correctAnswer": "Elected by Canadian citizens",
-      "explanation": "Members of Parliament (MPs) are elected by Canadian citizens to represent them in the House of Commons.",
-      "reference": "Discover Canada, p. 32",
+      "correctAnswer": "Louise Arbour",
+      "explanation": "Sworn in on June 8, 2026 as Canada's 31st Governor General (succeeding Mary Simon), Louise Arbour is the first Governor General appointed directly by King Charles III.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
       "category": "government",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "g5",
-      "question": "What is the role of the Supreme Court of Canada?",
+      "id": "gv-05",
+      "question": "Which political party forms the Official Opposition in Canada's House of Commons as of late 2026, and who is its leader?",
       "options": [
-        "To write new laws",
-        "To enforce existing laws",
-        "To interpret laws and the Constitution",
-        "To advise the Prime Minister"
+        "Conservative Party of Canada, led by Pierre Poilievre",
+        "Liberal Party of Canada, led by Mark Carney",
+        "Bloc Québécois, led by Yves-François Blanchet",
+        "New Democratic Party"
       ],
-      "correctAnswer": "To interpret laws and the Constitution",
-      "explanation": "The Supreme Court of Canada is the highest court in the country and the final authority for interpreting laws and the Constitution.",
-      "reference": "Discover Canada, p. 34",
+      "correctAnswer": "Conservative Party of Canada, led by Pierre Poilievre",
+      "explanation": "The party with the second-most seats forms the Official Opposition (His Majesty's Loyal Opposition). Following the 2025 election, the Conservative Party holds this role under Pierre Poilievre.",
+      "reference": "Discover Canada, p. 31, 'After an Election'",
       "category": "government",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "g6",
-      "question": "How are Senators chosen?",
+      "id": "gv-06",
+      "question": "Who is the Speaker of the House of Commons in 2026?",
       "options": [
-        "They are elected by Canadians",
-        "They are appointed by the Prime Minister",
-        "They are appointed by the Governor General on the advice of the Prime Minister",
-        "They are selected by provincial legislatures"
+        "Francis Scarpaleggia",
+        "Greg Fergus",
+        "Anthony Rota",
+        "Richard Wagner"
       ],
-      "correctAnswer": "They are appointed by the Governor General on the advice of the Prime Minister",
-      "explanation": "Senators are appointed by the Governor General on the advice of the Prime Minister. They represent provinces and territories in the Senate.",
-      "reference": "Discover Canada, p. 32",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g7",
-      "question": "What is the maximum time allowed between federal elections in Canada?",
-      "options": [
-        "3 years",
-        "4 years",
-        "5 years",
-        "6 years"
-      ],
-      "correctAnswer": "5 years",
-      "explanation": "Under the Constitution, federal elections must be held at least once every 5 years, though they are typically held every 4 years.",
-      "reference": "Discover Canada, p. 31",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g8",
-      "question": "What is the role of the opposition in Parliament?",
-      "options": [
-        "To block all government legislation",
-        "To question the government and hold it accountable",
-        "To appoint judges to the Supreme Court",
-        "To manage provincial affairs"
-      ],
-      "correctAnswer": "To question the government and hold it accountable",
-      "explanation": "The Official Opposition and other opposition parties question government actions, propose amendments to bills, and offer alternatives to government proposals.",
-      "reference": "Discover Canada, p. 32",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g9",
-      "question": "How is the Prime Minister chosen?",
-      "options": [
-        "Direct election by Canadian citizens",
-        "Appointment by the Governor General",
-        "Usually the leader of the party with the most seats in the House of Commons",
-        "Selection by the Senate"
-      ],
-      "correctAnswer": "Usually the leader of the party with the most seats in the House of Commons",
-      "explanation": "The Prime Minister is usually the leader of the political party with the most seats in the House of Commons.",
-      "reference": "Discover Canada, p. 31",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g10",
-      "question": "What is the name of the process for changing the Canadian Constitution?",
-      "options": [
-        "Legislative override",
-        "Constitutional amendment",
-        "Royal Proclamation",
-        "Federal-Provincial Accord"
-      ],
-      "correctAnswer": "Constitutional amendment",
-      "explanation": "The process for changing the Constitution is called a constitutional amendment. Major changes require the agreement of the federal government and at least seven provinces representing at least 50% of Canada's population.",
-      "reference": "Discover Canada, p. 34",
+      "correctAnswer": "Francis Scarpaleggia",
+      "explanation": "Liberal MP Francis Scarpaleggia was elected Speaker of the House of Commons on May 26, 2025 to preside neutrally over debates.",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
       "category": "government",
       "difficulty": "hard"
     },
     {
-      "id": "g11",
-      "question": "What document officially established Canada as a country in 1867?",
+      "id": "gv-07",
+      "question": "How many seats (electoral districts/ridings) are in Canada's House of Commons as of the 2025 federal election?",
       "options": [
-        "The Charter of Rights and Freedoms",
-        "The British North America Act",
-        "The Constitution Act, 1982",
-        "The Declaration of Independence"
+        "343 seats (172 needed for a majority)",
+        "308 seats (155 needed for a majority)",
+        "338 seats (170 needed for a majority)",
+        "105 seats (53 needed for a majority)"
       ],
-      "correctAnswer": "The British North America Act",
-      "explanation": "The British North America Act (now known as the Constitution Act, 1867) established the Dominion of Canada on July 1, 1867.",
-      "reference": "Discover Canada, p. 19",
+      "correctAnswer": "343 seats (172 needed for a majority)",
+      "explanation": "Under redistribution following the 2021 census, the House expanded from 338 to 343 seats for the April 2025 election. (Older 2012 editions of Discover Canada printed 308 seats.)",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
       "category": "government",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "g12",
-      "question": "What is a 'riding'?",
-      "options": [
-        "A ceremonial parade",
-        "An electoral district",
-        "A government committee",
-        "A type of provincial tax"
-      ],
-      "correctAnswer": "An electoral district",
-      "explanation": "A riding (or electoral district) is a geographical area represented by a Member of Parliament (MP) in the House of Commons.",
-      "reference": "Discover Canada, p. 32",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g13",
-      "question": "What is the 'Speech from the Throne'?",
-      "options": [
-        "A formal address by the Prime Minister",
-        "A speech given by the King or Queen when visiting Canada",
-        "A statement that outlines the government's plans for the parliamentary session",
-        "The final speech given by a Prime Minister before leaving office"
-      ],
-      "correctAnswer": "A statement that outlines the government's plans for the parliamentary session",
-      "explanation": "The Speech from the Throne is read by the Governor General at the beginning of each new session of Parliament, outlining the government's agenda and priorities.",
-      "reference": "Discover Canada, p. 31",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g14",
+      "id": "gv-08",
       "question": "How many seats are in the Senate of Canada?",
       "options": [
-        "100",
         "105",
-        "308",
-        "338"
+        "343",
+        "100",
+        "308"
       ],
       "correctAnswer": "105",
-      "explanation": "The Senate of Canada has 105 seats, with Senators appointed to represent provinces and territories according to a constitutional formula.",
-      "reference": "Discover Canada, p. 32",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g15",
-      "question": "What is a 'minority government'?",
-      "options": [
-        "A government led by representatives of minority groups",
-        "A government with less than 50% of seats in the House of Commons",
-        "A government that focuses on minority rights",
-        "A government led by the smallest political party"
-      ],
-      "correctAnswer": "A government with less than 50% of seats in the House of Commons",
-      "explanation": "A minority government occurs when the party in power holds fewer than half of the seats in the House of Commons, requiring cooperation with other parties to pass legislation.",
-      "reference": "Discover Canada, p. 31",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g16",
-      "question": "What is a 'by-election'?",
-      "options": [
-        "A special election to fill a vacancy in Parliament between general elections",
-        "An election that occurs every 2 years",
-        "An election for provincial officials only",
-        "A non-binding referendum"
-      ],
-      "correctAnswer": "A special election to fill a vacancy in Parliament between general elections",
-      "explanation": "A by-election is held between general elections when a seat becomes vacant due to resignation, death, or other reasons.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g17",
-      "question": "Who is responsible for calling federal elections in Canada?",
-      "options": [
-        "The Prime Minister",
-        "The Governor General",
-        "The Chief Electoral Officer",
-        "The Speaker of the House"
-      ],
-      "correctAnswer": "The Governor General",
-      "explanation": "The Governor General dissolves Parliament and calls federal elections, typically on the advice of the Prime Minister.",
-      "reference": "Discover Canada, p. 31",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g18",
-      "question": "In Canada, what is a 'Cabinet Minister'?",
-      "options": [
-        "A senior advisor to the Governor General",
-        "An elected official who heads a government department",
-        "A member of the Senate leadership",
-        "The head of a provincial government"
-      ],
-      "correctAnswer": "An elected official who heads a government department",
-      "explanation": "A Cabinet Minister is a Member of Parliament (usually from the governing party) appointed by the Prime Minister to be responsible for a specific government department.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g19",
-      "question": "What is the role of the Speaker of the House of Commons?",
-      "options": [
-        "To lead the official opposition",
-        "To represent Canada abroad",
-        "To preside over debates in the House of Commons",
-        "To introduce all new legislation"
-      ],
-      "correctAnswer": "To preside over debates in the House of Commons",
-      "explanation": "The Speaker of the House of Commons presides over debates, maintains order, and ensures that parliamentary rules are followed. The Speaker remains politically neutral.",
-      "reference": "Discover Canada, p. 32",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g20",
-      "question": "Which level of government is responsible for immigration?",
-      "options": [
-        "Municipal",
-        "Provincial/Territorial",
-        "Federal",
-        "Shared between federal and provincial"
-      ],
-      "correctAnswer": "Shared between federal and provincial",
-      "explanation": "Immigration is primarily a federal responsibility, but Quebec and some other provinces have agreements with the federal government giving them significant roles in selecting immigrants.",
-      "reference": "Discover Canada, p. 36",
-      "category": "government",
-      "difficulty": "hard"
-    },
-    {
-      "id": "g21",
-      "question": "What is the role of the Governor General of Canada?",
-      "options": [
-        "To run the government independently of the Prime Minister",
-        "To represent the monarch in Canada and perform ceremonial duties",
-        "To lead the opposition in Parliament",
-        "To manage international relations"
-      ],
-      "correctAnswer": "To represent the monarch in Canada and perform ceremonial duties",
-      "explanation": "The Governor General represents the monarch (King or Queen) in Canada, performs ceremonial duties, and has important constitutional responsibilities such as ensuring that Canada always has a Prime Minister.",
-      "reference": "Discover Canada, p. 30",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g22",
-      "question": "Who is eligible to vote in Canadian federal elections?",
-      "options": [
-        "All residents of Canada",
-        "Canadian citizens 18 years or older",
-        "Canadian citizens and permanent residents 18 years or older",
-        "Anyone who has lived in Canada for at least 3 years"
-      ],
-      "correctAnswer": "Canadian citizens 18 years or older",
-      "explanation": "Only Canadian citizens who are 18 years of age or older on election day are eligible to vote in federal elections.",
-      "reference": "Discover Canada, p. 36",
+      "explanation": "The Senate has 105 appointed seats representing Canada's regions, provinces, and territories.",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
       "category": "government",
       "difficulty": "easy"
     },
     {
-      "id": "g23",
-      "question": "What is the role of the Auditor General of Canada?",
+      "id": "gv-09",
+      "question": "What are the three parts of the Parliament of Canada?",
       "options": [
-        "To review and approve all new legislation",
-        "To conduct financial audits of government operations and report to Parliament",
-        "To collect taxes from Canadians",
-        "To supervise the Bank of Canada"
+        "The Sovereign (King), the Senate, and the House of Commons",
+        "The Prime Minister, the Cabinet, and the Supreme Court",
+        "The Federal, Provincial, and Municipal governments",
+        "The Governor General, the Premiers, and the Mayors"
       ],
-      "correctAnswer": "To conduct financial audits of government operations and report to Parliament",
-      "explanation": "The Auditor General examines government spending and reports to Parliament on whether the government is spending money as authorized and getting value for money.",
-      "reference": "Discover Canada, p. 33",
+      "correctAnswer": "The Sovereign (King), the Senate, and the House of Commons",
+      "explanation": "Parliament consists of the Sovereign (represented by the Governor General), the appointed Senate (upper house), and the elected House of Commons (lower house).",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-10",
+      "question": "What are the three branches of government in Canada?",
+      "options": [
+        "Executive, Legislative, and Judicial",
+        "Federal, Provincial, and Municipal",
+        "Crown, Senate, and Police",
+        "Prime Minister, Governor General, and Premier"
+      ],
+      "correctAnswer": "Executive, Legislative, and Judicial",
+      "explanation": "The Executive enforces laws (PM & Cabinet), the Legislative makes laws (Parliament), and the Judicial interprets laws (courts).",
+      "reference": "Discover Canada, p. 29, 'The Three Branches of Government'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-11",
+      "question": "Who represents His Majesty the King at the federal level in Canada?",
+      "options": [
+        "The Governor General",
+        "The Lieutenant Governor",
+        "The Prime Minister",
+        "The Chief Justice"
+      ],
+      "correctAnswer": "The Governor General",
+      "explanation": "The Governor General is appointed by the Sovereign on the advice of the Prime Minister, usually for five years. In provinces, the King's representative is the Lieutenant Governor.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-12",
+      "question": "Who represents the King in each of Canada's ten provinces?",
+      "options": [
+        "The Lieutenant Governor",
+        "The Premier",
+        "The Commissioner",
+        "The Mayor"
+      ],
+      "correctAnswer": "The Lieutenant Governor",
+      "explanation": "Each province has a Lieutenant Governor appointed by the Governor General on the advice of the Prime Minister. In the three territories, a Commissioner represents the federal government.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-13",
+      "question": "Who represents the federal government in Canada's three northern territories (Yukon, NWT, Nunavut)?",
+      "options": [
+        "A Commissioner",
+        "A Lieutenant Governor",
+        "A Senator",
+        "A Governor General"
+      ],
+      "correctAnswer": "A Commissioner",
+      "explanation": "The three territories are not sovereign provinces, so a Commissioner performs ceremonial duties similar to a Lieutenant Governor while representing the federal government.",
+      "reference": "Discover Canada, p. 35, 'Territorial Government'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g24",
-      "question": "What is Question Period?",
+      "id": "gv-14",
+      "question": "How are Members of Parliament (MPs) chosen?",
       "options": [
-        "A television show about Canadian politics",
-        "A time when MPs can ask questions of the government in the House of Commons",
-        "A final exam for potential Canadian citizens",
-        "A public opinion poll"
+        "They are elected by voters in their local constituency (riding)",
+        "They are appointed by the Prime Minister",
+        "They are chosen by the Senate",
+        "They are appointed by the Governor General"
       ],
-      "correctAnswer": "A time when MPs can ask questions of the government in the House of Commons",
-      "explanation": "Question Period is a daily session in the House of Commons where opposition MPs and government backbenchers can ask questions of government ministers, including the Prime Minister.",
-      "reference": "Discover Canada, p. 32",
+      "correctAnswer": "They are elected by voters in their local constituency (riding)",
+      "explanation": "This is one of the official sample multiple-choice questions on page 52 of Discover Canada.",
+      "reference": "Discover Canada, p. 52, 'Study Questions'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-15",
+      "question": "How are Senators chosen in Canada?",
+      "options": [
+        "Appointed by the Governor General on the advice of the Prime Minister",
+        "Elected directly by voters in each province",
+        "Chosen by provincial Premiers",
+        "Inherited from family members"
+      ],
+      "correctAnswer": "Appointed by the Governor General on the advice of the Prime Minister",
+      "explanation": "Senators serve until age 75 and review, amend, and pass bills proposed by the House of Commons—acting as the chamber of 'sober second thought.'",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-16",
+      "question": "What happens after a bill has passed First, Second, and Third Readings in the House of Commons?",
+      "options": [
+        "It goes to the Senate for a similar process, and then receives Royal Assent from the Governor General to become law",
+        "It automatically becomes law the next morning",
+        "It is sent to every municipal council for approval",
+        "It must be voted on by all citizens in a referendum"
+      ],
+      "correctAnswer": "It goes to the Senate for a similar process, and then receives Royal Assent from the Governor General to become law",
+      "explanation": "No bill becomes federal law in Canada until it has been passed by both Houses of Parliament and granted Royal Assent.",
+      "reference": "Discover Canada, p. 29, 'Making Laws'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g25",
-      "question": "What happens after a bill passes third reading in the House of Commons?",
+      "id": "gv-17",
+      "question": "What is 'Royal Assent'?",
       "options": [
-        "It becomes law immediately",
-        "It goes to the Senate for consideration",
-        "It goes to the provinces for approval",
-        "It is subject to a national referendum"
+        "Formal approval by the Sovereign or Governor General (or Lieutenant Governor provincially) that turns a passed bill into law",
+        "The Prime Minister's annual budget speech",
+        "The Oath taken by new citizens",
+        "The opening vote of a federal election"
       ],
-      "correctAnswer": "It goes to the Senate for consideration",
-      "explanation": "After passing third reading in the House of Commons, a bill goes to the Senate for consideration, where it follows a similar process of readings and committee study.",
-      "reference": "Discover Canada, p. 32",
+      "correctAnswer": "Formal approval by the Sovereign or Governor General (or Lieutenant Governor provincially) that turns a passed bill into law",
+      "explanation": "Once a bill passes both the House of Commons and Senate, Royal Assent completes the legislative process.",
+      "reference": "Discover Canada, p. 29, 'Making Laws'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g26",
-      "question": "Which level of government is responsible for healthcare?",
+      "id": "gv-18",
+      "question": "Under federal legislation, when must federal general elections normally be held, and what is the constitutional maximum interval?",
       "options": [
-        "Federal",
-        "Provincial/territorial",
-        "Municipal",
-        "Shared between federal and provincial"
+        "Every 4 years on the third Monday in October; maximum 5 years under the Constitution",
+        "Every 2 years in June; maximum 4 years",
+        "Every 6 years in November; maximum 7 years",
+        "Whenever the Senate votes to call one"
       ],
-      "correctAnswer": "Provincial/territorial",
-      "explanation": "Healthcare is primarily a provincial/territorial responsibility, although the federal government provides funding and establishes national standards through the Canada Health Act.",
-      "reference": "Discover Canada, p. 35",
+      "correctAnswer": "Every 4 years on the third Monday in October; maximum 5 years under the Constitution",
+      "explanation": "The Governor General can also dissolve Parliament earlier on the Prime Minister's advice (or if the government loses a vote of confidence).",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g27",
-      "question": "What is the name for the Cabinet ministers and opposition leaders who are selected to debate major issues?",
+      "id": "gv-19",
+      "question": "What is the difference between a 'majority government' and a 'minority government'?",
       "options": [
-        "Shadow Cabinet",
-        "Privy Council",
-        "Inner Cabinet",
-        "Front Benchers"
+        "Majority holds at least half (172+) of House seats; minority holds the most seats but less than half",
+        "Majority means the PM won the popular vote; minority means the Senate agrees",
+        "Majority lasts 10 years; minority lasts 1 year",
+        "There is no practical difference in Parliament"
       ],
-      "correctAnswer": "Front Benchers",
-      "explanation": "Front Benchers are Cabinet ministers and opposition leaders who sit in the front rows of the House of Commons and take a leading role in debates.",
-      "reference": "Discover Canada, p. 32",
+      "correctAnswer": "Majority holds at least half (172+) of House seats; minority holds the most seats but less than half",
+      "explanation": "A minority government must maintain the confidence of a majority of MPs (often relying on other parties) to pass budgets and stay in power.",
+      "reference": "Discover Canada, p. 30–31, 'After an Election'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-20",
+      "question": "What happens if a governing party loses a 'vote of confidence' in the House of Commons?",
+      "options": [
+        "The Prime Minister must resign or ask the Governor General to call a general election",
+        "The Supreme Court appoints a new Prime Minister",
+        "The Senate takes over executive power for five years",
+        "Nothing changes until the next scheduled October date"
+      ],
+      "correctAnswer": "The Prime Minister must resign or ask the Governor General to call a general election",
+      "explanation": "Major bills such as the federal budget are matters of confidence; losing one means the government no longer commands the support of the House.",
+      "reference": "Discover Canada, p. 31, 'After an Election'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-21",
+      "question": "What is the 'secret ballot' in Canadian elections?",
+      "options": [
+        "No one can watch you vote or ask how you voted; your choice is completely private",
+        "Election results are kept secret from the public",
+        "Candidates cannot tell voters what party they represent",
+        "Only judges know who won a riding"
+      ],
+      "correctAnswer": "No one can watch you vote or ask how you voted; your choice is completely private",
+      "explanation": "The secret ballot protects voters from intimidation, pressure, or bribery. Even your spouse, employer, or government cannot demand to know how you voted.",
+      "reference": "Discover Canada, p. 31, 'Secret Ballot'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-22",
+      "question": "How do you mark a paper ballot in a Canadian federal election?",
+      "options": [
+        "Mark an 'X' in the circle next to the name of the candidate of your choice",
+        "Write your own name and address at the top",
+        "Circle every candidate you dislike",
+        "Sign your full legal name beside your choice"
+      ],
+      "correctAnswer": "Mark an 'X' in the circle next to the name of the candidate of your choice",
+      "explanation": "After marking an 'X' behind the privacy screen, fold the ballot and return it to the poll official so it can be placed in the ballot box.",
+      "reference": "Discover Canada, p. 32, 'Voting Procedures'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-23",
+      "question": "Which neutral, independent agency runs Canadian federal elections and maintains the National Register of Electors?",
+      "options": [
+        "Elections Canada",
+        "Statistics Canada",
+        "The Privy Council Office",
+        "The Supreme Court Registry"
+      ],
+      "correctAnswer": "Elections Canada",
+      "explanation": "Elections Canada is a non-partisan agency accountable directly to Parliament that sends Voter Information Cards before each election.",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-24",
+      "question": "What is a 'Voter Information Card'?",
+      "options": [
+        "A personalized card mailed by Elections Canada confirming your name is on the voters' list and showing where and when to vote",
+        "A passport required to travel between provinces",
+        "A certificate confirming you passed the citizenship test",
+        "A ballot you mail back with your signature"
+      ],
+      "correctAnswer": "A personalized card mailed by Elections Canada confirming your name is on the voters' list and showing where and when to vote",
+      "explanation": "If you do not receive a card, you can still register and vote on election day by bringing accepted proof of identity and address.",
+      "reference": "Discover Canada, p. 32, 'Voting Procedures'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-25",
+      "question": "What options are available if you cannot go to your polling station on election day?",
+      "options": [
+        "Vote at an advance poll or by special (mail-in) ballot",
+        "Ask a neighbour to sign for you without a special ballot",
+        "Email your vote to your MP",
+        "You lose the right to vote permanently"
+      ],
+      "correctAnswer": "Vote at an advance poll or by special (mail-in) ballot",
+      "explanation": "Elections Canada offers advance voting days and special ballots so eligible citizens can cast their vote conveniently.",
+      "reference": "Discover Canada, p. 32, 'Voting Procedures'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-26",
+      "question": "What is a 'by-election'?",
+      "options": [
+        "A special election held between general elections to fill a single vacant seat in Parliament or a legislature",
+        "A vote held every two years across the entire country",
+        "An election reserved exclusively for Senators",
+        "A vote to change the Prime Minister without a seat vacancy"
+      ],
+      "correctAnswer": "A special election held between general elections to fill a single vacant seat in Parliament or a legislature",
+      "explanation": "For example, Pierre Poilievre returned to Parliament via a 2025 Alberta by-election (Battle River—Crowfoot) after the general election.",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-27",
+      "question": "What is the role of the Official Opposition and other opposition parties in Parliament?",
+      "options": [
+        "To peacefully oppose or try to improve government proposals and hold the government accountable",
+        "To replace judges on the Supreme Court",
+        "To prevent any bill from ever being debated",
+        "To run municipal police departments"
+      ],
+      "correctAnswer": "To peacefully oppose or try to improve government proposals and hold the government accountable",
+      "explanation": "Canada's parliamentary tradition values peaceful debate and accountability, formally recognizing the Official Opposition as 'His Majesty's Loyal Opposition.'",
+      "reference": "Discover Canada, p. 31, 'After an Election'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-28",
+      "question": "Who selects the federal Cabinet Ministers?",
+      "options": [
+        "The Prime Minister (usually from elected MPs of the governing party)",
+        "Voters directly on election day",
+        "The Supreme Court of Canada",
+        "The provincial Premiers"
+      ],
+      "correctAnswer": "The Prime Minister (usually from elected MPs of the governing party)",
+      "explanation": "Cabinet Ministers are appointed by the Governor General on the Prime Minister's advice and run federal government departments (e.g., Finance, Health, Defence).",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-29",
+      "question": "What is the 'Speech from the Throne'?",
+      "options": [
+        "The address read by the Governor General (or Sovereign) at the opening of a new session of Parliament outlining the government's agenda",
+        "The annual Christmas broadcast by the King",
+        "The Prime Minister's victory speech on election night",
+        "The closing statement in a Supreme Court trial"
+      ],
+      "correctAnswer": "The address read by the Governor General (or Sovereign) at the opening of a new session of Parliament outlining the government's agenda",
+      "explanation": "Written by the government and delivered by the Governor General in the Senate Chamber, it presents the priorities for the upcoming parliamentary session.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-30",
+      "question": "What is 'Question Period' in the House of Commons?",
+      "options": [
+        "A daily 45-minute period when MPs can directly question the Prime Minister and Cabinet Ministers",
+        "A test taken by new Members of Parliament",
+        "A public radio show hosted by Elections Canada",
+        "The time when citizens vote on bills"
+      ],
+      "correctAnswer": "A daily 45-minute period when MPs can directly question the Prime Minister and Cabinet Ministers",
+      "explanation": "Question Period is a central mechanism of accountability in Canada's parliamentary democracy.",
+      "reference": "Discover Canada, p. 28, 'Parliamentary Democracy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-31",
+      "question": "Which level of government is responsible for national defence, foreign policy, banking, citizenship, and criminal law?",
+      "options": [
+        "Federal government",
+        "Provincial and territorial governments",
+        "Municipal governments",
+        "School boards"
+      ],
+      "correctAnswer": "Federal government",
+      "explanation": "Federal powers under the Constitution cover matters affecting the whole country, including defence, currency, citizenship, and interprovincial/international trade.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-32",
+      "question": "Which level of government is primarily responsible for education, healthcare, natural resources, highways, and property/civil rights?",
+      "options": [
+        "Provincial and territorial governments",
+        "Federal government",
+        "Municipal governments",
+        "The Senate"
+      ],
+      "correctAnswer": "Provincial and territorial governments",
+      "explanation": "Under the Constitution, provinces manage key day-to-day services such as hospitals, schools, and local highways.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-33",
+      "question": "Which two areas of responsibility are explicitly SHARED between the federal and provincial governments?",
+      "options": [
+        "Agriculture and immigration",
+        "National defence and currency",
+        "Garbage collection and street lighting",
+        "Snow removal and public libraries"
+      ],
+      "correctAnswer": "Agriculture and immigration",
+      "explanation": "Discover Canada notes that agriculture and immigration are shared jurisdictions between federal and provincial governments.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-34",
+      "question": "Which of the following is typically a responsibility of municipal (local) government?",
+      "options": [
+        "Garbage removal, water and sewage, snow clearing, firefighting, local transit, and public libraries",
+        "Printing Canadian currency",
+        "Managing the Royal Canadian Navy",
+        "Signing international trade treaties"
+      ],
+      "correctAnswer": "Garbage removal, water and sewage, snow clearing, firefighting, local transit, and public libraries",
+      "explanation": "Municipalities are headed by a mayor or reeve and council members elected by local voters.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-35",
+      "question": "What are the two main titles for elected members of provincial/territorial legislatures?",
+      "options": [
+        "MLA (most provinces/territories), MPP (Ontario), MNA (Quebec), or MHA (Newfoundland and Labrador)",
+        "Only MP everywhere",
+        "Only Senator",
+        "Only Councillor"
+      ],
+      "correctAnswer": "MLA (most provinces/territories), MPP (Ontario), MNA (Quebec), or MHA (Newfoundland and Labrador)",
+      "explanation": "Depending on your province, your elected representative is called a Member of the Legislative Assembly (MLA), Provincial Parliament (MPP), National Assembly (MNA), or House of Assembly (MHA).",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-36",
+      "question": "How are local First Nations communities governed on reserve lands?",
+      "options": [
+        "By band chiefs and councillors elected under the Indian Act or traditional governance customs",
+        "By municipal mayors from nearby cities",
+        "By the Senate directly",
+        "By the Governor General personally"
+      ],
+      "correctAnswer": "By band chiefs and councillors elected under the Indian Act or traditional governance customs",
+      "explanation": "First Nations governments have major responsibilities including housing, schools, and local services on reserve lands.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-37",
+      "question": "Who is the Premier of Ontario as of December 2026?",
+      "options": [
+        "Doug Ford",
+        "Kathleen Wynne",
+        "Wab Kinew",
+        "Scott Moe"
+      ],
+      "correctAnswer": "Doug Ford",
+      "explanation": "Doug Ford (Progressive Conservative) serves as the Premier of Ontario, headquartered at Queen's Park in Toronto.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-38",
+      "question": "Who is the Premier of Quebec as of December 2026?",
+      "options": [
+        "Paul St-Pierre Plamondon",
+        "François Legault",
+        "Susan Holt",
+        "Tony Wakeham"
+      ],
+      "correctAnswer": "Paul St-Pierre Plamondon",
+      "explanation": "Paul St-Pierre Plamondon (Parti Québécois) became Premier of Quebec following the October 2026 provincial election.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-39",
+      "question": "Who is the Premier of British Columbia as of December 2026?",
+      "options": [
+        "Lorne Doerkson",
+        "David Eby",
+        "Danielle Smith",
+        "John Horgan"
+      ],
+      "correctAnswer": "Lorne Doerkson",
+      "explanation": "Lorne Doerkson (BC Conservative Party) became Premier of British Columbia following the October 2026 provincial election.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-40",
+      "question": "Who is the Premier of Alberta as of December 2026?",
+      "options": [
+        "Danielle Smith",
+        "Rachel Notley",
+        "Scott Moe",
+        "Tim Houston"
+      ],
+      "correctAnswer": "Danielle Smith",
+      "explanation": "Danielle Smith (United Conservative Party) serves as the Premier of Alberta, leading the government in Edmonton.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-41",
+      "question": "Who is the Premier of Manitoba as of December 2026?",
+      "options": [
+        "Wab Kinew",
+        "Rob Lantz",
+        "Currie Dixon",
+        "Doug Ford"
+      ],
+      "correctAnswer": "Wab Kinew",
+      "explanation": "Wab Kinew (NDP) serves as the Premier of Manitoba in Winnipeg, and was the first First Nations person elected premier of a Canadian province.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-42",
+      "question": "Who is the Premier of Saskatchewan as of December 2026?",
+      "options": [
+        "Scott Moe",
+        "Wab Kinew",
+        "Danielle Smith",
+        "R.J. Simpson"
+      ],
+      "correctAnswer": "Scott Moe",
+      "explanation": "Scott Moe (Saskatchewan Party) serves as the Premier of Saskatchewan in Regina.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-43",
+      "question": "Who is the Premier of Nova Scotia as of December 2026?",
+      "options": [
+        "Tim Houston",
+        "Susan Holt",
+        "Tony Wakeham",
+        "Rob Lantz"
+      ],
+      "correctAnswer": "Tim Houston",
+      "explanation": "Tim Houston (Progressive Conservative) serves as the Premier of Nova Scotia in Halifax.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-44",
+      "question": "Who is the Premier of New Brunswick as of December 2026?",
+      "options": [
+        "Susan Holt",
+        "Tim Houston",
+        "Tony Wakeham",
+        "Danielle Smith"
+      ],
+      "correctAnswer": "Susan Holt",
+      "explanation": "Susan Holt (Liberal Party) serves as the Premier of New Brunswick in Fredericton.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gv-45",
+      "question": "Who is the Premier of Newfoundland and Labrador as of December 2026?",
+      "options": [
+        "Tony Wakeham",
+        "Rob Lantz",
+        "Tim Houston",
+        "John Main"
+      ],
+      "correctAnswer": "Tony Wakeham",
+      "explanation": "Tony Wakeham (Progressive Conservative) serves as the Premier of Newfoundland and Labrador in St. John's.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
       "category": "government",
       "difficulty": "hard"
     },
     {
-      "id": "g28",
-      "question": "What is the main role of the Bank of Canada?",
+      "id": "gv-46",
+      "question": "Who is the Premier of Prince Edward Island as of December 2026?",
       "options": [
-        "To collect taxes",
-        "To manage monetary policy and issue currency",
-        "To approve government spending",
-        "To regulate all banks and financial institutions"
+        "Rob Lantz",
+        "Susan Holt",
+        "Tim Houston",
+        "Tony Wakeham"
       ],
-      "correctAnswer": "To manage monetary policy and issue currency",
-      "explanation": "The Bank of Canada is responsible for managing monetary policy, issuing currency, and ensuring the stability of the financial system.",
-      "reference": "Discover Canada, p. 33",
+      "correctAnswer": "Rob Lantz",
+      "explanation": "Rob Lantz (Progressive Conservative) serves as the Premier of Prince Edward Island in Charlottetown.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gv-47",
+      "question": "Who are the three territorial Premiers of Canada as of December 2026?",
+      "options": [
+        "R.J. Simpson (NWT), John Main (Nunavut), and Currie Dixon (Yukon)",
+        "Doug Ford (NWT), Scott Moe (Nunavut), and Wab Kinew (Yukon)",
+        "Mark Carney (NWT), Pierre Poilievre (Nunavut), and Louise Arbour (Yukon)",
+        "Tim Houston (NWT), Susan Holt (Nunavut), and Rob Lantz (Yukon)"
+      ],
+      "correctAnswer": "R.J. Simpson (NWT), John Main (Nunavut), and Currie Dixon (Yukon)",
+      "explanation": "Canada's three territories are led by Premiers R.J. Simpson (Northwest Territories, Council Chair), John Main (Nunavut), and Currie Dixon (Yukon).",
+      "reference": "Discover Canada, p. 35, 'Territorial Government'",
+      "category": "government",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gv-48",
+      "question": "What does 'responsible government' mean in Canada's parliamentary system?",
+      "options": [
+        "The ministers of the Crown must keep the support (confidence) of a majority of elected representatives to stay in office",
+        "Citizens must take responsibility for building roads themselves",
+        "Only the Senate can reject taxes",
+        "Judges must resign if voters disagree with a verdict"
+      ],
+      "correctAnswer": "The ministers of the Crown must keep the support (confidence) of a majority of elected representatives to stay in office",
+      "explanation": "Achieved in the 1840s, responsible government ensures the executive remains directly accountable to elected lawmakers.",
+      "reference": "Discover Canada, p. 18, 'Responsible Government'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g29",
-      "question": "What is the role of the Privy Council Office?",
+      "id": "gv-49",
+      "question": "In what kind of voting system does Canada elect its Members of Parliament?",
       "options": [
-        "To advise the Prime Minister and Cabinet",
-        "To manage the federal budget",
-        "To oversee the military",
-        "To conduct foreign policy"
+        "First-past-the-post (single-member plurality) in each riding",
+        "National proportional representation",
+        "Electoral college chosen by Premiers",
+        "Run-off lottery"
       ],
-      "correctAnswer": "To advise the Prime Minister and Cabinet",
-      "explanation": "The Privy Council Office is the secretariat of the federal Cabinet and provides non-partisan advice and support to the Prime Minister and Cabinet.",
-      "reference": "Discover Canada, p. 33",
+      "correctAnswer": "First-past-the-post (single-member plurality) in each riding",
+      "explanation": "In each of Canada's 343 ridings, the candidate with the most votes wins the seat and becomes that riding's Member of Parliament.",
+      "reference": "Discover Canada, p. 30, 'Federal Elections'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g30",
-      "question": "What is the role of the Chief Electoral Officer?",
+      "id": "gv-50",
+      "question": "Who typically serves as the Head of Government in a Canadian province or territory?",
       "options": [
-        "To oversee the administration of federal elections",
-        "To appoint judges to the Supreme Court",
-        "To manage the federal budget",
-        "To represent Canada abroad"
+        "The Premier",
+        "The Lieutenant Governor",
+        "The Governor General",
+        "The Mayor"
       ],
-      "correctAnswer": "To oversee the administration of federal elections",
-      "explanation": "The Chief Electoral Officer is responsible for overseeing the administration of federal elections and referendums, ensuring that they are conducted fairly and impartially.",
-      "reference": "Discover Canada, p. 33",
+      "correctAnswer": "The Premier",
+      "explanation": "The Premier leads the provincial or territorial government, much like the Prime Minister leads the federal government.",
+      "reference": "Discover Canada, p. 29, 'Constitutional Monarchy'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-51",
+      "question": "Which level of government collects property taxes to fund local services like libraries and parks?",
+      "options": [
+        "Municipal (local) government",
+        "Federal government",
+        "The Senate",
+        "The Supreme Court"
+      ],
+      "correctAnswer": "Municipal (local) government",
+      "explanation": "Municipalities primarily raise revenue through local property taxes and provincial/federal grants.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-52",
+      "question": "What happens after a federal election when the Governor General invites a leader to form the government?",
+      "options": [
+        "The leader of the political party with the most seats in the House of Commons is invited to become Prime Minister",
+        "The outgoing Prime Minister chooses a personal successor from any country",
+        "The Senate elects the Prime Minister by secret ballot",
+        "All citizens vote a second time for Prime Minister alone"
+      ],
+      "correctAnswer": "The leader of the political party with the most seats in the House of Commons is invited to become Prime Minister",
+      "explanation": "Canadians do not vote directly for the Prime Minister; they vote for their local MP, and the party leader with the most seats normally forms government.",
+      "reference": "Discover Canada, p. 30–31, 'After an Election'",
+      "category": "government",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gv-53",
+      "question": "What is the role of the Auditor General of Canada?",
+      "options": [
+        "To conduct independent financial audits of federal government operations and report to Parliament",
+        "To command the Canadian Armed Forces",
+        "To negotiate trade agreements with the U.S.",
+        "To run polling stations during elections"
+      ],
+      "correctAnswer": "To conduct independent financial audits of federal government operations and report to Parliament",
+      "explanation": "The Auditor General helps Parliament hold the government accountable for how taxpayer money is spent.",
+      "reference": "Discover Canada, p. 29, 'The Three Branches of Government'",
       "category": "government",
       "difficulty": "medium"
     },
     {
-      "id": "g31",
-      "question": "What is the role of the Clerk of the Privy Council?",
+      "id": "gv-54",
+      "question": "True or False: You must prove your identity and address when voting in a Canadian federal election.",
       "options": [
-        "To manage the federal budget",
-        "To oversee the military",
-        "To advise the Prime Minister and Cabinet",
-        "To conduct foreign policy"
+        "True",
+        "False"
       ],
-      "correctAnswer": "To advise the Prime Minister and Cabinet",
-      "explanation": "The Clerk of the Privy Council is the head of the federal public service and provides non-partisan advice and support to the Prime Minister and Cabinet.",
-      "reference": "Discover Canada, p. 33",
+      "correctAnswer": "True",
+      "explanation": "Elections Canada accepts one government-issued photo ID with address (like a driver's licence), two pieces of ID with at least one showing address, or vouching in specific circumstances.",
+      "reference": "Discover Canada, p. 32, 'Voting Procedures'",
       "category": "government",
-      "difficulty": "medium"
+      "difficulty": "easy"
     },
     {
-      "id": "g32",
-      "question": "What is the role of the Commissioner of Official Languages?",
+      "id": "gv-55",
+      "question": "Why does Canada use the term 'federal state'?",
       "options": [
-        "To oversee the administration of federal elections",
-        "To promote and protect linguistic duality in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
+        "Because power is shared between a central federal government and provincial/territorial governments",
+        "Because only Ottawa is allowed to pass laws in Canada",
+        "Because Canada has no local governments",
+        "Because each province is an independent country"
       ],
-      "correctAnswer": "To promote and protect linguistic duality in Canada",
-      "explanation": "The Commissioner of Official Languages promotes and protects linguistic duality in Canada, ensuring that federal institutions comply with the Official Languages Act.",
-      "reference": "Discover Canada, p. 33",
+      "correctAnswer": "Because power is shared between a central federal government and provincial/territorial governments",
+      "explanation": "Federalism allows Canada to maintain national unity while letting provinces tailor policies in healthcare, education, and local resources to their populations.",
+      "reference": "Discover Canada, p. 28, 'Federal State'",
       "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g33",
-      "question": "What is the role of the Parliamentary Budget Officer?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To provide independent analysis of the federal budget and economic trends",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To provide independent analysis of the federal budget and economic trends",
-      "explanation": "The Parliamentary Budget Officer provides independent analysis of the federal budget and economic trends to Parliament, helping to ensure transparency and accountability in government finances.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g34",
-      "question": "What is the role of the Commissioner of the Environment and Sustainable Development?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To promote and protect environmental sustainability in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To promote and protect environmental sustainability in Canada",
-      "explanation": "The Commissioner of the Environment and Sustainable Development promotes and protects environmental sustainability in Canada, ensuring that federal institutions comply with environmental laws and policies.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g35",
-      "question": "What is the role of the Public Service Commission?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To promote and protect merit-based hiring in the federal public service",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To promote and protect merit-based hiring in the federal public service",
-      "explanation": "The Public Service Commission promotes and protects merit-based hiring in the federal public service, ensuring that appointments are based on qualifications and competence.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g36",
-      "question": "What is the role of the Canadian Human Rights Commission?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To promote and protect human rights in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To promote and protect human rights in Canada",
-      "explanation": "The Canadian Human Rights Commission promotes and protects human rights in Canada, ensuring that federal institutions comply with the Canadian Human Rights Act.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g37",
-      "question": "What is the role of the Canadian Radio-television and Telecommunications Commission (CRTC)?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To regulate and supervise broadcasting and telecommunications in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To regulate and supervise broadcasting and telecommunications in Canada",
-      "explanation": "The CRTC regulates and supervises broadcasting and telecommunications in Canada, ensuring that Canadians have access to a wide range of high-quality services.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g38",
-      "question": "What is the role of the Canadian Transportation Agency?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To regulate and supervise transportation in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To regulate and supervise transportation in Canada",
-      "explanation": "The Canadian Transportation Agency regulates and supervises transportation in Canada, ensuring that Canadians have access to safe, efficient, and reliable transportation services.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g39",
-      "question": "What is the role of the Canadian Nuclear Safety Commission?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To regulate and supervise nuclear safety in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To regulate and supervise nuclear safety in Canada",
-      "explanation": "The Canadian Nuclear Safety Commission regulates and supervises nuclear safety in Canada, ensuring that nuclear facilities and activities are safe and secure.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
-    },
-    {
-      "id": "g40",
-      "question": "What is the role of the Canadian Food Inspection Agency?",
-      "options": [
-        "To oversee the administration of federal elections",
-        "To regulate and supervise food safety in Canada",
-        "To manage the federal budget",
-        "To represent Canada abroad"
-      ],
-      "correctAnswer": "To regulate and supervise food safety in Canada",
-      "explanation": "The Canadian Food Inspection Agency regulates and supervises food safety in Canada, ensuring that Canadians have access to safe and high-quality food products.",
-      "reference": "Discover Canada, p. 33",
-      "category": "government",
-      "difficulty": "medium"
+      "difficulty": "easy"
     }
   ]
 }

@@ -1,0 +1,544 @@
+{
+  "category": "who-we-are",
+  "title": "Who We Are",
+  "questions": [
+    {
+      "id": "wwa-01",
+      "question": "Who are the three founding peoples of Canada?",
+      "options": [
+        "Aboriginal (Indigenous), French, and British",
+        "French, British, and Spanish",
+        "Indigenous, Irish, and Scottish",
+        "British, American, and Chinese"
+      ],
+      "correctAnswer": "Aboriginal (Indigenous), French, and British",
+      "explanation": "Canada's identity was shaped by three founding peoples: Indigenous (Aboriginal) peoples, French, and British, enriched by immigrants from around the world.",
+      "reference": "Discover Canada, p. 10, 'Who We Are'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-02",
+      "question": "What are the three distinct groups of Aboriginal (Indigenous) peoples recognized in Canada's Constitution?",
+      "options": [
+        "First Nations, Inuit, and Métis",
+        "Algonquin, Mohawk, and Cree",
+        "Acadians, Loyalist, and Métis",
+        "First Nations, Acadians, and Inuit"
+      ],
+      "correctAnswer": "First Nations, Inuit, and Métis",
+      "explanation": "Section 35 of the Constitution Act, 1982 recognizes First Nations ('Indian'), Inuit, and Métis as the three Indigenous peoples of Canada.",
+      "reference": "Discover Canada, p. 10, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-03",
+      "question": "In Discover Canada, approximately what share of Aboriginal people in Canada are First Nations?",
+      "options": [
+        "About 65%",
+        "About 30%",
+        "About 4%",
+        "About 90%"
+      ],
+      "correctAnswer": "About 65%",
+      "explanation": "According to Discover Canada, First Nations make up about 65% of the Aboriginal population, Métis about 30%, and Inuit about 4%.",
+      "reference": "Discover Canada, p. 11, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-04",
+      "question": "Approximately what share of Aboriginal people in Canada are Métis?",
+      "options": [
+        "About 30%",
+        "About 65%",
+        "About 4%",
+        "About 12%"
+      ],
+      "correctAnswer": "About 30%",
+      "explanation": "The Métis are a distinct people of mixed Indigenous and European ancestry, living mostly in the Prairie provinces, and make up about 30% of the Aboriginal population.",
+      "reference": "Discover Canada, p. 11, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-05",
+      "question": "What does the word 'Inuit' mean in the Inuktitut language?",
+      "options": [
+        "The people",
+        "People of the forest",
+        "Northern hunters",
+        "Village or settlement"
+      ],
+      "correctAnswer": "The people",
+      "explanation": "Inuit means 'the people' in Inuktitut. Inuit live in small, scattered communities across the Arctic and make up about 4% of Canada's Aboriginal population.",
+      "reference": "Discover Canada, p. 11, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-06",
+      "question": "What is the name of the traditional dialect spoken by the Métis people?",
+      "options": [
+        "Michif",
+        "Inuktitut",
+        "Mi'kmaq",
+        "Gaelic"
+      ],
+      "correctAnswer": "Michif",
+      "explanation": "Michif is a distinctive Métis language combining elements of French and Indigenous languages such as Cree.",
+      "reference": "Discover Canada, p. 11, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "hard"
+    },
+    {
+      "id": "wwa-07",
+      "question": "Who were the Métis?",
+      "options": [
+        "A distinct people of mixed Indigenous and European ancestry, mainly living in the Prairie provinces",
+        "French settlers who moved to Nova Scotia in 1604",
+        "Scottish Highlanders who settled in Prince Edward Island",
+        "Early explorers from Iceland and Norway"
+      ],
+      "correctAnswer": "A distinct people of mixed Indigenous and European ancestry, mainly living in the Prairie provinces",
+      "explanation": "The Métis developed their own distinct culture, governance traditions, and language (Michif) out of the fur trade in Western Canada.",
+      "reference": "Discover Canada, p. 11, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-08",
+      "question": "In what year did the Government of Canada formally apologize to former students of the Indian Residential Schools?",
+      "options": [
+        "2008",
+        "1988",
+        "1999",
+        "2017"
+      ],
+      "correctAnswer": "2008",
+      "explanation": "On June 11, 2008, Prime Minister Stephen Harper delivered a formal apology in Parliament on behalf of Canada for the residential school system, which sought to assimilate Indigenous children.",
+      "reference": "Discover Canada, p. 10, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-09",
+      "question": "What federal statutory day, observed every September 30 since 2021, honours the survivors and lost children of residential schools?",
+      "options": [
+        "National Day for Truth and Reconciliation",
+        "National Indigenous Heritage Day",
+        "Victoria Day",
+        "Vimy Day"
+      ],
+      "correctAnswer": "National Day for Truth and Reconciliation",
+      "explanation": "Established in 2021 in response to Call to Action 80 of the Truth and Reconciliation Commission, September 30 is also widely known as Orange Shirt Day.",
+      "reference": "Discover Canada, p. 10, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-10",
+      "question": "What is the term for Canadians whose first language is English?",
+      "options": [
+        "Anglophones",
+        "Francophones",
+        "Allophones",
+        "Acadians"
+      ],
+      "correctAnswer": "Anglophones",
+      "explanation": "English-speaking Canadians are called Anglophones (~18 million in the 2012 Discover Canada text; a majority of Canadians today), while French-speaking Canadians are Francophones.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-11",
+      "question": "What is the term for Canadians whose first language is French?",
+      "options": [
+        "Francophones",
+        "Anglophones",
+        "Loyalists",
+        "Inuit"
+      ],
+      "correctAnswer": "Francophones",
+      "explanation": "Most Francophones live in Quebec, though about one million Francophones live in Ontario, New Brunswick, Manitoba, and other provinces and territories.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-12",
+      "question": "Who are the Acadians?",
+      "options": [
+        "Descendants of French colonists who settled in the Maritime provinces beginning in 1604",
+        "British settlers who relocated to Upper Canada after 1776",
+        "First Nations living along the Pacific coast",
+        "Ukrainian farmers who settled in Saskatchewan"
+      ],
+      "correctAnswer": "Descendants of French colonists who settled in the Maritime provinces beginning in 1604",
+      "explanation": "Acadians have preserved a vibrant French-speaking culture across the Maritimes, especially in New Brunswick, despite the tragic Great Upheaval (deportation) of 1755–1763.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-13",
+      "question": "What was the 'Great Upheaval' (Le Grand Dérangement) of 1755–1763?",
+      "options": [
+        "The deportation of more than two-thirds of the Acadians from their Maritime homeland during the war between Britain and France",
+        "The earthquake that destroyed Quebec City",
+        "The merger of Upper and Lower Canada",
+        "The Klondike Gold Rush in Yukon"
+      ],
+      "correctAnswer": "The deportation of more than two-thirds of the Acadians from their Maritime homeland during the war between Britain and France",
+      "explanation": "Many Acadians were forcibly removed to the American colonies, Britain, and France; some later returned and rebuilt thriving Acadian communities.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "hard"
+    },
+    {
+      "id": "wwa-14",
+      "question": "In what year did the House of Commons recognize that the Québécois form a nation within a united Canada?",
+      "options": [
+        "2006",
+        "1982",
+        "1995",
+        "1969"
+      ],
+      "correctAnswer": "2006",
+      "explanation": "In November 2006, the House of Commons passed a motion recognizing that the Québécois form a nation within a united Canada.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-15",
+      "question": "What is the only officially bilingual province in Canada?",
+      "options": [
+        "New Brunswick",
+        "Quebec",
+        "Ontario",
+        "Manitoba"
+      ],
+      "correctAnswer": "New Brunswick",
+      "explanation": "New Brunswick is Canada's only officially bilingual province, where both English and French have equal legal status in the provincial government and courts.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-16",
+      "question": "Why are Canadians often described as a 'land of immigrants'?",
+      "options": [
+        "Over the past 200 years, millions of newcomers from around the world have helped build and defend Canada's way of life",
+        "No Indigenous peoples lived in Canada before 1867",
+        "Canada allows citizenship only to people born outside the country",
+        "Every province was settled exclusively in the 1990s"
+      ],
+      "correctAnswer": "Over the past 200 years, millions of newcomers from around the world have helped build and defend Canada's way of life",
+      "explanation": "Most Canadians come from immigrant families, representing diverse linguistic, religious, and cultural backgrounds united by shared Canadian values.",
+      "reference": "Discover Canada, p. 12, 'Diversity in Canada'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-17",
+      "question": "After English and French, which non-official language is widely noted in Discover Canada as being spoken in major Canadian cities alongside Mandarin, Cantonese, Punjabi, and others?",
+      "options": [
+        "Chinese languages (Mandarin/Cantonese)",
+        "Latin",
+        "Ancient Greek",
+        "Esperanto"
+      ],
+      "correctAnswer": "Chinese languages (Mandarin/Cantonese)",
+      "explanation": "Discover Canada highlights that Chinese languages are the second most commonly spoken at home in cities like Vancouver and Toronto, reflecting Canada's rich diversity.",
+      "reference": "Discover Canada, p. 12, 'Diversity in Canada'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-18",
+      "question": "Who are the Black Loyalists?",
+      "options": [
+        "Thousands of free and enslaved Black people who fled the American Revolution to settle in British North America, mainly Nova Scotia",
+        "French soldiers who defended Louisbourg in 1758",
+        "Railroad engineers from Western Europe",
+        "Early explorers of Hudson Bay"
+      ],
+      "correctAnswer": "Thousands of free and enslaved Black people who fled the American Revolution to settle in British North America, mainly Nova Scotia",
+      "explanation": "Around 3,000 Black Loyalists arrived in Nova Scotia seeking freedom and land after supporting the British Crown during the American Revolution.",
+      "reference": "Discover Canada, p. 16, 'United Empire Loyalists'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-19",
+      "question": "Who was Mary Ann Shadd Cary?",
+      "options": [
+        "An outspoken activist and the first Black woman in North America to edit and publish a newspaper (The Provincial Freeman)",
+        "Canada's first female Governor General",
+        "The founder of the Royal Canadian Mounted Police",
+        "The first woman elected to the House of Commons"
+      ],
+      "correctAnswer": "An outspoken activist and the first Black woman in North America to edit and publish a newspaper (The Provincial Freeman)",
+      "explanation": "In 1853, Mary Ann Shadd Cary founded The Provincial Freeman in Canada West (Ontario) to campaign against slavery and support Black refugees.",
+      "reference": "Discover Canada, p. 17, 'Abolition of Slavery'",
+      "category": "who-we-are",
+      "difficulty": "hard"
+    },
+    {
+      "id": "wwa-20",
+      "question": "Which Canadian athlete lost his right leg to cancer and launched the 'Marathon of Hope' in 1980 to raise money for cancer research?",
+      "options": [
+        "Terry Fox",
+        "Rick Hansen",
+        "Donovan Bailey",
+        "Wayne Gretzky"
+      ],
+      "correctAnswer": "Terry Fox",
+      "explanation": "Terry Fox ran across eastern Canada toward the Pacific on one prosthetic leg; today millions participate worldwide in annual Terry Fox Runs to fund cancer research.",
+      "reference": "Discover Canada, p. 26, 'Sports'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-21",
+      "question": "Who circled the globe in a wheelchair in the 1980s on the 'Man in Motion World Tour' to raise funds for spinal cord research?",
+      "options": [
+        "Rick Hansen",
+        "Terry Fox",
+        "Phil Edwards",
+        "Tom Longboat"
+      ],
+      "correctAnswer": "Rick Hansen",
+      "explanation": "Rick Hansen wheeled over 40,000 kilometres through 34 countries, inspiring global awareness for accessibility and spinal cord injury research.",
+      "reference": "Discover Canada, p. 26, 'Sports'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-22",
+      "question": "Who won gold in the 100-metre sprint at the 1996 Olympics and set a world record, becoming one of Canada's greatest sprinters?",
+      "options": [
+        "Donovan Bailey",
+        "Wayne Gretzky",
+        "Catriona Le May Doan",
+        "Mark Tewksbury"
+      ],
+      "correctAnswer": "Donovan Bailey",
+      "explanation": "Donovan Bailey won the 100m dash at the 1996 Atlanta Olympics in a world-record 9.84 seconds and anchored Canada's gold-medal 4×100m relay team.",
+      "reference": "Discover Canada, p. 26, 'Sports'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-23",
+      "question": "Which Canadian wheelchair racer from Quebec became a world champion and 14-time Paralympic gold medallist?",
+      "options": [
+        "Chantal Petitclerc",
+        "Nancy Greene",
+        "Barbara Ann Scott",
+        "Christine Sinclair"
+      ],
+      "correctAnswer": "Chantal Petitclerc",
+      "explanation": "Chantal Petitclerc dominated Paralympic wheelchair racing across multiple Games and was later appointed to the Senate of Canada.",
+      "reference": "Discover Canada, p. 26, 'Sports'",
+      "category": "who-we-are",
+      "difficulty": "hard"
+    },
+    {
+      "id": "wwa-24",
+      "question": "Which hockey legend, known as 'The Great One', played for the Edmonton Oilers and holds numerous NHL scoring records?",
+      "options": [
+        "Wayne Gretzky",
+        "Maurice Richard",
+        "Sidney Crosby",
+        "Bobby Orr"
+      ],
+      "correctAnswer": "Wayne Gretzky",
+      "explanation": "Discover Canada celebrates Wayne Gretzky (Brantford, Ontario) as one of the greatest hockey players of all time.",
+      "reference": "Discover Canada, p. 26, 'Sports'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-25",
+      "question": "What percentage of Canada's population today identifies with a diversity of ethnic origins including European, Asian, African, Arab, Latin American, and Indigenous heritage?",
+      "options": [
+        "Nearly all Canadians share in a diverse society; over 41.8 million people live in Canada as of 2026",
+        "Fewer than 20% of Canadians live in cities",
+        "Over 80% of Canadians live in the Northern Territories",
+        "Canada's population is approximately 15 million"
+      ],
+      "correctAnswer": "Nearly all Canadians share in a diverse society; over 41.8 million people live in Canada as of 2026",
+      "explanation": "While Discover Canada's 2012 text printed ~34 million, Statistics Canada estimates Canada's 2026 population at about 41.8 million, overwhelmingly living in urban areas within 300 km of the U.S. border.",
+      "reference": "Discover Canada, p. 12, 'Diversity in Canada'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-26",
+      "question": "What does 'gay and lesbian Canadians enjoy the full protection of and equal treatment under the law' include?",
+      "options": [
+        "Access to civil marriage (legalized nationwide in 2005)",
+        "Only separate regional registries without federal status",
+        "Exemption from federal taxation",
+        "Protection only within Ontario and Quebec"
+      ],
+      "correctAnswer": "Access to civil marriage (legalized nationwide in 2005)",
+      "explanation": "Discover Canada notes that Canada became one of the first countries in the world to extend civil marriage to same-sex couples in 2005.",
+      "reference": "Discover Canada, p. 13, 'Becoming Canadian'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-27",
+      "question": "What is the largest religious group historically represented in Canada according to Discover Canada?",
+      "options": [
+        "Christians (including Catholic and Protestant denominations)",
+        "Shintoists",
+        "Taoists",
+        "Zoroastrians"
+      ],
+      "correctAnswer": "Christians (including Catholic and Protestant denominations)",
+      "explanation": "Discover Canada notes that Christians have historically made up the largest religious group, alongside growing communities of Muslims, Jews, Hindus, Sikhs, Buddhists, and people with no religious affiliation.",
+      "reference": "Discover Canada, p. 12, 'Diversity in Canada'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-28",
+      "question": "Who were the first people to live in Canada?",
+      "options": [
+        "Indigenous (Aboriginal) peoples",
+        "Vikings",
+        "French explorers",
+        "British Loyalists"
+      ],
+      "correctAnswer": "Indigenous (Aboriginal) peoples",
+      "explanation": "The ancestors of First Nations, Inuit, and Métis peoples lived across this land for thousands of years before European explorers arrived.",
+      "reference": "Discover Canada, p. 10, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-29",
+      "question": "Where did the term 'Indian' come from historically in Canada?",
+      "options": [
+        "Early European explorers mistakenly believed they had reached the East Indies",
+        "It was the shared name of all tribes in the Iroquoian language",
+        "It came from the French word for 'island'",
+        "It was introduced by the Constitution Act, 1982"
+      ],
+      "correctAnswer": "Early European explorers mistakenly believed they had reached the East Indies",
+      "explanation": "European explorers mistakenly thought they had arrived in the East Indies and called the inhabitants 'Indians.' Today 'First Nations' is widely used instead.",
+      "reference": "Discover Canada, p. 10, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-30",
+      "question": "True or False: Inuit peoples primarily live in Canada's Prairie Provinces.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Inuit live in small, scattered communities across the Arctic (Inuit Nunangat), including Nunavut, northern Quebec, Labrador, and the Northwest Territories.",
+      "reference": "Discover Canada, p. 11, 'Aboriginal Peoples'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-31",
+      "question": "What happened in 1885–1923 to discourage Chinese immigration to Canada, and when did Parliament apologize for it?",
+      "options": [
+        "The Chinese Head Tax; Parliament apologized in 2006",
+        "The Maritime Tariff; Parliament apologized in 1995",
+        "The Border Quota Act; Parliament apologized in 1982",
+        "The Railway Tax; Parliament apologized in 2015"
+      ],
+      "correctAnswer": "The Chinese Head Tax; Parliament apologized in 2006",
+      "explanation": "After Chinese workers helped build the Canadian Pacific Railway, the government imposed a discriminatory Head Tax. In 2006, Canada apologized for this historic injustice.",
+      "reference": "Discover Canada, p. 20, 'A Railway from Sea to Sea'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-32",
+      "question": "Who were the Group of Seven?",
+      "options": [
+        "A famous group of Canadian landscape painters founded in 1920 who captured Canada's rugged wilderness",
+        "The seven Fathers of Confederation from Ontario",
+        "Seven athletes who won gold at the 1936 Olympics",
+        "The original seven provinces of Canada"
+      ],
+      "correctAnswer": "A famous group of Canadian landscape painters founded in 1920 who captured Canada's rugged wilderness",
+      "explanation": "Painters like Lawren Harris, Tom Thomson (associate), and Emily Carr (West Coast) shaped a distinctly Canadian visual art identity.",
+      "reference": "Discover Canada, p. 25, 'Arts and Culture in Canada'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-33",
+      "question": "Which pioneer Canadian writer penned 'Anne of Green Gables' (1908)?",
+      "options": [
+        "Lucy Maud Montgomery",
+        "Margaret Atwood",
+        "Stephen Leacock",
+        "Gabrielle Roy"
+      ],
+      "correctAnswer": "Lucy Maud Montgomery",
+      "explanation": "Set on Prince Edward Island, Lucy Maud Montgomery's 'Anne of Green Gables' is a beloved classic of Canadian literature recognized worldwide.",
+      "reference": "Discover Canada, p. 25, 'Arts and Culture in Canada'",
+      "category": "who-we-are",
+      "difficulty": "medium"
+    },
+    {
+      "id": "wwa-34",
+      "question": "What does the 'Canadian Crown' and Canada's motto symbolize in unifying diverse Canadians?",
+      "options": [
+        "Stability, continuity, and a link to parliamentary traditions shared by all Canadians regardless of origin",
+        "Loyalty to a single political party",
+        "Mandatory assimilation of all cultures into one language",
+        "Direct rule by a foreign parliament"
+      ],
+      "correctAnswer": "Stability, continuity, and a link to parliamentary traditions shared by all Canadians regardless of origin",
+      "explanation": "Discover Canada notes that immigrants and Indigenous peoples alike share in a constitutional monarchy uniting diverse communities under the rule of law.",
+      "reference": "Discover Canada, p. 12, 'Unity in Diversity'",
+      "category": "who-we-are",
+      "difficulty": "hard"
+    },
+    {
+      "id": "wwa-35",
+      "question": "Who were the majority of early English-speaking settlers in Canada?",
+      "options": [
+        "Settlers from England, Wales, Scotland, and Ireland",
+        "Settlers from Australia and New Zealand",
+        "Settlers from Germany and Russia exclusively",
+        "Settlers from Spain and Portugal"
+      ],
+      "correctAnswer": "Settlers from England, Wales, Scotland, and Ireland",
+      "explanation": "Anglophones descend largely from British Isles settlers, soldiers, and United Empire Loyalists who shaped Canada's early political and legal institutions.",
+      "reference": "Discover Canada, p. 11, 'English and French'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wwa-36",
+      "question": "In Discover Canada, what phrase expresses Canada's commitment to welcoming newcomers while preserving core democratic values?",
+      "options": [
+        "Unity in diversity",
+        "Isolation and uniformity",
+        "Separate but unequal",
+        "Winner takes all"
+      ],
+      "correctAnswer": "Unity in diversity",
+      "explanation": "Canada celebrates diverse cultural traditions while uniting citizens under shared values of democracy, freedom, human rights, and the rule of law.",
+      "reference": "Discover Canada, p. 12, 'Diversity in Canada'",
+      "category": "who-we-are",
+      "difficulty": "easy"
+    }
+  ]
+}

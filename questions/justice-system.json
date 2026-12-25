@@ -1,0 +1,392 @@
+{
+  "category": "justice-system",
+  "title": "Justice System",
+  "questions": [
+    {
+      "id": "js-01",
+      "question": "What is the principle of 'presumption of innocence' in Canadian criminal law?",
+      "options": [
+        "Everyone is innocent until proven guilty beyond a reasonable doubt in court",
+        "A person accused of a crime must prove they are innocent",
+        "Police officers may declare guilt without a judge",
+        "Only citizens are presumed innocent"
+      ],
+      "correctAnswer": "Everyone is innocent until proven guilty beyond a reasonable doubt in court",
+      "explanation": "The presumption of innocence is a cornerstone of Canada's justice system and is guaranteed under Section 11(d) of the Charter.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-02",
+      "question": "What does 'due process' mean?",
+      "options": [
+        "The government must respect all of the legal rights a person is entitled to under the law",
+        "Only Parliament can hear criminal trials",
+        "Cases must be decided in under 24 hours",
+        "Citizens may ignore court summons if they are busy"
+      ],
+      "correctAnswer": "The government must respect all of the legal rights a person is entitled to under the law",
+      "explanation": "Due process ensures fairness, transparency, and respect for individual rights at every stage of investigation and trial.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-03",
+      "question": "What is Canada's highest court?",
+      "options": [
+        "The Supreme Court of Canada",
+        "The Federal Court of Canada",
+        "The International Court of Justice",
+        "The Court of Appeal for Ontario"
+      ],
+      "correctAnswer": "The Supreme Court of Canada",
+      "explanation": "Located in Ottawa, the Supreme Court of Canada is the final court of appeal for all legal matters in the country, including constitutional questions.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-04",
+      "question": "How many judges sit on the Supreme Court of Canada, and how are they appointed?",
+      "options": [
+        "9 judges, appointed by the Governor General on the advice of the Prime Minister",
+        "12 judges, elected directly by Canadian citizens",
+        "7 judges, chosen by the Senate alone",
+        "15 judges, appointed by the provinces equally"
+      ],
+      "correctAnswer": "9 judges, appointed by the Governor General on the advice of the Prime Minister",
+      "explanation": "The Supreme Court has 9 justices—including the Chief Justice (currently Richard Wagner)—with three seats reserved by law for judges from Quebec.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-05",
+      "question": "Who is the Chief Justice of Canada in 2026?",
+      "options": [
+        "Richard Wagner",
+        "Beverley McLachlin",
+        "Louise Arbour",
+        "Francis Scarpaleggia"
+      ],
+      "correctAnswer": "Richard Wagner",
+      "explanation": "The Right Honourable Richard Wagner has served as the 18th Chief Justice of Canada since December 2017.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-06",
+      "question": "What does the 'rule of law' guarantee in Canada?",
+      "options": [
+        "No person or group—including governments and police—is above the law",
+        "The Prime Minister can overrule any Supreme Court verdict",
+        "Laws apply only to citizens and not visitors",
+        "Military officers are exempt from civilian laws"
+      ],
+      "correctAnswer": "No person or group—including governments and police—is above the law",
+      "explanation": "Canada's justice system is built on the rule of law, protecting citizens from arbitrary abuse of power.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-07",
+      "question": "Which legal system governs private civil matters (such as property and family contracts) in Quebec?",
+      "options": [
+        "The Quebec Civil Code (inspired by French civil law)",
+        "English common law exclusively",
+        "United States federal law",
+        "Maritime admiralty law"
+      ],
+      "correctAnswer": "The Quebec Civil Code (inspired by French civil law)",
+      "explanation": "Criminal law is uniform across Canada (federal), while Quebec uses its Civil Code for private civil law and all other provinces use English common law.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-08",
+      "question": "Which national police force enforces federal laws across Canada and provides policing in most provinces and territories?",
+      "options": [
+        "Royal Canadian Mounted Police (RCMP)",
+        "Ontario Provincial Police (OPP)",
+        "Sûreté du Québec (SQ)",
+        "Canadian Border Services Agency"
+      ],
+      "correctAnswer": "Royal Canadian Mounted Police (RCMP)",
+      "explanation": "The RCMP enforces federal laws nationwide, serves as the provincial police in eight provinces and all three territories, and provides local policing under contract in many municipalities.",
+      "reference": "Discover Canada, p. 37, 'Police'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-09",
+      "question": "Which two provinces have their own provincial police forces instead of relying primarily on the RCMP for provincial policing?",
+      "options": [
+        "Ontario and Quebec",
+        "Alberta and British Columbia",
+        "Nova Scotia and New Brunswick",
+        "Manitoba and Saskatchewan"
+      ],
+      "correctAnswer": "Ontario and Quebec",
+      "explanation": "Ontario has the Ontario Provincial Police (OPP) and Quebec has the Sûreté du Québec (SQ). The RCMP still enforces federal laws in both provinces.",
+      "reference": "Discover Canada, p. 37, 'Police'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-10",
+      "question": "Where is the national RCMP training academy (Depot Division) located?",
+      "options": [
+        "Regina, Saskatchewan",
+        "Ottawa, Ontario",
+        "Winnipeg, Manitoba",
+        "Calgary, Alberta"
+      ],
+      "correctAnswer": "Regina, Saskatchewan",
+      "explanation": "Every RCMP cadet completes basic training at Depot Division in Regina, Saskatchewan.",
+      "reference": "Discover Canada, p. 47, 'Saskatchewan'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-11",
+      "question": "What is the role of the Federal Court of Canada?",
+      "options": [
+        "To deal with matters concerning the federal government, immigration, intellectual property, and maritime law",
+        "To handle all traffic tickets and parking fines",
+        "To oversee divorce cases in Ontario",
+        "To prosecute local shoplifting offences"
+      ],
+      "correctAnswer": "To deal with matters concerning the federal government, immigration, intellectual property, and maritime law",
+      "explanation": "Federal Court decisions can be appealed to the Federal Court of Appeal and ultimately to the Supreme Court of Canada.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-12",
+      "question": "What type of court handles minor civil disputes involving limited sums of money?",
+      "options": [
+        "Small Claims Court",
+        "Supreme Court of Canada",
+        "Tax Court of Canada",
+        "Court Martial"
+      ],
+      "correctAnswer": "Small Claims Court",
+      "explanation": "Small Claims Courts provide a simpler, less expensive way for individuals and businesses to resolve smaller civil disputes.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-13",
+      "question": "What is 'Legal Aid' in Canada?",
+      "options": [
+        "Free or low-cost legal services available to people who cannot afford a lawyer",
+        "Insurance that pays for speeding tickets",
+        "A private law firm run by Parliament",
+        "Training for police officers"
+      ],
+      "correctAnswer": "Free or low-cost legal services available to people who cannot afford a lawyer",
+      "explanation": "Most provinces and territories provide Legal Aid programs so that low-income individuals can access fair legal representation.",
+      "reference": "Discover Canada, p. 37, 'Getting Legal Help'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-14",
+      "question": "What does 'judicial independence' mean in Canada?",
+      "options": [
+        "Judges must be free from political pressure and separate from the executive and legislative branches",
+        "Judges write the laws passed in Parliament",
+        "Judges must run for re-election every four years",
+        "Police officers supervise judges during trials"
+      ],
+      "correctAnswer": "Judges must be free from political pressure and separate from the executive and legislative branches",
+      "explanation": "An independent judiciary ensures laws are interpreted fairly and impartially, even when the government itself is a party to a case.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-15",
+      "question": "True or False: In Canada, anyone can question the police about their service or conduct if they feel they were treated unfairly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Police in Canada are accountable to the public and the law; citizens can ask questions or file complaints through independent oversight bodies.",
+      "reference": "Discover Canada, p. 37, 'Police'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-16",
+      "question": "What is the role of the police in Canada?",
+      "options": [
+        "To keep people safe and enforce the law",
+        "To write new federal legislation",
+        "To determine whether a suspect is guilty and issue prison sentences",
+        "To collect federal income taxes"
+      ],
+      "correctAnswer": "To keep people safe and enforce the law",
+      "explanation": "Police enforce laws and protect public safety, while courts and judges determine guilt and pass sentences.",
+      "reference": "Discover Canada, p. 37, 'Police'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-17",
+      "question": "Why does Canada have written laws?",
+      "options": [
+        "To provide a peaceful, orderly way to settle disputes and express Canadian values and beliefs",
+        "To ensure politicians can change rules privately",
+        "To eliminate the need for judges",
+        "Only to regulate international trade"
+      ],
+      "correctAnswer": "To provide a peaceful, orderly way to settle disputes and express Canadian values and beliefs",
+      "explanation": "Laws apply equally to everyone, allow peaceful dispute resolution, and protect the rights of all people in Canada.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-18",
+      "question": "Which level of government passes Canada's Criminal Code?",
+      "options": [
+        "Federal government",
+        "Provincial governments",
+        "Municipal councils",
+        "School boards"
+      ],
+      "correctAnswer": "Federal government",
+      "explanation": "Criminal law is a federal responsibility so that serious offences and punishments are consistent across every province and territory.",
+      "reference": "Discover Canada, p. 33, 'Other Levels of Government in Canada'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-19",
+      "question": "Which court deals with issues such as driving offences and minor family disputes at the provincial level?",
+      "options": [
+        "Provincial or territorial trial courts (including traffic and family courts)",
+        "The Supreme Court of Canada",
+        "The Federal Court of Appeal",
+        "The Senate Judicial Committee"
+      ],
+      "correctAnswer": "Provincial or territorial trial courts (including traffic and family courts)",
+      "explanation": "Most provinces have an appeal court, a superior trial court, and specialized provincial courts for family, traffic, and small claims cases.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-20",
+      "question": "What is the purpose of a jury in a serious criminal trial?",
+      "options": [
+        "Ordinary citizens listen to the evidence and decide whether the accused is guilty or not guilty",
+        "Lawyers who advise the Prime Minister on new bills",
+        "Officials who arrest suspects and collect evidence",
+        "Judges who review constitutional amendments"
+      ],
+      "correctAnswer": "Ordinary citizens listen to the evidence and decide whether the accused is guilty or not guilty",
+      "explanation": "Trial by jury is a historic guarantee ensuring serious charges are judged impartially by a panel of fellow citizens.",
+      "reference": "Discover Canada, p. 9, 'Citizenship Responsibilities'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-21",
+      "question": "True or False: In Canada, physical abuse of a spouse or child is tolerated if described as a cultural tradition.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Canadian law strictly prohibits all forms of domestic violence, spousal abuse, 'honour killings,' and forced marriage regardless of cultural background.",
+      "reference": "Discover Canada, p. 9, 'The Equality of Women and Men'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-22",
+      "question": "What is the role of the Provincial Court of Appeal?",
+      "options": [
+        "To review decisions made by lower courts when a party believes a legal error occurred",
+        "To pass municipal bylaws",
+        "To appoint provincial police chiefs",
+        "To conduct federal elections"
+      ],
+      "correctAnswer": "To review decisions made by lower courts when a party believes a legal error occurred",
+      "explanation": "Appeals are heard by higher courts to correct errors of law before a case can potentially reach the Supreme Court of Canada.",
+      "reference": "Discover Canada, p. 37, 'Courts'",
+      "category": "justice-system",
+      "difficulty": "medium"
+    },
+    {
+      "id": "js-23",
+      "question": "In Discover Canada, what is the role of a lawyer representing someone charged with a crime?",
+      "options": [
+        "To explain the law, advise the client, and protect their legal rights in court",
+        "To decide the sentence without a judge",
+        "To arrest witnesses who refuse to speak",
+        "To rewrite the Criminal Code during the trial"
+      ],
+      "correctAnswer": "To explain the law, advise the client, and protect their legal rights in court",
+      "explanation": "Even people accused of serious crimes are entitled to legal counsel to ensure a fair trial under the rule of law.",
+      "reference": "Discover Canada, p. 37, 'Getting Legal Help'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-24",
+      "question": "Who represents the 'Crown' (the public) in prosecuting criminal cases in Canada?",
+      "options": [
+        "Crown prosecutors (Crown attorneys)",
+        "The Governor General",
+        "Private citizens' committees",
+        "The Speaker of the House"
+      ],
+      "correctAnswer": "Crown prosecutors (Crown attorneys)",
+      "explanation": "Criminal offences are considered crimes against society as a whole, so government lawyers called Crown prosecutors bring the case on behalf of the King.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "hard"
+    },
+    {
+      "id": "js-25",
+      "question": "What does the phrase 'settled peacefully' reflect about Canada's justice system?",
+      "options": [
+        "Disputes are resolved through laws, negotiation, and courts rather than violence",
+        "Canada prohibits all forms of protest",
+        "Citizens may never challenge government decisions",
+        "Trials are held in secret without evidence"
+      ],
+      "correctAnswer": "Disputes are resolved through laws, negotiation, and courts rather than violence",
+      "explanation": "Canada's peaceful society relies on impartial courts and respected laws to resolve disagreements between people, businesses, and governments.",
+      "reference": "Discover Canada, p. 36, 'The Justice System'",
+      "category": "justice-system",
+      "difficulty": "easy"
+    },
+    {
+      "id": "js-26",
+      "question": "What legal guarantee prevents the police from detaining someone indefinitely without charging them or bringing them before a court?",
+      "options": [
+        "Habeas corpus and Section 9–10 Charter rights",
+        "The notwithstanding clause",
+        "The Speech from the Throne",
+        "The Official Languages Act"
+      ],
+      "correctAnswer": "Habeas corpus and Section 9–10 Charter rights",
+      "explanation": "The Charter protects against arbitrary detention and guarantees the right to be informed promptly of the reasons for arrest and to retain legal counsel.",
+      "reference": "Discover Canada, p. 8, 'Rights and Responsibilities of Citizenship'",
+      "category": "justice-system",
+      "difficulty": "hard"
+    }
+  ]
+}
